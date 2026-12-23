@@ -1,0 +1,1350 @@
+{
+ "number": 1,
+ "title": "Dungeon Crawler Carl",
+ "published": "September 2020",
+ "floorsText": "1 and 2",
+ "floors": [
+  1,
+  2
+ ],
+ "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Crawler_Carl_(Book)",
+ "summary": "Every building on Earth sinks into the ground in one night, and the survivors are told that the only way to win the planet back is to fight down through an alien-run dungeon that is also the galaxy's most popular reality show. Carl, out in the cold in his boxers, enters with his ex-girlfriend's prize show cat, Princess Donut, who soon learns to talk. Across the two tutorial floors they learn the game from their grumpy guide Mordecai, survive player-killers, team up with a group from a care home, and become audience favourites. Carl's knack for homemade explosives carries them through a string of bosses, a deadly game show, and a final fight that leaves Donut with a baby dinosaur named Mongo.",
+ "keyMoments": [
+  "Every human-built structure on Earth collapses into the ground; the System AI tells survivors they can win the planet back from the Borant Corporation by conquering an 18-floor World Dungeon. Carl, out in the cold chasing his ex-girlfriend Bea's show cat, ends up with Princess Donut as his only companion.",
+  "Carl and Donut enter the First Floor, are flooded with achievements, and kill a goblin to get into Mordecai's tutorial guild hall, where they learn about the HUD, loot boxes and the galactic show Dungeon Crawler World.",
+  "Donut gains the power of speech (via an enhanced pet biscuit), learns Magic Missile and puts on the ominous Sepsis crown; the pair formally become the \"Royal Court of Princess Donut.\"",
+  "They meet safe-room keeper Tally, grind scatterers, and win their first boss fight against the Hoarder.",
+  "Carl charms goblin NPCs Rory and Lorelai, trades stolen llama meth for the Goblin Copper Chopper, then blows up a goblin workshop full of goblin babies (earning some grim achievements).",
+  "They run into player-killers Frank Q and Maggie My and escape their ambush by booby-trapping a rat corpse.",
+  "Following spray-painted signs, they join up with the Meadow Lark elder-care group (Imani, Yolanda, the Andrews brothers) plus the odd Agatha, beat the Juicer and then the Ball of Swine, and descend to Floor 2.",
+  "Between floors they are pulled into a production trailer and appear on the talk show \"Dungeon Crawler After Hours with Odette,\" where Donut becomes a crowd favorite.",
+  "On Floor 2 Carl invents Carl's Jug O'Boom, lures mobs into traps, and nearly dies killing a Krakaren Clone boss that left its room; Donut drags him to safety, and Mordecai (now a Bugaboo) patches them up. Their PR handler Zev appears.",
+  "While escorting Meadow Lark to the stairs, Yolanda dies protecting a resident from a Rage Elemental; Carl saves Elle McGibbons.",
+  "Carl builds the \"Bomb Chicken\" and, on a live-televised drive, uses explosives and an exploit to destroy the Rage Elemental so Meadow Lark (36 residents, 3 staff) can descend.",
+  "Carl and Donut are teleported onto the deadly game show \"Death Watch Extreme Dungeon Mayhem,\" where Carl gambles on his star value to save Li Jun, Li Na and Zhang from the Maestro's setup.",
+  "They defeat Ralph the Frenzied Gerbil, the kobold neighborhood boss, find a dinosaur egg in the reward room that hatches into the velociraptor Mongo, and tame him just before descending.",
+  "Epilogue: back on Odette's show they discuss race choices and the Valtay, and Odette advises Donut on picking a class."
+ ],
+ "chapterCount": 47,
+ "characters": [
+  {
+   "id": "carl",
+   "name": "Carl",
+   "kind": "crawler",
+   "species": "Human",
+   "role": "no class yet (class choice comes on Floor 3); bomb-making brawler",
+   "note": "Ex-Coast Guard man forced into the crawl barefoot in boxers; leads the pair, specializes in improvised explosives",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45",
+    "46",
+    "47",
+    "Epilogue"
+   ],
+   "firstChapter": 1,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Carl"
+  },
+  {
+   "id": "princess-donut",
+   "name": "Princess Donut",
+   "kind": "crawler",
+   "species": "Cat (Persian show cat)",
+   "role": "no class yet; caster (Magic Missile)",
+   "note": "Bea's prize-winning cat who gains speech and becomes Carl's partner and a fan favorite",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45",
+    "46",
+    "47",
+    "Epilogue"
+   ],
+   "firstChapter": 1,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Donut"
+  },
+  {
+   "id": "mordecai",
+   "name": "Mordecai",
+   "kind": "game guide",
+   "species": "changes form each floor (Bugaboo by Floor 2)",
+   "role": "tutorial guild hall guide",
+   "note": "Grumpy, indentured guide who teaches them the rules and patches them up",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "2",
+    "3",
+    "4",
+    "12",
+    "25",
+    "29",
+    "35",
+    "36"
+   ],
+   "firstChapter": 2,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Mordecai"
+  },
+  {
+   "id": "mongo",
+   "name": "Mongo",
+   "kind": "pet",
+   "species": "Velociraptor (dinosaur)",
+   "role": "Donut's pet",
+   "note": "Hatches from an egg in Ralph's reward room and joins the Royal Court",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "46",
+    "47",
+    "Epilogue"
+   ],
+   "firstChapter": 46,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Mongo"
+  },
+  {
+   "id": "zev",
+   "name": "Zev",
+   "kind": "showrunner",
+   "species": "Kua-Tin",
+   "role": "Borant PR agent / handler",
+   "note": "Assigned PR rep who briefs them on shows and gossip",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "35",
+    "36",
+    "44"
+   ],
+   "firstChapter": 35,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Zev"
+  },
+  {
+   "id": "lexis",
+   "name": "Lexis",
+   "kind": "showrunner",
+   "species": "?",
+   "role": "production staffer",
+   "note": "Meets them in the Production Trailer and prepares them for Odette's show",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "27",
+    "28"
+   ],
+   "firstChapter": 27,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Lexis"
+  },
+  {
+   "id": "odette",
+   "name": "Odette",
+   "kind": "showrunner",
+   "species": "?",
+   "role": "talk show host",
+   "note": "Hosts \"Dungeon Crawler After Hours\"; gives Carl and Donut advice about the game",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "28",
+    "29",
+    "Epilogue"
+   ],
+   "firstChapter": 28,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Odette"
+  },
+  {
+   "id": "tally",
+   "name": "Tally",
+   "kind": "npc",
+   "species": "Bopca Protector",
+   "role": "safe room keeper",
+   "note": "Runs the first safe room they visit and feeds them",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "9"
+   ],
+   "firstChapter": 9,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Tally"
+  },
+  {
+   "id": "beatrice-bea",
+   "name": "Beatrice (Bea)",
+   "kind": "other",
+   "species": "Human",
+   "role": "Carl's ex-girlfriend, Donut's owner",
+   "note": "Absent; her abandonment of Carl and Donut frames both characters",
+   "status": "unknown",
+   "firstBook": 1,
+   "chapters": [
+    "1",
+    "34"
+   ],
+   "firstChapter": 1,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Beatrice"
+  },
+  {
+   "id": "frank-q",
+   "name": "Frank Q",
+   "kind": "crawler",
+   "species": "Human",
+   "role": "player killer",
+   "note": "Partner of Maggie My who hunts other crawlers; ambushes Carl and Donut",
+   "status": "unknown",
+   "firstBook": 1,
+   "chapters": [
+    "13",
+    "20"
+   ],
+   "firstChapter": 13,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Frank_Q"
+  },
+  {
+   "id": "maggie-my",
+   "name": "Maggie My",
+   "kind": "crawler",
+   "species": "Human",
+   "role": "player killer",
+   "note": "Frank's partner; finishes off Yvette (her daughter?) after Carl's trap catches her, then gains a Find Crawler skill potion",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "20",
+    "43"
+   ],
+   "firstChapter": 20,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Maggie_My"
+  },
+  {
+   "id": "yvette",
+   "name": "Yvette",
+   "kind": "crawler",
+   "species": "Human?",
+   "role": "Maggie's daughter?",
+   "note": "Caught in Carl's rat-corpse trap and then killed by Maggie",
+   "status": "dead",
+   "firstBook": 1,
+   "chapters": [
+    "43"
+   ],
+   "firstChapter": 43,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Yvette"
+  },
+  {
+   "id": "rebecca-w",
+   "name": "Rebecca W",
+   "kind": "crawler",
+   "species": "Human",
+   "role": "victim",
+   "note": "Early corpse that hints at the player killers",
+   "status": "dead",
+   "firstBook": 1,
+   "chapters": [
+    "13"
+   ],
+   "firstChapter": 13,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Rebecca_W"
+  },
+  {
+   "id": "rory",
+   "name": "Rory",
+   "kind": "npc",
+   "species": "Goblin",
+   "role": "goblin trader",
+   "note": "Charmed via Carl's Goblin Pass tattoo; trades the chopper for meth",
+   "status": "unknown",
+   "firstBook": 1,
+   "chapters": [
+    "15",
+    "16"
+   ],
+   "firstChapter": 15,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Rory"
+  },
+  {
+   "id": "lorelai",
+   "name": "Lorelai",
+   "kind": "npc",
+   "species": "Goblin",
+   "role": "goblin trader",
+   "note": "Rory's partner in the meth-for-motorcycle deal",
+   "status": "unknown",
+   "firstBook": 1,
+   "chapters": [
+    "15",
+    "16"
+   ],
+   "firstChapter": 15,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Lorelai"
+  },
+  {
+   "id": "lucia-mar",
+   "name": "Lucia Mar",
+   "kind": "crawler",
+   "species": "Human (child)",
+   "role": "rival crawler",
+   "note": "Seen in the recap episodes; a dangerous young crawler",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "14"
+   ],
+   "firstChapter": 14,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Lucia_Mar"
+  },
+  {
+   "id": "hekla",
+   "name": "Hekla",
+   "kind": "crawler",
+   "species": "Human",
+   "role": "rival crawler / party leader",
+   "note": "Introduced in a recap episode as a rising star",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "20"
+   ],
+   "firstChapter": 20,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Hekla"
+  },
+  {
+   "id": "brandon-andrews",
+   "name": "Brandon Andrews",
+   "kind": "crawler",
+   "species": "Human",
+   "role": "Meadow Lark staff",
+   "note": "One of the Andrews brothers leading the elder-care survivors",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "21",
+    "22",
+    "26",
+    "31",
+    "38"
+   ],
+   "firstChapter": 21,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Brandon_Andrews"
+  },
+  {
+   "id": "chris-andrews",
+   "name": "Chris Andrews",
+   "kind": "crawler",
+   "species": "Human",
+   "role": "Meadow Lark staff",
+   "note": "Brandon's brother; helps fight the Ball of Swine",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "21",
+    "22",
+    "26",
+    "38"
+   ],
+   "firstChapter": 21,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Chris_Andrews"
+  },
+  {
+   "id": "imani",
+   "name": "Imani",
+   "kind": "crawler",
+   "species": "Human",
+   "role": "Meadow Lark staff",
+   "note": "Caretaker who keeps the residents alive",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "22",
+    "26",
+    "27",
+    "38"
+   ],
+   "firstChapter": 22,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Imani"
+  },
+  {
+   "id": "yolanda-martinez",
+   "name": "Yolanda Martinez",
+   "kind": "crawler",
+   "species": "Human",
+   "role": "Meadow Lark staff",
+   "note": "Fighter for the group; dies shielding a resident from the Rage Elemental",
+   "status": "dead",
+   "firstBook": 1,
+   "chapters": [
+    "22",
+    "26",
+    "38"
+   ],
+   "firstChapter": 22,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Yolanda_Martinez"
+  },
+  {
+   "id": "agatha",
+   "name": "Agatha",
+   "kind": "crawler",
+   "species": "Human",
+   "role": "loner ally",
+   "note": "Mysterious woman who helps with the Ball of Swine fight, then leaves",
+   "status": "unknown",
+   "firstBook": 1,
+   "chapters": [
+    "22",
+    "26",
+    "27"
+   ],
+   "firstChapter": 22,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Agatha"
+  },
+  {
+   "id": "elle-mcgibbons",
+   "name": "Elle McGibbons",
+   "kind": "crawler",
+   "species": "Human",
+   "role": "Meadow Lark resident",
+   "note": "Flirty resident Carl rescues twice",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "31",
+    "37",
+    "38"
+   ],
+   "firstChapter": 31,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Elle_McGibbons"
+  },
+  {
+   "id": "jack",
+   "name": "Jack",
+   "kind": "crawler",
+   "species": "Human?",
+   "role": "Meadow Lark resident",
+   "note": "Causes trouble in the hallway and is killed by Yolanda",
+   "status": "dead",
+   "firstBook": 1,
+   "chapters": [
+    "37",
+    "38"
+   ],
+   "firstChapter": 37,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Jack"
+  },
+  {
+   "id": "randall",
+   "name": "Randall",
+   "kind": "crawler",
+   "species": "Human",
+   "role": "Meadow Lark resident",
+   "note": "The resident Yolanda dies protecting",
+   "status": "unknown",
+   "firstBook": 1,
+   "chapters": [
+    "38"
+   ],
+   "firstChapter": 38,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Randall"
+  },
+  {
+   "id": "mukta",
+   "name": "Mukta",
+   "kind": "showrunner",
+   "species": "?",
+   "role": "Death Watch production?",
+   "note": "Contacts the crawlers before they are teleported onto Death Watch",
+   "status": "unknown",
+   "firstBook": 1,
+   "chapters": [
+    "41"
+   ],
+   "firstChapter": 41,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Mukta"
+  },
+  {
+   "id": "maestro",
+   "name": "Maestro",
+   "kind": "alien",
+   "species": "?",
+   "role": "host of Death Watch Extreme Dungeon Mayhem",
+   "note": "Bullies crawlers on his show; talks about the Ninth Floor",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "42",
+    "43"
+   ],
+   "firstChapter": 42,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Maestro"
+  },
+  {
+   "id": "li-jun",
+   "name": "Li Jun",
+   "kind": "crawler",
+   "species": "Human",
+   "role": "Death Watch contestant",
+   "note": "Bullied on Death Watch; Carl helps him escape",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "42"
+   ],
+   "firstChapter": 42,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Li_Jun"
+  },
+  {
+   "id": "li-na",
+   "name": "Li Na",
+   "kind": "crawler",
+   "species": "Human",
+   "role": "Death Watch contestant",
+   "note": "Li Jun's sister, rescued alongside him",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "42"
+   ],
+   "firstChapter": 42,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Li_Na"
+  },
+  {
+   "id": "zhang",
+   "name": "Zhang",
+   "kind": "crawler",
+   "species": "Human",
+   "role": "Death Watch contestant",
+   "note": "Li Jun's companion, also rescued",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "42"
+   ],
+   "firstChapter": 42,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Zhang"
+  },
+  {
+   "id": "hoarder",
+   "name": "Hoarder",
+   "kind": "boss",
+   "species": "?",
+   "role": "Floor 1 boss",
+   "note": "First boss Carl and Donut beat",
+   "status": "dead",
+   "firstBook": 1,
+   "chapters": [
+    "11"
+   ],
+   "firstChapter": 11,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Hoarder"
+  },
+  {
+   "id": "the-juicer",
+   "name": "The Juicer",
+   "kind": "boss",
+   "species": "? (troglodyte neighborhood)",
+   "role": "Floor 1 boss",
+   "note": "Troglodyte-area boss they defeat",
+   "status": "dead",
+   "firstBook": 1,
+   "chapters": [
+    "23",
+    "24"
+   ],
+   "firstChapter": 23,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Juicer"
+  },
+  {
+   "id": "ball-of-swine",
+   "name": "Ball of Swine",
+   "kind": "boss",
+   "species": "Pig mob",
+   "role": "Floor 1 boss",
+   "note": "Beaten by Carl, Donut and Meadow Lark using a redoubt",
+   "status": "dead",
+   "firstBook": 1,
+   "chapters": [
+    "26"
+   ],
+   "firstChapter": 26,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Ball_of_Swine"
+  },
+  {
+   "id": "krakaren-clone",
+   "name": "Krakaren Clone",
+   "kind": "boss",
+   "species": "Krakaren",
+   "role": "Floor 2 boss",
+   "note": "Leaves its room to attack them; Carl blows it up and nearly dies",
+   "status": "dead",
+   "firstBook": 1,
+   "chapters": [
+    "33",
+    "34"
+   ],
+   "firstChapter": 33,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Krakaren_Clone_(Second_Floor)"
+  },
+  {
+   "id": "rage-elemental",
+   "name": "Rage Elemental",
+   "kind": "boss",
+   "species": "Elemental",
+   "role": "Floor 2 roaming threat",
+   "note": "Kills Yolanda; destroyed by Carl's Bomb Chicken drive",
+   "status": "dead",
+   "firstBook": 1,
+   "chapters": [
+    "31",
+    "38",
+    "39",
+    "40"
+   ],
+   "firstChapter": 31,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Rage_Elemental"
+  },
+  {
+   "id": "ralph-the-frenzied-gerbil",
+   "name": "Ralph the Frenzied Gerbil",
+   "kind": "boss",
+   "species": "Gerbil",
+   "role": "kobold neighborhood boss",
+   "note": "Squished by Carl; his reward room holds Mongo's egg",
+   "status": "dead",
+   "firstBook": 1,
+   "chapters": [
+    "45",
+    "46"
+   ],
+   "firstChapter": 45,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Ralph"
+  },
+  {
+   "id": "system-ai",
+   "name": "System AI",
+   "kind": "other",
+   "species": "AI",
+   "role": "dungeon controller",
+   "note": "Announces rules and awards achievements, often with snark",
+   "status": "unknown",
+   "firstBook": 1,
+   "chapters": [
+    "1",
+    "30"
+   ],
+   "firstChapter": 1,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/System_AI"
+  }
+ ],
+ "achievements": [
+  {
+   "name": "Crazy Cat Lady",
+   "unnamed": false,
+   "for": "Walking into the dungeon with a cat at your side",
+   "reward": "Bronze Pet Box",
+   "earnedBy": "Carl",
+   "floor": 1,
+   "note": ""
+  },
+  {
+   "name": "Trailblazing Crazy Cat Lady",
+   "unnamed": false,
+   "for": "Being the very first crawler to enter with a cat",
+   "reward": "Legendary Pet Box",
+   "earnedBy": "Carl",
+   "floor": 1,
+   "note": ""
+  },
+  {
+   "name": "Early Adopter",
+   "unnamed": false,
+   "for": "Being one of the first 5,000 people to start crawling",
+   "reward": "Silver Adventurer Box",
+   "earnedBy": "Carl and Donut",
+   "floor": 1,
+   "note": ""
+  },
+  {
+   "name": "Empty Pockets",
+   "unnamed": false,
+   "for": "Starting the crawl carrying no supplies at all",
+   "reward": "Bronze Adventurer Box",
+   "earnedBy": "Carl",
+   "floor": 1,
+   "note": ""
+  },
+  {
+   "name": "Why Aren't You Wearing Pants?",
+   "unnamed": false,
+   "for": "Entering the dungeon with no pants on",
+   "reward": "Gold Apparel Box",
+   "earnedBy": "Carl",
+   "floor": 1,
+   "note": ""
+  },
+  {
+   "name": "Unarmed Combat",
+   "unnamed": false,
+   "for": "Entering the dungeon without any weapon",
+   "reward": "Bronze Weapon Box",
+   "earnedBy": "Carl",
+   "floor": 1,
+   "note": ""
+  },
+  {
+   "name": "Loner",
+   "unnamed": false,
+   "for": "Entering without another human for company",
+   "reward": "none",
+   "earnedBy": "Carl",
+   "floor": 1,
+   "note": ""
+  },
+  {
+   "name": "Unnamed achievement",
+   "unnamed": true,
+   "for": "Being the first cat ever to enter the dungeon",
+   "reward": "Legendary Quadruped Box",
+   "earnedBy": "Donut",
+   "floor": 1,
+   "note": ""
+  },
+  {
+   "name": "Unnamed achievement",
+   "unnamed": true,
+   "for": "Being the first crawler to drive a van into the dungeon",
+   "reward": "not stated",
+   "earnedBy": "another crawler",
+   "floor": 1,
+   "note": ""
+  },
+  {
+   "name": "Unnamed achievement",
+   "unnamed": true,
+   "for": "Entering the dungeon in the middle of a fight with a relative",
+   "reward": "Legendary That's the Spirit! Box",
+   "earnedBy": "another crawler",
+   "floor": 1,
+   "note": ""
+  },
+  {
+   "name": "Battlefield Construction",
+   "unnamed": false,
+   "for": "Building a crafted structure and using it in a fight",
+   "reward": "Silver Mechanic's Box",
+   "earnedBy": "?",
+   "floor": 1,
+   "note": ""
+  },
+  {
+   "name": "Bitchmeat!",
+   "unnamed": false,
+   "for": "Getting attacked by another crawler inside a safe room",
+   "reward": "none",
+   "earnedBy": "?",
+   "floor": 1,
+   "note": ""
+  },
+  {
+   "name": "Boom!",
+   "unnamed": false,
+   "for": "Setting off an explosion for the first time",
+   "reward": "Silver Goblin Box",
+   "earnedBy": "Carl",
+   "floor": 1,
+   "note": ""
+  },
+  {
+   "name": "Borough Boss!",
+   "unnamed": false,
+   "for": "Tracking down a borough boss",
+   "reward": "none",
+   "earnedBy": "?",
+   "floor": 1,
+   "note": ""
+  },
+  {
+   "name": "Boss Babe",
+   "unnamed": false,
+   "for": "Landing a first hit on a dungeon boss",
+   "reward": "none",
+   "earnedBy": "?",
+   "floor": 1,
+   "note": ""
+  },
+  {
+   "name": "It Burns Dunnit?",
+   "unnamed": false,
+   "for": "Trying to punch a slime",
+   "reward": "probably none",
+   "earnedBy": "?",
+   "floor": 1,
+   "note": ""
+  },
+  {
+   "name": "Podophilia!",
+   "unnamed": false,
+   "for": "Stomping an enemy to death with bare feet for the first time",
+   "reward": "Gold Shoe Box",
+   "earnedBy": "Carl",
+   "floor": 1,
+   "note": ""
+  },
+  {
+   "name": "This Little Piggy Went to Market!",
+   "unnamed": false,
+   "for": "A foot-themed feat that delights the unseen showrunner (\"daddy\")",
+   "reward": "Platinum Shoe Box",
+   "earnedBy": "Carl",
+   "floor": 1,
+   "note": ""
+  },
+  {
+   "name": "Two Chicks at the Same Time",
+   "unnamed": false,
+   "for": "Killing two mobs using nothing but your own body",
+   "reward": "Gold Brawler's Box",
+   "earnedBy": "Carl",
+   "floor": 1,
+   "note": ""
+  },
+  {
+   "name": "You Monster!",
+   "unnamed": false,
+   "for": "Killing a child",
+   "reward": "Bronze Asshole's Box",
+   "earnedBy": "Carl (goblin workshop)",
+   "floor": 1,
+   "note": ""
+  },
+  {
+   "name": "You've Inflicted Damage on a Mob",
+   "unnamed": false,
+   "for": "Doing damage for the very first time",
+   "reward": "none",
+   "earnedBy": "Carl and Donut",
+   "floor": 1,
+   "note": ""
+  },
+  {
+   "name": "You've killed a mob!",
+   "unnamed": false,
+   "for": "Getting a first kill, which switches on experience",
+   "reward": "can now earn experience",
+   "earnedBy": "Carl and Donut",
+   "floor": 1,
+   "note": ""
+  },
+  {
+   "name": "You've killed a mob a higher level than yourself!",
+   "unnamed": false,
+   "for": "Killing a higher-level mob for the first time",
+   "reward": "Bronze Adventurer Box",
+   "earnedBy": "Carl",
+   "floor": 1,
+   "note": ""
+  },
+  {
+   "name": "You've Killed an Armed Mob with Your Bare Fucking Hands!",
+   "unnamed": false,
+   "for": "Killing an armed mob bare-handed for the first time",
+   "reward": "Bronze Weapon Box",
+   "earnedBy": "Carl",
+   "floor": 1,
+   "note": ""
+  },
+  {
+   "name": "War Criminal",
+   "unnamed": false,
+   "for": "Killing more than 20 non-combatant NPCs in a single attack",
+   "reward": "Gold Asshole's Box",
+   "earnedBy": "Carl (goblin workshop)",
+   "floor": 1,
+   "note": ""
+  },
+  {
+   "name": "Unnamed achievement",
+   "unnamed": true,
+   "for": "Being one of the crawlers who took down the first borough boss",
+   "reward": "Platinum Weapon Box",
+   "earnedBy": "?",
+   "floor": 1,
+   "note": ""
+  },
+  {
+   "name": "Unnamed achievement",
+   "unnamed": true,
+   "for": "Dealing melee damage for the first time (with conditions)",
+   "reward": "Silver Adventurer Box",
+   "earnedBy": "?",
+   "floor": 1,
+   "note": ""
+  },
+  {
+   "name": "Unnamed achievement",
+   "unnamed": true,
+   "for": "Finishing a boss fight with under 5% health left",
+   "reward": "Silver Survivor's Box",
+   "earnedBy": "?",
+   "floor": 1,
+   "note": ""
+  },
+  {
+   "name": "Unnamed achievement",
+   "unnamed": true,
+   "for": "Finishing a boss fight with under 10% health left",
+   "reward": "Bronze Survivor's Box",
+   "earnedBy": "?",
+   "floor": 1,
+   "note": ""
+  },
+  {
+   "name": "Unnamed achievement",
+   "unnamed": true,
+   "for": "Being the first in your party to kill another crawler",
+   "reward": "Savage Box",
+   "earnedBy": "?",
+   "floor": 1,
+   "note": ""
+  },
+  {
+   "name": "Unnamed achievement",
+   "unnamed": true,
+   "for": "Killing a borough boss (with extra variants for doing it fast, with another party, or with 10+ minions)",
+   "reward": "Silver Boss Box",
+   "earnedBy": "?",
+   "floor": 1,
+   "note": ""
+  },
+  {
+   "name": "Unnamed achievement",
+   "unnamed": true,
+   "for": "Killing more than 10 mobs with one explosive",
+   "reward": "Silver Goblin Box",
+   "earnedBy": "Carl",
+   "floor": 1,
+   "note": ""
+  },
+  {
+   "name": "Unnamed achievement",
+   "unnamed": true,
+   "for": "Killing more than 15 mobs with a single attack",
+   "reward": "Gold Crowd Control Box",
+   "earnedBy": "?",
+   "floor": 1,
+   "note": ""
+  },
+  {
+   "name": "Unnamed achievement",
+   "unnamed": true,
+   "for": "Killing over 100 mobs wandering the maze",
+   "reward": "not stated",
+   "earnedBy": "?",
+   "floor": 1,
+   "note": ""
+  },
+  {
+   "name": "Bully and a Thief",
+   "unnamed": false,
+   "for": "Stealing from a crawler of lower level than you",
+   "reward": "Bronze Asshole's Box",
+   "earnedBy": "?",
+   "floor": 1,
+   "note": ""
+  },
+  {
+   "name": "Fall Into an Obvious Trap",
+   "unnamed": false,
+   "for": "Blundering into an obvious trap for the first time",
+   "reward": "none",
+   "earnedBy": "?",
+   "floor": 1,
+   "note": ""
+  },
+  {
+   "name": "Level-Up, Baby!",
+   "unnamed": false,
+   "for": "Reaching level 2",
+   "reward": "none",
+   "earnedBy": "Carl and Donut",
+   "floor": 1,
+   "note": ""
+  },
+  {
+   "name": "Loot",
+   "unnamed": false,
+   "for": "Putting on gear found in the dungeon for the first time",
+   "reward": "none",
+   "earnedBy": "?",
+   "floor": 1,
+   "note": ""
+  },
+  {
+   "name": "Oooh, Magic",
+   "unnamed": false,
+   "for": "Wearing magical gear for the first time",
+   "reward": "Bronze Adventurer Box",
+   "earnedBy": "?",
+   "floor": 1,
+   "note": ""
+  },
+  {
+   "name": "You Found Stairs!",
+   "unnamed": false,
+   "for": "Locating a stairwell down to the second floor",
+   "reward": "none",
+   "earnedBy": "Carl and Donut",
+   "floor": 1,
+   "note": ""
+  },
+  {
+   "name": "You've Discovered and Read an Official Dungeon Sign",
+   "unnamed": false,
+   "for": "Finding a tutorial guild hall sign",
+   "reward": "HUD and minimap upgrades",
+   "earnedBy": "Carl",
+   "floor": 1,
+   "note": ""
+  },
+  {
+   "name": "You've Entered a Guildhall!",
+   "unnamed": false,
+   "for": "Walking into a tutorial guild hall for the first time",
+   "reward": "none",
+   "earnedBy": "Carl and Donut",
+   "floor": 1,
+   "note": ""
+  },
+  {
+   "name": "Unnamed achievement",
+   "unnamed": true,
+   "for": "Being among the first 100 crawlers to get Magic Missile to level 3",
+   "reward": "Gold Magic Item Box",
+   "earnedBy": "Donut",
+   "floor": 1,
+   "note": ""
+  },
+  {
+   "name": "Unnamed achievement",
+   "unnamed": true,
+   "for": "Storing more than a ton of weight in your inventory (another tier for 10 tons)",
+   "reward": "Gold Looter Box",
+   "earnedBy": "?",
+   "floor": 1,
+   "note": ""
+  },
+  {
+   "name": "Unnamed achievement",
+   "unnamed": true,
+   "for": "Charming several dungeon mobs",
+   "reward": "Gold Beguiler Box",
+   "earnedBy": "?",
+   "floor": 1,
+   "note": ""
+  },
+  {
+   "name": "Unnamed achievement",
+   "unnamed": true,
+   "for": "Finding a safe room for the first time",
+   "reward": "Silver Adventurer Box",
+   "earnedBy": "?",
+   "floor": 1,
+   "note": ""
+  },
+  {
+   "name": "Unnamed achievement",
+   "unnamed": true,
+   "for": "Looting a corpse for the first time",
+   "reward": "Bronze Adventurer Box",
+   "earnedBy": "?",
+   "floor": 1,
+   "note": ""
+  },
+  {
+   "name": "Unnamed achievement",
+   "unnamed": true,
+   "for": "Riding the Goblin Copper Chopper for more than five hours",
+   "reward": "not stated",
+   "earnedBy": "Carl and Donut",
+   "floor": 1,
+   "note": ""
+  },
+  {
+   "name": "Wait, Bosses Can Leave Their Rooms?",
+   "unnamed": false,
+   "for": "Seeing a boss walk out of its own room",
+   "reward": "none",
+   "earnedBy": "Carl and Donut",
+   "floor": 2,
+   "note": ""
+  },
+  {
+   "name": "Dungeonpreneur",
+   "unnamed": false,
+   "for": "Inventing a weapon, potion or device that stacks in inventory",
+   "reward": "a gold coin for every kill another crawler makes with it",
+   "earnedBy": "Carl (Jug O'Boom)?",
+   "floor": 2,
+   "note": ""
+  },
+  {
+   "name": "What Goes Up",
+   "unnamed": false,
+   "for": "Getting hit by the Reverse Gravity spell and living",
+   "reward": "none",
+   "earnedBy": "?",
+   "floor": 2,
+   "note": ""
+  },
+  {
+   "name": "Like a Moth to the Flame",
+   "unnamed": false,
+   "for": "Damaging a mob 75 or more levels above you",
+   "reward": "Platinum Lucky Bastard Box",
+   "earnedBy": "Carl?",
+   "floor": 2,
+   "note": ""
+  },
+  {
+   "name": "Grease Monkey",
+   "unnamed": false,
+   "for": "Building and deploying something with wheels",
+   "reward": "Silver Mechanic's Box",
+   "earnedBy": "Carl?",
+   "floor": 2,
+   "note": ""
+  },
+  {
+   "name": "You Call That a Trap?",
+   "unnamed": false,
+   "for": "Building a trap",
+   "reward": "Gold Sapper's Box",
+   "earnedBy": "Carl",
+   "floor": 2,
+   "note": ""
+  },
+  {
+   "name": "I'll Take the Ceramic Dalmatian, Pat!",
+   "unnamed": false,
+   "for": "Discovering a reward room",
+   "reward": "none",
+   "earnedBy": "Carl and Donut",
+   "floor": 2,
+   "note": ""
+  },
+  {
+   "name": "Menagerie",
+   "unnamed": false,
+   "for": "Discovering a pet reward room",
+   "reward": "none",
+   "earnedBy": "Carl and Donut",
+   "floor": 2,
+   "note": ""
+  },
+  {
+   "name": "PETA Enthusiast",
+   "unnamed": false,
+   "for": "Calming a non-sapient enemy and then having it fight for you",
+   "reward": "a jokey blessing from a famous animal lover",
+   "earnedBy": "Carl? (the dingoes)",
+   "floor": 2,
+   "note": ""
+  }
+ ],
+ "floorMaps": [
+  {
+   "number": 1,
+   "name": "The First Floor (Tutorial)",
+   "layout": "An enormous underground grid of identical square blocks; wide torch-lit arteries run between the blocks, and inside each block is a tangle of narrower halls, tunnels and dead ends split into four neighborhoods, each with its own mob type and boss chamber. Region sections are sealed off from each other.",
+   "colors": [
+    "torch orange",
+    "damp stone grey",
+    "lichen green"
+   ],
+   "rooms": [
+    {
+     "name": "Tutorial Guild Hall (Mordecai's)",
+     "kind": "guild hall",
+     "desc": "Carl and Donut flee a Goblin Murder Dozer into it, kill a goblin to earn entry, meet Mordecai, unlock their HUD and open their first loot boxes"
+    },
+    {
+     "name": "Tally's safe room",
+     "kind": "safe room",
+     "desc": "A restaurant-style safe room run by the Bopca Protector Tally, where they eat, sleep and Donut gets the Talisman of the Slate Butterfly"
+    },
+    {
+     "name": "Hoarder's boss chamber",
+     "kind": "boss room",
+     "desc": "A large room where Carl's goblin dynamite kicks off their first boss fight against the Hoarder"
+    },
+    {
+     "name": "Goblin workshop",
+     "kind": "other",
+     "desc": "The goblin encampment where Carl trades llama meth to Rory and Lorelai for the Goblin Copper Chopper, then loots it and blows up a room of goblin babies"
+    },
+    {
+     "name": "Ambush safe room (rat-corpse trap)",
+     "kind": "safe room",
+     "desc": "Where they meet Frank Q; Carl plants an explosive in a rat corpse's inventory to foil Frank and Maggie's ambush"
+    },
+    {
+     "name": "The Juicer's chamber",
+     "kind": "boss room",
+     "desc": "Boss room of the troglodyte neighborhood, where they beat the level 9 Juicer"
+    },
+    {
+     "name": "Training guild",
+     "kind": "guild hall",
+     "desc": "After the Juicer, Donut learns Puddle Jumper and Carl finally gets gauntlets; gods and bosses are explained"
+    },
+    {
+     "name": "Ball of Swine arena (with the redoubt and stairwell)",
+     "kind": "boss room",
+     "desc": "Meadow Lark's base; Carl, Donut, Agatha and the Meadow Lark staff kill the Ball of Swine from a fortified redoubt and claim the stairwell inside"
+    },
+    {
+     "name": "Production Trailer",
+     "kind": "other",
+     "desc": "Off-floor set where Lexis preps them before Dungeon Crawler After Hours with Odette"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "name": "The Second Floor (Tutorial)",
+   "layout": "A near copy of Floor 1, a grid of quadrants with narrower, rougher arteries and curving inner tunnels of white floors and cracking cinderblock walls; bosses can now leave their rooms, and the Rev-Up moonshine storyline runs through several neighborhoods.",
+   "colors": [
+    "white cinderblock",
+    "rust orange lichen",
+    "Rev-Up red"
+   ],
+   "rooms": [
+    {
+     "name": "French storm-shelter safe room",
+     "kind": "safe room",
+     "desc": "An unstaffed shelter with dusty cots where they start; Donut joins the Dungeon Book of the Floor Club through its new mailbox"
+    },
+    {
+     "name": "Krakaren Clone lair (Rev-Up quadrant)",
+     "kind": "boss room",
+     "desc": "The moonshine boss leaves its lair to hunt them; Carl blows it up and nearly dies, and its death sets off a Brindle Grub infestation"
+    },
+    {
+     "name": "Mordecai's guild room",
+     "kind": "guild hall",
+     "desc": "Where the now-Bugaboo Mordecai patches Carl up and Zev first appears"
+    },
+    {
+     "name": "Meadow Lark hallway",
+     "kind": "other",
+     "desc": "The corridor where Jack urinates on the wall, summoning the Rage Elemental that kills Yolanda while Carl saves Elle"
+    },
+    {
+     "name": "Stairwell (Bomb Chicken run)",
+     "kind": "stairwell",
+     "desc": "Carl drives the Bomb Chicken and lures the level 93 Rage Elemental into the stairwell, where descent rules dissolve it and Meadow Lark gets down"
+    },
+    {
+     "name": "Death Watch Extreme Dungeon Mayhem set",
+     "kind": "other",
+     "desc": "Off-floor game-show set where the Maestro bullies Li Jun and Zhang and Carl gambles his star value to get them out"
+    },
+    {
+     "name": "Kobold pit-fighting arena",
+     "kind": "boss room",
+     "desc": "Ralph the Frenzied Gerbil's arena; Carl feeds the caged dingoes so they won't fight, then squishes Ralph"
+    },
+    {
+     "name": "Pet reward room",
+     "kind": "other",
+     "desc": "Beyond Ralph's arena, ten caged creatures; Donut picks the egg that hatches into Mongo"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1635 @@
+{
+ "number": 8,
+ "title": "A Parade of Horribles",
+ "published": "May 2026",
+ "floorsText": "Tenth Floor (\"Don't Come in Last\", vehicle races over 7 heats) AND Eleventh Floor (\"A Parade of Horribles\", parade floats plus arena boss fight). The book ends as the survivors head down to Floor 12.",
+ "floors": [
+  10,
+  11
+ ],
+ "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/A_Parade_of_Horribles_(Book)",
+ "summary": "The tenth floor is a seven-heat vehicle race where the last team in each heat loses its protection, and Carl soon realises the floor is really a purge of NPCs who have woken up. Between heats he goes off script on live television, the team helps smuggle crawlers into a hidden pocket world that might lead out of the dungeon, and a long-promised monster finally wakes. The eleventh floor ends with a parade and an arena battle in which Carl turns the gods against each other.",
+ "keyMoments": [
+  "Opening interlude: Princess Chandra, Donut's new Naga lawyer, uses a widow's loophole to declare herself Carl's wife and make him Donut's beneficiary, as part of her own plan to escape the Naga home system.",
+  "On the tenth floor 5,501 crawlers remain. Floor 10 is a seven-heat vehicle race against mostly awakened NPC teams; the last team in a heat loses its protection. Donut becomes an Assassin of Sekhmet, Carl picks a food truck, and the NPC Hedy runs their garage. Carl figures out the floor is a purge of awakened NPCs.",
+  "Heat 1: the Royal Court of Princess Donut tows the bugbear team Free Love over the line. Heat 2: Carl climbs into the pouch of the boss Prison Pocket wearing a kangaroo corpse suit and blows it up from inside, though he is stuck in the costume for 12 hours.",
+  "Mordecai is now a shadow mimic (Moon Reaper form); seeing him kills Rend, who comes back stronger. The AI rants in Donut's item text, and Rishi's belongings get dumped into the safe room.",
+  "On the Plenty of Plenty talk show Carl goes off script and tells the whole galaxy on live TV that the AI has lost control of the gods. The goat herd panics, and Harbinger tries to shoot Carl before the AI kills him.",
+  "Heat 3, a downhill run through raining sugar hermits, ends with Carl and Donut in first place. Eris visits, offers protection from Emberus, points Carl to Akuma, and shows him a five-sided coin; Carl grabs the \"chaos\" side.",
+  "Akuma explains the Pineapple Cabaret, a hidden pocket dimension built by ex-crawlers Herot and Minerva that might let people out of the dungeon. The team works out how to smuggle crawlers in via cleaner bots sold through the shop; Li Na, who has lost her mind, goes first, and about 200 crawlers (Zhang, Tran, Bautista among them) follow.",
+  "Heat 4 (jungle, then Satan's Water Park): the hired mercenaries die, Carl's traps kill team One Fine Pig but spare their pig Penelope, Lucienne of Team Sparkles is killed at the finish, and Lucia announces that the goddess Chalchiuhtlicue (\"Chachi\") is present.",
+  "Carl and Donut sing \"Take On Me\" to get into the Stage Performance Guild (amid a bar brawl) to find half of Dong's friend Corcunda. In Heat 5 they reunite Corcunda's halves; the god Grull comes to smite him, and Dong and Corcunda die together charging the god.",
+  "Heat 6 runs through a shrunken apartment building whose rooms show \"what if\" tragedies from the crawlers' lives; Prepotente nearly quits after seeing his \"mother\" Miriam Dom. Linus is unmasked as his twin Minus, a Syndicate assassin, and is sent away.",
+  "Many crawlers take deals at the Outreach Guild. In the final heat Scolopendra launches the first of her nine-tier attacks and turns Carl into a dachshund; Carl blasts a path to the rooftop portals; Britney kills Osvaldo and takes Ysalte's memorial crystal.",
+  "Using a Wheel of Fortune \"Nothing\" space in the casino, crawlers stuck in heats with other crawlers escape through a portal (Chris, Britney, Louis and others); shadow mimics ambush the group there.",
+  "Only 23 crawlers go on to Floor 11. Donut becomes an Elite Gurkha Warrior. Chaco is forced to be parade Grand Master; the AI rips his wings off and, speaking through Grigori, explains that it is a Primal and tells the history of the Eulogist.",
+  "In the arena Carl turns Penelope into a crawler, drags in Scolopendra and Khepri as his stand-ins, and tells Emberus that Khepri (and Carl himself) caused his son's death. Taranis kills Emberus for hurting Penelope; Carl turns Scolopendra into a puddle with a bomb fused with a pet biscuit; Eris, Khepri and Taranis leave.",
+  "The crawlers win, a level-1 \"Sexy Scolopendra\" joins the party, and a Kyryap tracking dart claims Carl. In the epilogues the Ascendency Game countdown starts, and Louis, Chris, Britney and Pontiff find themselves in Sheol rather than the Cabaret."
+ ],
+ "chapterCount": 98,
+ "characters": [
+  {
+   "id": "carl",
+   "name": "Carl",
+   "kind": "crawler",
+   "species": "Primal? (briefly a dachshund)",
+   "role": "food-truck driver and planner",
+   "note": "Rejects his deal, kills Prison Pocket, outs the AI's loss of control on live TV, beats Scolopendra in the arena",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "Interlude (Chandra)",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "10",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "20",
+    "21",
+    "23",
+    "24",
+    "25",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "35",
+    "36",
+    "37",
+    "39",
+    "40",
+    "41",
+    "42",
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51",
+    "52",
+    "53",
+    "54",
+    "56",
+    "57",
+    "58",
+    "59",
+    "60",
+    "61",
+    "62",
+    "63",
+    "65",
+    "66",
+    "67",
+    "69",
+    "70",
+    "71",
+    "72",
+    "73",
+    "74",
+    "75",
+    "76",
+    "77",
+    "78",
+    "79",
+    "80",
+    "81",
+    "82",
+    "83",
+    "84",
+    "85",
+    "86",
+    "88",
+    "89",
+    "90",
+    "91",
+    "92",
+    "93",
+    "94",
+    "95",
+    "96",
+    "97",
+    "98"
+   ],
+   "firstChapter": 1,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Carl"
+  },
+  {
+   "id": "donut",
+   "name": "Donut",
+   "kind": "crawler",
+   "species": "Cat",
+   "role": "Assassin of Sekhmet, then Elite Gurkha Warrior",
+   "note": "Team leader of the Royal Court; her pet-biscuit mistake leads to Sexy Scolopendra joining them",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "Interlude (Chandra)",
+    "1",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "11",
+    "12",
+    "14",
+    "15",
+    "16",
+    "18",
+    "21",
+    "23",
+    "25",
+    "27",
+    "28",
+    "30",
+    "32",
+    "33",
+    "40",
+    "43",
+    "44",
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51",
+    "53",
+    "56",
+    "57",
+    "59",
+    "61",
+    "62",
+    "63",
+    "64",
+    "66",
+    "69",
+    "73",
+    "74",
+    "75",
+    "76",
+    "77",
+    "81",
+    "82",
+    "85",
+    "88",
+    "89",
+    "91",
+    "96",
+    "97",
+    "98"
+   ],
+   "firstChapter": 1,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Donut"
+  },
+  {
+   "id": "mordecai",
+   "name": "Mordecai",
+   "kind": "game guide",
+   "species": "shadow mimic (Moon Reaper form), later an animistic spirit",
+   "role": "game guide",
+   "note": "Brews bard potions and works out the Cabaret smuggling plan",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "7",
+    "25",
+    "39",
+    "53",
+    "55",
+    "61",
+    "89"
+   ],
+   "firstChapter": 7,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Mordecai"
+  },
+  {
+   "id": "mongo",
+   "name": "Mongo",
+   "kind": "pet",
+   "species": "Velociraptor?",
+   "role": "Donut's pet",
+   "note": "Stays in the garage; gets a powerful new hat",
+   "status": "alive",
+   "firstBook": 2,
+   "chapters": [
+    "7",
+    "8"
+   ],
+   "firstChapter": 7,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Mongo"
+  },
+  {
+   "id": "rend",
+   "name": "Rend",
+   "kind": "pet",
+   "species": "Tummy Acher",
+   "role": "Carl's pet",
+   "note": "Dies on seeing Mordecai's Moon Reaper form, then is reborn stronger",
+   "status": "alive",
+   "firstBook": 6,
+   "chapters": [
+    "7",
+    "8",
+    "25",
+    "26"
+   ],
+   "firstChapter": 7,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Rend"
+  },
+  {
+   "id": "hedy",
+   "name": "Hedy",
+   "kind": "npc",
+   "species": "?",
+   "role": "garage attendant",
+   "note": "Repairs the food truck and helps choose upgrades",
+   "status": "alive?",
+   "firstBook": 8,
+   "chapters": [
+    "1",
+    "6",
+    "22",
+    "52"
+   ],
+   "firstChapter": 1,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Hedy"
+  },
+  {
+   "id": "dr-metcalf",
+   "name": "Dr. Metcalf",
+   "kind": "other",
+   "species": "? (vehicle GPS)",
+   "role": "truck GPS",
+   "note": "Named after Bea's fake therapist; grumpy that she never gets upgraded",
+   "status": "unknown",
+   "firstBook": 8,
+   "chapters": [
+    "17",
+    "62",
+    "67",
+    "73"
+   ],
+   "firstChapter": 17,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Dr._Metcalf"
+  },
+  {
+   "id": "bucket-boy",
+   "name": "Bucket Boy",
+   "kind": "npc",
+   "species": "?",
+   "role": "Heat 2 driver",
+   "note": "Carl teaches him to drive mid-race",
+   "status": "alive?",
+   "firstBook": null,
+   "chapters": [
+    "17",
+    "19",
+    "22",
+    "56",
+    "59"
+   ],
+   "firstChapter": 17,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Bucket_Boy"
+  },
+  {
+   "id": "gluteus-maxx",
+   "name": "Gluteus Maxx",
+   "kind": "npc",
+   "species": "?",
+   "role": "Heat 3 driver",
+   "note": "Drives high on Samantha's drugs; later leaves the floor",
+   "status": "alive?",
+   "firstBook": null,
+   "chapters": [
+    "30",
+    "31",
+    "32",
+    "59"
+   ],
+   "firstChapter": 30,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Gluteus_Max"
+  },
+  {
+   "id": "pontiff",
+   "name": "Pontiff",
+   "kind": "npc",
+   "species": "? (mercenary/stripper)",
+   "role": "Heat 6 driver",
+   "note": "Tests the Nothing portals and ends up in Sheol",
+   "status": "alive",
+   "firstBook": 8,
+   "chapters": [
+    "19",
+    "71",
+    "73",
+    "79",
+    "80",
+    "Interlude (Louis)"
+   ],
+   "firstChapter": 19,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Pontiff"
+  },
+  {
+   "id": "samantha",
+   "name": "Samantha",
+   "kind": "other",
+   "species": "demigod's head (doll body)",
+   "role": "party member",
+   "note": "Warns about Chachi; drives Heat 7; leaves with Taranis and turns up in Sheol",
+   "status": "alive",
+   "firstBook": 2,
+   "chapters": [
+    "7",
+    "30",
+    "52",
+    "69",
+    "70",
+    "81",
+    "82",
+    "83",
+    "97",
+    "Interlude (Louis)"
+   ],
+   "firstChapter": 7,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Samantha"
+  },
+  {
+   "id": "prepotente",
+   "name": "Prepotente",
+   "kind": "crawler",
+   "species": "Caprid (goat)?",
+   "role": "ally racer",
+   "note": "His memorial crystal shields everyone from Scolopendra's second attack; Taranis steals it",
+   "status": "alive",
+   "firstBook": 3,
+   "chapters": [
+    "3",
+    "14",
+    "16",
+    "41",
+    "53",
+    "63",
+    "64",
+    "70",
+    "76",
+    "77",
+    "82",
+    "92",
+    "95",
+    "98"
+   ],
+   "firstChapter": 3,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Prepotente"
+  },
+  {
+   "id": "jurgen",
+   "name": "Jurgen",
+   "kind": "crawler",
+   "species": "?",
+   "role": "Prepotente's teammate",
+   "note": "Eats mystery meat; desperate to fix Lucia because his wife is pregnant outside",
+   "status": "alive",
+   "firstBook": null,
+   "chapters": [
+    "14",
+    "58",
+    "76",
+    "82"
+   ],
+   "firstChapter": 14,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Jurgen"
+  },
+  {
+   "id": "elle-mcgibbons",
+   "name": "Elle McGibbons",
+   "kind": "crawler",
+   "species": "Frost Maiden?",
+   "role": "ally racer",
+   "note": "Unmasks Linus as an impostor; transformed by Scolopendra's first attack",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "5",
+    "15",
+    "37",
+    "56",
+    "72",
+    "76",
+    "80",
+    "82"
+   ],
+   "firstChapter": 5,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Elle_McGibbons"
+  },
+  {
+   "id": "imani",
+   "name": "Imani",
+   "kind": "crawler",
+   "species": "?",
+   "role": "ally racer",
+   "note": "Treats Dong; reopens the casino portal so trapped crawlers can escape",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "24",
+    "25",
+    "36",
+    "42",
+    "72",
+    "75",
+    "76",
+    "80",
+    "85",
+    "87"
+   ],
+   "firstChapter": 24,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Imani"
+  },
+  {
+   "id": "florin",
+   "name": "Florin",
+   "kind": "crawler",
+   "species": "?",
+   "role": "ally racer",
+   "note": "Slows Team Sparkles for Carl; carried downstairs unconscious by Lucia",
+   "status": "alive",
+   "firstBook": 3,
+   "chapters": [
+    "15",
+    "47",
+    "49",
+    "50",
+    "79",
+    "80",
+    "98"
+   ],
+   "firstChapter": 15,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Florin"
+  },
+  {
+   "id": "lucia-mar",
+   "name": "Lucia Mar",
+   "kind": "crawler",
+   "species": "?",
+   "role": "ally/racer",
+   "note": "Flips personalities; channels Chalchiuhtlicue; refuses a deal",
+   "status": "alive",
+   "firstBook": 3,
+   "chapters": [
+    "15",
+    "36",
+    "47",
+    "51",
+    "58",
+    "79",
+    "80",
+    "85",
+    "96",
+    "98"
+   ],
+   "firstChapter": 15,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Lucia_Mar"
+  },
+  {
+   "id": "louis",
+   "name": "Louis",
+   "kind": "crawler",
+   "species": "?",
+   "role": "racer",
+   "note": "Escapes through the casino portal and lands in Sheol",
+   "status": "alive",
+   "firstBook": 4,
+   "chapters": [
+    "15",
+    "45",
+    "72",
+    "80",
+    "87",
+    "Interlude (Louis)"
+   ],
+   "firstChapter": 15,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Louis"
+  },
+  {
+   "id": "britney",
+   "name": "Britney",
+   "kind": "crawler",
+   "species": "? (possessed by an axe/pickaxe)",
+   "role": "racer",
+   "note": "Kills Osvaldo, takes Ysalte's crystal, jumps through the portal to Sheol",
+   "status": "alive",
+   "firstBook": null,
+   "chapters": [
+    "15",
+    "36",
+    "79",
+    "80",
+    "83",
+    "85",
+    "Interlude (Louis)"
+   ],
+   "firstChapter": 15,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Britney"
+  },
+  {
+   "id": "chris-andrews",
+   "name": "Chris Andrews",
+   "kind": "crawler",
+   "species": "Igneous?",
+   "role": "racer",
+   "note": "Transformed by Scolopendra; first through the casino portal; ends up in Sheol",
+   "status": "alive",
+   "firstBook": 4,
+   "chapters": [
+    "15",
+    "80",
+    "82",
+    "85",
+    "Interlude (Louis)"
+   ],
+   "firstChapter": 15,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Chris_Andrews"
+  },
+  {
+   "id": "li-na",
+   "name": "Li Na",
+   "kind": "crawler",
+   "species": "?",
+   "role": "ally",
+   "note": "Goes insane and is smuggled into the Pineapple Cabaret",
+   "status": "alive",
+   "firstBook": null,
+   "chapters": [
+    "17",
+    "51",
+    "54",
+    "56",
+    "61",
+    "67",
+    "73"
+   ],
+   "firstChapter": 17,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Li_Na"
+  },
+  {
+   "id": "zhang",
+   "name": "Zhang",
+   "kind": "crawler",
+   "species": "?",
+   "role": "ally",
+   "note": "Grieves Li Na; follows her to the Cabaret",
+   "status": "alive",
+   "firstBook": null,
+   "chapters": [
+    "17",
+    "51",
+    "54",
+    "56",
+    "61",
+    "71"
+   ],
+   "firstChapter": 17,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Zhang"
+  },
+  {
+   "id": "tran",
+   "name": "Tran",
+   "kind": "crawler",
+   "species": "?",
+   "role": "ally racer",
+   "note": "His dead parents appear in the \"what if\" apartment; goes to the Cabaret",
+   "status": "alive",
+   "firstBook": null,
+   "chapters": [
+    "17",
+    "51",
+    "56",
+    "71",
+    "74"
+   ],
+   "firstChapter": 17,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Tran"
+  },
+  {
+   "id": "bautista",
+   "name": "Bautista",
+   "kind": "crawler",
+   "species": "?",
+   "role": "ally",
+   "note": "Serves tea before leaving for the Cabaret",
+   "status": "alive",
+   "firstBook": null,
+   "chapters": [
+    "15",
+    "71"
+   ],
+   "firstChapter": 15,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Bautista"
+  },
+  {
+   "id": "dong-quixote",
+   "name": "Dong Quixote",
+   "kind": "other",
+   "species": "?",
+   "role": "Royal Court member",
+   "note": "Reunites with Corcunda; they die together fighting Grull",
+   "status": "dead",
+   "firstBook": 7,
+   "chapters": [
+    "13",
+    "22",
+    "23",
+    "24",
+    "56",
+    "57",
+    "58",
+    "59",
+    "60",
+    "62",
+    "66"
+   ],
+   "firstChapter": 13,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Dong_Quixote"
+  },
+  {
+   "id": "corcunda",
+   "name": "Corcunda",
+   "kind": "npc",
+   "species": "half-ManTauR (split in two)",
+   "role": "Lady Dominators teammate",
+   "note": "His halves (Corky and Porky) are rejoined; dies with Dong",
+   "status": "dead",
+   "firstBook": 8,
+   "chapters": [
+    "13",
+    "22",
+    "23",
+    "24",
+    "26",
+    "39",
+    "58",
+    "59",
+    "60",
+    "62",
+    "64",
+    "65",
+    "66"
+   ],
+   "firstChapter": 13,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Corcunda"
+  },
+  {
+   "id": "splash-zone",
+   "name": "Splash Zone",
+   "kind": "other",
+   "species": "?",
+   "role": "ally",
+   "note": "Leaves the floor after visiting Hamed",
+   "status": "unknown",
+   "firstBook": 7,
+   "chapters": [
+    "7",
+    "59"
+   ],
+   "firstChapter": 7,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Splash_Zone"
+  },
+  {
+   "id": "rosetta-thagra",
+   "name": "Rosetta Thagra",
+   "kind": "other",
+   "species": "?",
+   "role": "ally",
+   "note": "Hires mercenaries; tells the Scavenger myth",
+   "status": "alive",
+   "firstBook": 6,
+   "chapters": [
+    "7",
+    "26",
+    "33",
+    "34",
+    "53",
+    "55",
+    "69"
+   ],
+   "firstChapter": 7,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Rosetta_Thagra"
+  },
+  {
+   "id": "tipid",
+   "name": "Tipid",
+   "kind": "other",
+   "species": "?",
+   "role": "ally",
+   "note": "Memory wiped but still helpful; solves the karaoke-guild puzzle",
+   "status": "alive",
+   "firstBook": null,
+   "chapters": [
+    "7",
+    "26",
+    "33",
+    "34",
+    "39",
+    "53",
+    "59",
+    "74"
+   ],
+   "firstChapter": 7,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Tipid"
+  },
+  {
+   "id": "radoslav",
+   "name": "Radoslav",
+   "kind": "npc",
+   "species": "Bugbear?",
+   "role": "Team Free Love racer",
+   "note": "Towed to safety in Heat 1; eliminated when Carl blows their van in Heat 6",
+   "status": "dead?",
+   "firstBook": 8,
+   "chapters": [
+    "4",
+    "18",
+    "52"
+   ],
+   "firstChapter": 4,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Radoslav"
+  },
+  {
+   "id": "jasha",
+   "name": "Jasha",
+   "kind": "npc",
+   "species": "Bugbear?",
+   "role": "Team Free Love racer",
+   "note": "Ally who rescues Dwight; eliminated in Heat 6",
+   "status": "dead?",
+   "firstBook": 8,
+   "chapters": [
+    "4",
+    "18",
+    "51",
+    "52"
+   ],
+   "firstChapter": 4,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Jasha"
+  },
+  {
+   "id": "dwight",
+   "name": "Dwight",
+   "kind": "npc",
+   "species": "?",
+   "role": "Team Sparkles racer",
+   "note": "Rude rival; starts the bar brawl",
+   "status": "alive?",
+   "firstBook": 8,
+   "chapters": [
+    "5",
+    "52",
+    "56",
+    "57"
+   ],
+   "firstChapter": 5,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Dwight"
+  },
+  {
+   "id": "lucienne",
+   "name": "Lucienne",
+   "kind": "npc",
+   "species": "?",
+   "role": "Team Sparkles racer",
+   "note": "Crushed against the finish-line barrier on the hood of Carl's truck",
+   "status": "dead",
+   "firstBook": 8,
+   "chapters": [
+    "5",
+    "50"
+   ],
+   "firstChapter": 5,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Lucienne"
+  },
+  {
+   "id": "chiyome",
+   "name": "Chiyome",
+   "kind": "npc",
+   "species": "Razor Fox",
+   "role": "leader of The Wild Hunt",
+   "note": "Joins Carl's plan; her team is eliminated in Heat 3",
+   "status": "dead?",
+   "firstBook": 8,
+   "chapters": [
+    "12",
+    "18",
+    "32"
+   ],
+   "firstChapter": 12,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Chiyome"
+  },
+  {
+   "id": "genesis",
+   "name": "Genesis",
+   "kind": "npc",
+   "species": "womantaur",
+   "role": "Lady Dominators racer",
+   "note": "Helps kill Prison Pocket's engineer for Carl",
+   "status": "alive?",
+   "firstBook": 8,
+   "chapters": [
+    "13",
+    "21"
+   ],
+   "firstChapter": 13,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Genesis"
+  },
+  {
+   "id": "rapture",
+   "name": "Rapture",
+   "kind": "npc",
+   "species": "womantaur",
+   "role": "Lady Dominators racer",
+   "note": "Calls a temporary alliance against the boss",
+   "status": "alive?",
+   "firstBook": 8,
+   "chapters": [
+    "13",
+    "18",
+    "21"
+   ],
+   "firstChapter": 13,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Rapture"
+  },
+  {
+   "id": "nico",
+   "name": "Nico",
+   "kind": "npc",
+   "species": "Tigran",
+   "role": "One Fine Pig racer",
+   "note": "Runs down Carl's mercenaries; killed by Carl's traps",
+   "status": "dead",
+   "firstBook": 8,
+   "chapters": [
+    "19",
+    "44",
+    "46",
+    "47"
+   ],
+   "firstChapter": 19,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Nico"
+  },
+  {
+   "id": "penelope",
+   "name": "Penelope",
+   "kind": "npc",
+   "species": "pig",
+   "role": "One Fine Pig's partner, then Carl's party member",
+   "note": "Made a crawler by an enhanced pet biscuit; used to bait Taranis; told to take a deal",
+   "status": "alive",
+   "firstBook": 8,
+   "chapters": [
+    "19",
+    "44",
+    "46",
+    "53",
+    "90",
+    "93",
+    "94",
+    "95",
+    "96",
+    "98"
+   ],
+   "firstChapter": 19,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Penelope"
+  },
+  {
+   "id": "osvaldo",
+   "name": "Osvaldo",
+   "kind": "other",
+   "species": "?",
+   "role": "rival racer",
+   "note": "Holds Ysalte's memorial crystal; killed by Britney",
+   "status": "dead",
+   "firstBook": 7,
+   "chapters": [
+    "40",
+    "41",
+    "48",
+    "51",
+    "73",
+    "76",
+    "77",
+    "79",
+    "83"
+   ],
+   "firstChapter": 40,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Osvaldo"
+  },
+  {
+   "id": "finley",
+   "name": "Finley",
+   "kind": "npc",
+   "species": "?",
+   "role": "Helix mercenary driver",
+   "note": "Run over by One Fine Pig",
+   "status": "dead",
+   "firstBook": 8,
+   "chapters": [
+    "34",
+    "44"
+   ],
+   "firstChapter": 34,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Finley"
+  },
+  {
+   "id": "jamal",
+   "name": "Jamal",
+   "kind": "crawler",
+   "species": "?",
+   "role": "team member",
+   "note": "Donut coaxes him down from the garage ceiling; rides in the final heat",
+   "status": "alive?",
+   "firstBook": null,
+   "chapters": [
+    "44",
+    "81"
+   ],
+   "firstChapter": 44,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Jamal"
+  },
+  {
+   "id": "jacobus",
+   "name": "Jacobus",
+   "kind": "other",
+   "species": "?",
+   "role": "Imani's ally",
+   "note": "Imani's card for him becomes permanent; transformed by the attack",
+   "status": "alive",
+   "firstBook": 6,
+   "chapters": [
+    "36",
+    "82"
+   ],
+   "firstChapter": 36,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Jacobus"
+  },
+  {
+   "id": "grigori-the-placid",
+   "name": "Grigori The Placid",
+   "kind": "npc",
+   "species": "human",
+   "role": "fleshmancer",
+   "note": "Rejoins Corcunda; the AI speaks through him at the parade",
+   "status": "alive",
+   "firstBook": 8,
+   "chapters": [
+    "54",
+    "62",
+    "65",
+    "92"
+   ],
+   "firstChapter": 54,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Grigori_The_Placid"
+  },
+  {
+   "id": "linus",
+   "name": "Linus",
+   "kind": "other",
+   "species": "?",
+   "role": "Elle's fan",
+   "note": "The only tourist on the planet; actually his twin Minus in disguise",
+   "status": "dead",
+   "firstBook": 8,
+   "chapters": [
+    "15",
+    "Interlude (Minus)",
+    "71",
+    "72"
+   ],
+   "firstChapter": 15,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Linus"
+  },
+  {
+   "id": "minus",
+   "name": "Minus",
+   "kind": "alien",
+   "species": "?",
+   "role": "Syndicate assassin",
+   "note": "Posed as Linus to kill Imani and Louis; exposed and sent off planet",
+   "status": "alive",
+   "firstBook": 8,
+   "chapters": [
+    "Interlude (Minus)",
+    "72"
+   ],
+   "firstChapter": 72,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Minus"
+  },
+  {
+   "id": "akuma",
+   "name": "Akuma",
+   "kind": "npc",
+   "species": "War Mage",
+   "role": "War Mage Rebellion leader",
+   "note": "Reveals the Pineapple Cabaret and the shop exploit",
+   "status": "alive",
+   "firstBook": 7,
+   "chapters": [
+    "23",
+    "35",
+    "37",
+    "38",
+    "39",
+    "41",
+    "55",
+    "79"
+   ],
+   "firstChapter": 23,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Akuma"
+  },
+  {
+   "id": "herot",
+   "name": "Herot",
+   "kind": "other",
+   "species": "?",
+   "role": "co-creator of the Pineapple Cabaret",
+   "note": "Trapped inside, buys cleaner bots to pull people in",
+   "status": "alive",
+   "firstBook": 8,
+   "chapters": [
+    "38",
+    "55",
+    "61",
+    "79",
+    "80"
+   ],
+   "firstChapter": 38,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Herot"
+  },
+  {
+   "id": "zev",
+   "name": "Zev",
+   "kind": "showrunner",
+   "species": "Kua-Tin?",
+   "role": "announcer/PR handler",
+   "note": "Explains the race rules; locked down after a goddess appears",
+   "status": "alive",
+   "firstBook": 2,
+   "chapters": [
+    "2",
+    "23",
+    "40",
+    "47",
+    "78",
+    "88"
+   ],
+   "firstChapter": 2,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Zev"
+  },
+  {
+   "id": "cascadia",
+   "name": "Cascadia",
+   "kind": "showrunner",
+   "species": "?",
+   "role": "announcer",
+   "note": "Drunk on-air rants; her \"medicine\" summons a goddess",
+   "status": "alive",
+   "firstBook": null,
+   "chapters": [
+    "23",
+    "68",
+    "78"
+   ],
+   "firstChapter": 23,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Cascadia"
+  },
+  {
+   "id": "damien",
+   "name": "Damien",
+   "kind": "showrunner",
+   "species": "?",
+   "role": "announcer",
+   "note": "Gives the pre-final-heat announcement",
+   "status": "alive",
+   "firstBook": null,
+   "chapters": [
+    "78"
+   ],
+   "firstChapter": 78,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Damien"
+  },
+  {
+   "id": "chaco",
+   "name": "Chaco",
+   "kind": "showrunner",
+   "species": "Pterolykos",
+   "role": "parade Grand Master",
+   "note": "Breaks down reading the AI's script; the AI tears off his wings",
+   "status": "alive",
+   "firstBook": 6,
+   "chapters": [
+    "88",
+    "92"
+   ],
+   "firstChapter": 88,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Chaco"
+  },
+  {
+   "id": "lexis",
+   "name": "Lexis",
+   "kind": "showrunner",
+   "species": "Caprid?",
+   "role": "Plenty of Plenty host",
+   "note": "Warns Carl that OIPAN controls the orbiting ships",
+   "status": "alive",
+   "firstBook": null,
+   "chapters": [
+    "27"
+   ],
+   "firstChapter": 27,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Lexis"
+  },
+  {
+   "id": "gamori",
+   "name": "Gamori",
+   "kind": "alien",
+   "species": "Caprid",
+   "role": "Plenty matriarch",
+   "note": "Knew the truth about the gods but kept it from the herd",
+   "status": "alive",
+   "firstBook": 8,
+   "chapters": [
+    "29"
+   ],
+   "firstChapter": 29,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Gamori"
+  },
+  {
+   "id": "harbinger",
+   "name": "Harbinger",
+   "kind": "alien",
+   "species": "Caprid",
+   "role": "exiled Plenty liaison",
+   "note": "Tries to shoot Carl on air; killed by the AI",
+   "status": "dead",
+   "firstBook": 6,
+   "chapters": [
+    "29"
+   ],
+   "firstChapter": 29,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Harbinger"
+  },
+  {
+   "id": "orren",
+   "name": "Orren",
+   "kind": "showrunner",
+   "species": "?",
+   "role": "Syndicate official",
+   "note": "Tries to feed Carl a script on live TV",
+   "status": "alive",
+   "firstBook": 6,
+   "chapters": [
+    "28"
+   ],
+   "firstChapter": 28,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Orren"
+  },
+  {
+   "id": "victory",
+   "name": "Victory",
+   "kind": "alien",
+   "species": "Orc?",
+   "role": "Prime Minister",
+   "note": "Watches the parade's aftermath and the Ascendency countdown",
+   "status": "alive",
+   "firstBook": null,
+   "chapters": [
+    "28",
+    "Interlude (Prime Minister Victory)"
+   ],
+   "firstChapter": 28,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Victory"
+  },
+  {
+   "id": "quasar",
+   "name": "Quasar",
+   "kind": "other",
+   "species": "?",
+   "role": "Carl's lawyer",
+   "note": "Hires help to take Chandra down after she attacks his niece",
+   "status": "alive",
+   "firstBook": null,
+   "chapters": [
+    "Interlude (Quasar)"
+   ],
+   "firstChapter": null,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Quasar"
+  },
+  {
+   "id": "chandra",
+   "name": "Chandra",
+   "kind": "alien",
+   "species": "Naga",
+   "role": "Donut's lawyer, Carl's self-declared wife",
+   "note": "Schemes to escape her home system; sends goons after Quasar's family",
+   "status": "alive",
+   "firstBook": 7,
+   "chapters": [
+    "Interlude (Chandra)",
+    "Interlude (Quasar)"
+   ],
+   "firstChapter": null,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Chandra"
+  },
+  {
+   "id": "eris",
+   "name": "Eris",
+   "kind": "god",
+   "species": "?",
+   "role": "goddess of chaos",
+   "note": "Offers Carl a bargain, then swaps everyone's inventories in the arena and leaves",
+   "status": "alive",
+   "firstBook": 7,
+   "chapters": [
+    "35",
+    "36",
+    "96",
+    "97"
+   ],
+   "firstChapter": 35,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Eris"
+  },
+  {
+   "id": "taranis",
+   "name": "Taranis",
+   "kind": "god",
+   "species": "?",
+   "role": "god",
+   "note": "In love with Penelope; kills Emberus; leaves with Samantha and Krakaren Prime",
+   "status": "alive",
+   "firstBook": 8,
+   "chapters": [
+    "19",
+    "94",
+    "95",
+    "96",
+    "97",
+    "98"
+   ],
+   "firstChapter": 19,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Taranis"
+  },
+  {
+   "id": "emberus",
+   "name": "Emberus",
+   "kind": "god",
+   "species": "?",
+   "role": "god",
+   "note": "Learns who killed his son; killed by Taranis",
+   "status": "dead",
+   "firstBook": null,
+   "chapters": [
+    "35",
+    "69",
+    "94",
+    "95",
+    "96",
+    "98"
+   ],
+   "firstChapter": 35,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Emberus"
+  },
+  {
+   "id": "khepri",
+   "name": "Khepri",
+   "kind": "god",
+   "species": "?",
+   "role": "god",
+   "note": "Pulled into the arena as Carl's stand-in, then leaves",
+   "status": "alive",
+   "firstBook": null,
+   "chapters": [
+    "95",
+    "96",
+    "97"
+   ],
+   "firstChapter": 95,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Khepri"
+  },
+  {
+   "id": "grull",
+   "name": "Grull",
+   "kind": "god",
+   "species": "?",
+   "role": "war god (sponsored by the Maestro)",
+   "note": "Comes to smite Corcunda; killed by Dong",
+   "status": "dead",
+   "firstBook": 8,
+   "chapters": [
+    "65",
+    "66"
+   ],
+   "firstChapter": 65,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Grull"
+  },
+  {
+   "id": "chalchiuhtlicue",
+   "name": "Chalchiuhtlicue",
+   "kind": "god",
+   "species": "?",
+   "role": "goddess (\"Chachi\")",
+   "note": "Speaks through Lucia; Samantha calls her unstable",
+   "status": "alive",
+   "firstBook": 8,
+   "chapters": [
+    "51",
+    "52",
+    "53"
+   ],
+   "firstChapter": 51,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Chalchiuhtlicue"
+  },
+  {
+   "id": "scolopendra",
+   "name": "Scolopendra",
+   "kind": "boss",
+   "species": "dungeon's final boss",
+   "role": "stand-in boss",
+   "note": "Starts the nine-tier attack; reduced to a puddle and rejoins as \"Sexy Scolopendra",
+   "status": "alive",
+   "firstBook": 7,
+   "chapters": [
+    "69",
+    "81",
+    "93",
+    "94",
+    "95",
+    "96",
+    "97",
+    "98",
+    "Interlude (Sydnee Iglacia)"
+   ],
+   "firstChapter": 69,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Scolopendra"
+  },
+  {
+   "id": "prison-pocket",
+   "name": "Prison Pocket",
+   "kind": "boss",
+   "species": "kangaroo boss",
+   "role": "Heat 2 gatekeeper",
+   "note": "Blown up from inside its pouch by Carl",
+   "status": "dead",
+   "firstBook": 8,
+   "chapters": [
+    "20",
+    "21"
+   ],
+   "firstChapter": 20,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Prison_Pocket"
+  },
+  {
+   "id": "krakaren-prime",
+   "name": "Krakaren Prime",
+   "kind": "boss",
+   "species": "Krakaren",
+   "role": "Floor 11 boss",
+   "note": "Taken away by Taranis",
+   "status": "unknown",
+   "firstBook": 8,
+   "chapters": [
+    "86",
+    "93",
+    "97"
+   ],
+   "firstChapter": 86,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Krakaren"
+  },
+  {
+   "id": "system-ai",
+   "name": "System AI",
+   "kind": "other",
+   "species": "AI (a Primal)",
+   "role": "dungeon AI",
+   "note": "Glitches, explains the Primals and the Eulogist, starts the Ascendency countdown",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "9",
+    "28",
+    "29",
+    "67",
+    "74",
+    "78",
+    "81",
+    "86",
+    "92",
+    "94",
+    "Interlude (Sydnee Iglacia)",
+    "Interlude (Prime Minister Victory)"
+   ],
+   "firstChapter": 9,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/System_AI"
+  },
+  {
+   "id": "sydnee-iglacia",
+   "name": "Sydnee Iglacia",
+   "kind": "alien",
+   "species": "?",
+   "role": "TV commentator",
+   "note": "Explains the nine-tier attack myth in the epilogue",
+   "status": "alive",
+   "firstBook": 8,
+   "chapters": [
+    "Interlude (Sydnee Iglacia)"
+   ],
+   "firstChapter": null,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Sydnee_Iglacia"
+  },
+  {
+   "id": "forkith",
+   "name": "Forkith",
+   "kind": "other",
+   "species": "demon",
+   "role": "Sheol demon",
+   "note": "Pulls Louis and others into Sheol as soldiers",
+   "status": "alive",
+   "firstBook": 8,
+   "chapters": [
+    "Interlude (Louis)"
+   ],
+   "firstChapter": null,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Forkith"
+  }
+ ],
+ "achievements": [
+  {
+   "name": "Come to Daddy",
+   "unnamed": false,
+   "for": "Turning down an exit deal",
+   "reward": "Bronze Daddy's Little Secret Box",
+   "earnedBy": "Carl? (he rejects his deal; listed at chapter 10)",
+   "floor": 10,
+   "note": ""
+  },
+  {
+   "name": "Weaseler!",
+   "unnamed": false,
+   "for": "Wearing an enemy's corpse as a disguise and then climbing inside another creature",
+   "reward": "unlocks temporary corpse-suit classes (currently Fursuiter)",
+   "earnedBy": "Carl? (kangaroo suit, Prison Pocket)",
+   "floor": 10,
+   "note": ""
+  },
+  {
+   "name": "Slip-'n'-Slide",
+   "unnamed": false,
+   "for": "Crawling into the pouch while wearing a kangaroo corpse suit",
+   "reward": "none",
+   "earnedBy": "Carl?",
+   "floor": 10,
+   "note": ""
+  },
+  {
+   "name": "Brotein!",
+   "unnamed": false,
+   "for": "Stroking a male boss's nipple mid-fight",
+   "reward": "none",
+   "earnedBy": "Carl?",
+   "floor": 10,
+   "note": ""
+  },
+  {
+   "name": "'76 Buccaneers!",
+   "unnamed": false,
+   "for": "Coming last in a heat and surviving anyway",
+   "reward": "a non-magical Big Shot Chicken job application (Tucson, Arizona)",
+   "earnedBy": "Carl? (or Donut?)",
+   "floor": 10,
+   "note": ""
+  },
+  {
+   "name": "Sing for Your Supper!",
+   "unnamed": false,
+   "for": "Passing a hidden guild's entry test by singing",
+   "reward": "permanent access to the Stage Performance Guild; nearby hidden guilds show on the map",
+   "earnedBy": "Carl? (only Carl got into the guild)",
+   "floor": 10,
+   "note": ""
+  }
+ ],
+ "floorMaps": [
+  {
+   "number": 10,
+   "name": "Don't Come in Last",
+   "layout": "A racing floor of hangar-like team garages feeding into seven themed race tracks, from asphalt caves and hail-swept hills to a jungle trail, a water-slide park, a molten screw factory and finally a shrunken-down human apartment block; between heats the routes converge on shared pit-stop hubs, and the exit is a cluster of portals on the apartment building's roof.",
+   "colors": [
+    "asphalt black",
+    "racing-stripe orange",
+    "neon pink"
+   ],
+   "rooms": [
+    {
+     "name": "Team garage",
+     "kind": "safe room",
+     "desc": "The hangar where Hedy repairs the food truck, upgrades are chosen and mercenaries are hired between heats (ch. 1, 6, 22, 52)"
+    },
+    {
+     "name": "Caves of the Screeching Death Manatees",
+     "kind": "other",
+     "desc": "The flat opening track where Carl and Donut tow Team Free Love over the line and finish Heat 1 seventh of nine (ch. 2-5)"
+    },
+    {
+     "name": "Prison Pocket gatekeeper",
+     "kind": "boss room",
+     "desc": "The Heat 2 roadblock kangaroo boss; Carl wears a joey corpse suit into its pouch, plants bombs and phases out (ch. 19-21)"
+    },
+    {
+     "name": "Hungry Eyes Village",
+     "kind": "settlement",
+     "desc": "The shared vendor hub where crawlers meet NPC racers, Jurgen eats mystery meat and the Outreach Guild opens for deals before the last heat (ch. 14, 71, 78, 84)"
+    },
+    {
+     "name": "The Lollipop",
+     "kind": "club",
+     "desc": "Bar where allies regroup and Carl and Donut's karaoke \"Take On Me\" amid a brawl wins Carl entry to the hidden Stage Performance Guild (ch. 15, 39, 54-58)"
+    },
+    {
+     "name": "Chicken & Waffles & Upgrades",
+     "kind": "shop",
+     "desc": "The meeting spot where Akuma explains the Pineapple Cabaret escape route and Elle takes revenge on him (ch. 37-39)"
+    },
+    {
+     "name": "Lost City of Upano",
+     "kind": "other",
+     "desc": "Jungle pit stop at the end of the cannibal trail; Jamal is coaxed down from the ceiling and Finley's team is run over by One Fine Pig (ch. 43-46)"
+    },
+    {
+     "name": "Satan's Water Park",
+     "kind": "boss room",
+     "desc": "Tube-slide course ruled by the hedgehog country boss Satan; Carl and Donut freeze the lazy river, kill Maurice for the Pasty Inferno quest and win their heat (ch. 47-51)"
+    },
+    {
+     "name": "Gasworks Screw Factory, Steel Mill and Doll Workshop",
+     "kind": "arena",
+     "desc": "Molten-metal factory raced along walls and ceilings; Corky's halves are reunited and Dong kills the god Grull (ch. 62-66)"
+    },
+    {
+     "name": "L'Engle Building",
+     "kind": "stairwell",
+     "desc": "The apartment block of what-if memory apartments used for the last two heats; Carl blasts a path to the roof portals while the casino's Wheel of Fortune is used to smuggle crawlers out (ch. 73-87)"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "name": "A Parade of Horribles",
+   "layout": "A short three-kilometre procession route: merged garages form a staging area at one end, a straight yellow-brick road crosses an endless foggy grass plain lined with masked spectators, passes the Judging Stands, and ends in a dozen-football-field arena with a huge white tree at its centre.",
+   "colors": [
+    "yellow brick",
+    "fog grey",
+    "bone white"
+   ],
+   "rooms": [
+    {
+     "name": "Parade Float Staging Area",
+     "kind": "safe room",
+     "desc": "Merged garages where groups get 90 minutes to build their themed floats; Mordecai haunts the safe room as the table (ch. 88-90)"
+    },
+    {
+     "name": "Yellow-Brick Road",
+     "kind": "landmark",
+     "desc": "The parade route lined by thousands of silent masked Horribles, memories held by the Eulogist (ch. 91)"
+    },
+    {
+     "name": "Judging Stands",
+     "kind": "arena",
+     "desc": "Where each group performs; the AI rips off Chaco's wings, speaks through Grigori to tell the Primal history, and the sluggalos wipe out the stand-in audience (ch. 92)"
+    },
+    {
+     "name": "The Arena",
+     "kind": "boss room",
+     "desc": "White-tree battleground where Krakaren Prime waits; Carl summons Scolopendra as a stand-in, Emberus and Taranis clash, and Scolopendra is turned into a puddle (ch. 93-98)"
+    },
+    {
+     "name": "Club Scolopendra",
+     "kind": "club",
+     "desc": "Resort built inside Scolopendra's body; Carl phases inside with Penelope and reveals to Emberus who killed his son (ch. 94-96)"
+    }
+   ]
+  }
+ ]
+}

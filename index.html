@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b0912">
+<title>Crawler's Codex: a Dungeon Crawler Carl series tracker</title>
+<meta name="description" content="An unofficial, fan-made, spoiler-locked tracker for the Dungeon Crawler Carl books: characters, achievements, summaries and 3D floor maps.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%230b0912'/><path d='M3 13V5l5-3 5 3v8H9V9H7v4z' fill='%23ffcf4a'/></svg>">
+<link rel="stylesheet" href="css/app.css">
+<script type="importmap">{ "imports": { "three": "./vendor/three.module.min.js" } }</script>
+</head>
+<body>
+<div id="bg" aria-hidden="true"><div class="layer l1"></div><div class="layer l2"></div><div class="layer l3"></div><div class="embers"></div></div>
+<header class="topbar">
+  <a href="#/" class="brand" aria-label="Back to all books"><span class="glyph">▼</span> Crawler's Codex</a>
+  <div class="topbar-right"><span id="depth" class="depth" aria-live="polite"></span></div>
+</header>
+<main id="app" tabindex="-1"></main>
+<div id="modal-root"></div>
+<noscript><p style="padding:2rem;color:#fff">This tracker needs JavaScript turned on.</p></noscript>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

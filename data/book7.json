@@ -1,0 +1,1414 @@
+{
+ "number": 7,
+ "title": "This Inevitable Ruin",
+ "published": "November 2024",
+ "floorsText": "Ninth Floor only (\"Faction Wars\"). It does NOT cover Floor 8 (Floor 8 is Book 6, The Eye of the Bedlam Bride, per the wiki's Book 6 Chapter Summaries page). Book 7 ends with the party entering the stairwell to Floor 10.",
+ "floors": [
+  9
+ ],
+ "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/This_Inevitable_Ruin_(Book)",
+ "summary": "The ninth floor is Faction Wars, a massive war game between alien armies fighting for a castle at the centre of the map, and this time the crawlers field a team of their own. Carl and Donut lead the Princess Posse, backed by an army of former crawlers, against nearly every other faction at once. Raids on enemy castles, a break-in at the gods' club and a battlefield spell from Donut turn the war, but it costs them allies and forces a hard choice between Donut and Katia about who can leave the floor.",
+ "keyMoments": [
+  "A flashback shows Paulie wiring Carl with an implant that lets him trip the Failsafe; Carl later chooses to cut the containment instead, which leaves the Failsafe dead and the System AI effectively free.",
+  "Carl and Donut arrive in Larracos for a 60-hour ceasefire before Faction Wars; ten teams take the field, including Carl and Donut's crowdfunded Princess Posse and an NPC team (Team Retribution) led by Juice Box and Sir Ferdinand. Every other attacker joins \"the Bloc\" against them.",
+  "Donut takes the Deathbed Hellcat class, Mordecai is a \"Canadian human\" this floor, Carl adopts the reborn baby Tummy Acher Rend (Sir Rendlegore), and Carl buys the mayorship of Shanty Town. Louis gets an airship and agrees to wed Juice Box to seal the alliance.",
+  "Roughly 50,000 former crawlers (Tipid, Rosetta, Justice Light and others) turn up as the Posse's army, alongside NPCs; they build the Fortress of Unyielding Power and Authority (FUPA).",
+  "Mordecai's Glory Bound potions treat Katia's addiction and lock Shi Maria inside Carl; a cheating plot by the Lemig Sortion and the Madness backfires when Shi Maria slaughters the Sortion base, Commander Stockade kills himself, and the Sortion is out first.",
+  "In the Ramp-Up the Posse storms the Prism Kingdom (Mongo kills Empress D'Nadia) and holds off a mass infiltration of the FUPA by brain worms, invisible saboteurs and paratroopers, with Big Tina rampaging inside.",
+  "At a parley, King Rust reveals his daughter Formidable plans to trip the Failsafe; Rosetta murders Rust and drains his fortune, and Volteeg's suicide blast wipes out the Operatic Collective. The AI (as Growler Gary) proves the Failsafe is dead; when Formidable's crew tries it, the Aryl system goes dark instead.",
+  "At the warlord council Juice Box shows herself as an Unwashed, and Carl closes an outside-information loophole. Prepotente slaughters the Naga army to avenge Miriam Dom and joins the Posse.",
+  "Carl, Katia, Prepotente and Samantha raid Club Vanquisher; Li Na's auras shred the guards, Carl survives a bomb in Khepri's temple thanks to temporary immortality, gods spill out, Hellik tells Carl he did not kill Emberus's son, and Princess Vinata dies, ending the Blood Sultanate.",
+  "In Open Hostilities, Elle uses the Gate of the Feral Gods to summon gods onto enemy land; the Semeru set off a volcano; the Bone Clan's warlord Stalwart is killed by his own war mages, who rebel; Eris freezes nearly every fighter into a giant \"ball of witnesses\".",
+  "Carl kills Architect Houston of the Madness, starting the Peeling of Larracos; Li Jun dies shielding Donut; the War Mage Rebellion seizes the castle under Akuma and Agatha.",
+  "Trapped in the Nest tower by Lucia Mar, Donut casts War Crime over the battlefield, gains the Oak Fell class, becomes Champion of Nekhebit and the strongest crawler ever. Lucia is spared because killing her would kill Earth's children.",
+  "The Posse rescues Louis from the Reavers (Fang dies in the blast); Emberus arrives and threatens to burn the floor in 66 minutes; Epitome Tagg dies, eliminating the Dream.",
+  "The Sledge casts Zerzura to move Larracos and Shanty Town to the 12th floor; Juice Box leaves through the Nothing, so the Posse wins Faction Wars. Donut kills Huanxin; Katia uses Eileithyia's boon to become pregnant so she can help the children on Earth's surface, and stays behind.",
+  "Justice Light springs his trap and breaks the Nothing, dying; Scolopendra awakens. In the epilogue Carl turns down his tenth-floor deal and learns Princess Chandra has made herself his wife."
+ ],
+ "chapterCount": 87,
+ "characters": [
+  {
+   "id": "carl",
+   "name": "Carl",
+   "kind": "crawler",
+   "species": "Primal? (human-based)",
+   "role": "co-warlord of the Princess Posse",
+   "note": "Carries a dead Failsafe implant and Shi Maria inside him, kills Houston and wins Faction Wars",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "Prologue",
+    "1",
+    "2",
+    "4",
+    "5",
+    "7",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "Interlude (Christmas Morning)",
+    "20",
+    "21",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "33",
+    "34",
+    "35",
+    "36",
+    "38",
+    "39",
+    "40",
+    "41",
+    "43",
+    "44",
+    "45",
+    "46",
+    "47",
+    "50",
+    "52",
+    "53",
+    "54",
+    "55",
+    "56",
+    "57",
+    "58",
+    "59",
+    "61",
+    "62",
+    "63",
+    "64",
+    "65",
+    "67",
+    "68",
+    "71",
+    "72",
+    "73",
+    "75",
+    "76",
+    "78",
+    "79",
+    "80",
+    "81",
+    "82",
+    "85",
+    "87",
+    "Epilogue"
+   ],
+   "firstChapter": 0,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Carl"
+  },
+  {
+   "id": "donut",
+   "name": "Donut",
+   "kind": "crawler",
+   "species": "Cat (Persian show cat)",
+   "role": "Deathbed Hellcat, then Oak Fell; co-warlord",
+   "note": "Casts War Crime and becomes the most powerful crawler ever; kills Huanxin",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "1",
+    "3",
+    "5",
+    "7",
+    "10",
+    "11",
+    "13",
+    "14",
+    "15",
+    "20",
+    "21",
+    "25",
+    "27",
+    "29",
+    "30",
+    "33",
+    "35",
+    "36",
+    "38",
+    "39",
+    "40",
+    "41",
+    "45",
+    "47",
+    "57",
+    "59",
+    "61",
+    "66",
+    "67",
+    "68",
+    "69",
+    "70",
+    "71",
+    "73",
+    "74",
+    "75",
+    "76",
+    "77",
+    "78",
+    "85",
+    "86",
+    "Epilogue"
+   ],
+   "firstChapter": 1,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Donut"
+  },
+  {
+   "id": "katia-grim",
+   "name": "Katia Grim",
+   "kind": "crawler",
+   "species": "Doppelganger",
+   "role": "Posse field commander",
+   "note": "Gets clean via Glory Bound, then uses Eileithyia's orchid/boon to become pregnant and stay behind for Earth's children",
+   "status": "alive?",
+   "firstBook": 2,
+   "chapters": [
+    "4",
+    "5",
+    "16",
+    "17",
+    "18",
+    "20",
+    "40",
+    "47",
+    "50",
+    "52",
+    "53",
+    "54",
+    "55",
+    "56",
+    "63",
+    "Interlude (Several Days Earlier)",
+    "84",
+    "86"
+   ],
+   "firstChapter": 4,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Katia_Grim"
+  },
+  {
+   "id": "mordecai",
+   "name": "Mordecai",
+   "kind": "game guide",
+   "species": "Canadian human (this floor)",
+   "role": "game guide, potion maker",
+   "note": "Brews the Glory Bound potions and operates on Louis",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "2",
+    "14",
+    "16",
+    "19",
+    "84"
+   ],
+   "firstChapter": 2,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Mordecai"
+  },
+  {
+   "id": "mongo",
+   "name": "Mongo",
+   "kind": "pet",
+   "species": "Velociraptor?",
+   "role": "Donut's pet",
+   "note": "Kills Empress D'Nadia",
+   "status": "alive",
+   "firstBook": 2,
+   "chapters": [
+    "13",
+    "26",
+    "72"
+   ],
+   "firstChapter": 13,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Mongo"
+  },
+  {
+   "id": "rend-sir-rendlegore",
+   "name": "Rend (Sir Rendlegore)",
+   "kind": "pet",
+   "species": "Tummy Acher",
+   "role": "Carl's pet (reborn Garret)",
+   "note": "Levels up and saves Mongo by killing Gustavo 3",
+   "status": "alive",
+   "firstBook": 6,
+   "chapters": [
+    "5",
+    "15",
+    "72"
+   ],
+   "firstChapter": 5,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Garret"
+  },
+  {
+   "id": "louis",
+   "name": "Louis",
+   "kind": "crawler",
+   "species": "?",
+   "role": "Army Air General, pilot of the Party Planner airship",
+   "note": "Marries Juice Box; captured by Reavers and has organs swapped; saved by surgery",
+   "status": "alive",
+   "firstBook": 4,
+   "chapters": [
+    "4",
+    "6",
+    "7",
+    "9",
+    "10",
+    "20",
+    "23",
+    "29",
+    "47",
+    "56",
+    "59",
+    "66",
+    "70",
+    "78",
+    "80",
+    "82",
+    "83",
+    "84"
+   ],
+   "firstChapter": 4,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Louis"
+  },
+  {
+   "id": "juice-box",
+   "name": "Juice Box",
+   "kind": "npc",
+   "species": "Changeling",
+   "role": "co-warlord of Team Retribution",
+   "note": "Weds Louis, reveals herself as an Unwashed, rescues Louis, then enters the Nothing",
+   "status": "unknown",
+   "firstBook": 4,
+   "chapters": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "43",
+    "Interlude (Justice Light)",
+    "56",
+    "62",
+    "70",
+    "79",
+    "80",
+    "82",
+    "85",
+    "87"
+   ],
+   "firstChapter": 7,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Juice_Box"
+  },
+  {
+   "id": "ferdinand",
+   "name": "Ferdinand",
+   "kind": "npc",
+   "species": "?",
+   "role": "co-warlord of Team Retribution, ex-mayor of Shanty Town",
+   "note": "Sells Carl the mayorship; leaves with Larracos for the 12th floor",
+   "status": "alive",
+   "firstBook": 5,
+   "chapters": [
+    "9",
+    "10",
+    "19",
+    "41",
+    "62"
+   ],
+   "firstChapter": 9,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Ferdinand"
+  },
+  {
+   "id": "florin",
+   "name": "Florin",
+   "kind": "crawler",
+   "species": "?",
+   "role": "Posse commander on the northern front",
+   "note": "Leads the northern defense and falls back",
+   "status": "alive",
+   "firstBook": 3,
+   "chapters": [
+    "10",
+    "13",
+    "18",
+    "20",
+    "27",
+    "29"
+   ],
+   "firstChapter": 10,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Florin"
+  },
+  {
+   "id": "elle-mcgibbons",
+   "name": "Elle McGibbons",
+   "kind": "crawler",
+   "species": "Frost Maiden?",
+   "role": "Posse fighter",
+   "note": "Uses the Gate of the Feral Gods to drop gods on enemy armies",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "18",
+    "20",
+    "45",
+    "47",
+    "48",
+    "59",
+    "61",
+    "62",
+    "63"
+   ],
+   "firstChapter": 18,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Elle_McGibbons"
+  },
+  {
+   "id": "imani",
+   "name": "Imani",
+   "kind": "crawler",
+   "species": "?",
+   "role": "Posse fighter",
+   "note": "Raids the Naga castle with Elle",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "47",
+    "48",
+    "63"
+   ],
+   "firstChapter": 47,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Imani"
+  },
+  {
+   "id": "prepotente",
+   "name": "Prepotente",
+   "kind": "crawler",
+   "species": "Caprid (goat)?",
+   "role": "ally, later Posse member",
+   "note": "Wipes out the Naga army to avenge Miriam Dom; joins the Club Vanquisher raid",
+   "status": "alive",
+   "firstBook": 3,
+   "chapters": [
+    "18",
+    "45",
+    "46",
+    "47",
+    "48",
+    "50",
+    "52",
+    "53",
+    "54",
+    "64",
+    "78",
+    "82"
+   ],
+   "firstChapter": 18,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Prepotente"
+  },
+  {
+   "id": "li-na",
+   "name": "Li Na",
+   "kind": "crawler",
+   "species": "?",
+   "role": "aura caster",
+   "note": "Her auras devastate Club Vanquisher; marks enemies with the Ring of Divine Suffering and conscripts Harpocrates",
+   "status": "alive",
+   "firstBook": null,
+   "chapters": [
+    "40",
+    "50",
+    "51",
+    "52",
+    "57",
+    "71",
+    "72",
+    "74",
+    "76",
+    "77",
+    "82"
+   ],
+   "firstChapter": 40,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Li_Na"
+  },
+  {
+   "id": "li-jun",
+   "name": "Li Jun",
+   "kind": "crawler",
+   "species": "?",
+   "role": "scout",
+   "note": "Reports from Shanty Town; dies shielding Donut from Harpocrates",
+   "status": "dead",
+   "firstBook": null,
+   "chapters": [
+    "18",
+    "28",
+    "50",
+    "68"
+   ],
+   "firstChapter": 18,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Li_Jun"
+  },
+  {
+   "id": "zhang",
+   "name": "Zhang",
+   "kind": "crawler",
+   "species": "?",
+   "role": "Posse member",
+   "note": "Holds doors open on the Vanquisher raid; gets Zhang's Cape of Odds",
+   "status": "alive",
+   "firstBook": null,
+   "chapters": [
+    "50",
+    "57"
+   ],
+   "firstChapter": 50,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Zhang"
+  },
+  {
+   "id": "bautista",
+   "name": "Bautista",
+   "kind": "crawler",
+   "species": "?",
+   "role": "Posse member",
+   "note": "Helps keep the Vanquisher doors open",
+   "status": "alive",
+   "firstBook": null,
+   "chapters": [
+    "50"
+   ],
+   "firstChapter": 50,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Bautista"
+  },
+  {
+   "id": "britney",
+   "name": "Britney",
+   "kind": "crawler",
+   "species": "?",
+   "role": "liaison to Team Retribution",
+   "note": "Serves as NPC liaison; Eris reveals she is possessed by an axe",
+   "status": "alive",
+   "firstBook": null,
+   "chapters": [
+    "7",
+    "22",
+    "76"
+   ],
+   "firstChapter": 7,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Britney"
+  },
+  {
+   "id": "samantha",
+   "name": "Samantha",
+   "kind": "other",
+   "species": "demigod's head (doll body)",
+   "role": "party member",
+   "note": "Opens the temple door, learns her mother Theia is an impostor, stalls Emberus",
+   "status": "alive",
+   "firstBook": 2,
+   "chapters": [
+    "4",
+    "50",
+    "52",
+    "55",
+    "59",
+    "61",
+    "62",
+    "63",
+    "70",
+    "83",
+    "84",
+    "86",
+    "87"
+   ],
+   "firstChapter": 4,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Samantha"
+  },
+  {
+   "id": "tipid",
+   "name": "Tipid",
+   "kind": "other",
+   "species": "?",
+   "role": "Posse officer",
+   "note": "Rejoins as a freed ex-crawler; his brain is scrambled again by the blast",
+   "status": "alive",
+   "firstBook": null,
+   "chapters": [
+    "Interlude (Tipid)",
+    "11",
+    "12",
+    "13",
+    "29",
+    "82"
+   ],
+   "firstChapter": 11,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Tipid"
+  },
+  {
+   "id": "rosetta-thagra",
+   "name": "Rosetta Thagra",
+   "kind": "other",
+   "species": "?",
+   "role": "Cookbook author, Posse strategist",
+   "note": "Kills King Rust at the parley and steals his fortune",
+   "status": "alive",
+   "firstBook": 6,
+   "chapters": [
+    "11",
+    "14",
+    "34",
+    "35",
+    "36",
+    "46",
+    "48",
+    "Interlude (Rosetta)",
+    "73"
+   ],
+   "firstChapter": 11,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Rosetta_Thagra"
+  },
+  {
+   "id": "justice-light",
+   "name": "Justice Light",
+   "kind": "other",
+   "species": "?",
+   "role": "tunnel engineer",
+   "note": "Builds a trap from the Gate's broken box, breaks the Nothing and dies, waking Scolopendra",
+   "status": "dead",
+   "firstBook": null,
+   "chapters": [
+    "Interlude (Dante)",
+    "11",
+    "Interlude (Justice Light)",
+    "78",
+    "84",
+    "87"
+   ],
+   "firstChapter": 11,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Justice_Light"
+  },
+  {
+   "id": "porthus",
+   "name": "Porthus",
+   "kind": "other",
+   "species": "?",
+   "role": "Cookbook author (\"Doctor Hu\")",
+   "note": "Arranges the deal that frees the ex-crawlers; takes OIPAN public against the Syndicate",
+   "status": "alive",
+   "firstBook": null,
+   "chapters": [
+    "Interlude (Porthus)",
+    "11",
+    "Interlude (Rosetta)",
+    "Epilogue"
+   ],
+   "firstChapter": 11,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Porthus"
+  },
+  {
+   "id": "milk",
+   "name": "Milk",
+   "kind": "other",
+   "species": "?",
+   "role": "guildmaster of calligraphy/cartography",
+   "note": "Shelters Carl after Club Vanquisher",
+   "status": "alive",
+   "firstBook": null,
+   "chapters": [
+    "Interlude (Milk)",
+    "55",
+    "73"
+   ],
+   "firstChapter": 55,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Milk"
+  },
+  {
+   "id": "edgar",
+   "name": "Edgar",
+   "kind": "other",
+   "species": "?",
+   "role": "ally",
+   "note": "Senses ghostly movement; helps Mordecai operate on Louis",
+   "status": "alive",
+   "firstBook": null,
+   "chapters": [
+    "48",
+    "73",
+    "84"
+   ],
+   "firstChapter": 48,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Edgar"
+  },
+  {
+   "id": "big-tina",
+   "name": "Big Tina",
+   "kind": "npc",
+   "species": "?",
+   "role": "Posse defender",
+   "note": "Thinks Mongo is her dad; rampages through FUPA invaders",
+   "status": "alive",
+   "firstBook": null,
+   "chapters": [
+    "12",
+    "13",
+    "30",
+    "31"
+   ],
+   "firstChapter": 12,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Big_Tina"
+  },
+  {
+   "id": "kiwi",
+   "name": "Kiwi",
+   "kind": "npc",
+   "species": "?",
+   "role": "Posse camp member",
+   "note": "Gives birth during the final phase",
+   "status": "alive",
+   "firstBook": null,
+   "chapters": [
+    "13",
+    "80",
+    "82"
+   ],
+   "firstChapter": 13,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Kiwi"
+  },
+  {
+   "id": "boomer",
+   "name": "Boomer",
+   "kind": "npc",
+   "species": "?",
+   "role": "Posse defense leader",
+   "note": "Runs the FUPA defense and Operation Snake Pit with Carl",
+   "status": "alive",
+   "firstBook": null,
+   "chapters": [
+    "29",
+    "39"
+   ],
+   "firstChapter": 29,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Boomer"
+  },
+  {
+   "id": "dong-quixote",
+   "name": "Dong Quixote",
+   "kind": "other",
+   "species": "?",
+   "role": "ally",
+   "note": "Infiltrates the Madness castle with Carl",
+   "status": "alive",
+   "firstBook": null,
+   "chapters": [
+    "63",
+    "67",
+    "68"
+   ],
+   "firstChapter": 63,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Dong_Quixote"
+  },
+  {
+   "id": "splash-zone",
+   "name": "Splash Zone",
+   "kind": "other",
+   "species": "?",
+   "role": "ally",
+   "note": "Joins the strike on the Madness HQ",
+   "status": "alive",
+   "firstBook": null,
+   "chapters": [
+    "63"
+   ],
+   "firstChapter": 63,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Splash_Zone"
+  },
+  {
+   "id": "baroness-victory",
+   "name": "Baroness Victory",
+   "kind": "alien",
+   "species": "Orc?",
+   "role": "Posse military advisor",
+   "note": "Runs strategy and parley rules; becomes acting prime minister",
+   "status": "alive",
+   "firstBook": null,
+   "chapters": [
+    "13",
+    "14",
+    "33",
+    "45",
+    "Interlude (Rosetta)",
+    "69",
+    "86"
+   ],
+   "firstChapter": 13,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Victory"
+  },
+  {
+   "id": "king-rust",
+   "name": "King Rust",
+   "kind": "alien",
+   "species": "Orc?",
+   "role": "leader of the Skull Empire's Bone Clan army",
+   "note": "Asks Carl to stop his daughter; killed by Rosetta",
+   "status": "dead",
+   "firstBook": null,
+   "chapters": [
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "57",
+    "Interlude (Rosetta)",
+    "82"
+   ],
+   "firstChapter": 32,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/King_Rust"
+  },
+  {
+   "id": "formidable",
+   "name": "Formidable",
+   "kind": "alien",
+   "species": "Orc?",
+   "role": "Skull Empire princess",
+   "note": "Seizes a warship and trips the Failsafe; teleported to Earth by the AI",
+   "status": "alive?",
+   "firstBook": 4,
+   "chapters": [
+    "34",
+    "36",
+    "37",
+    "41",
+    "Interlude (Rosetta)"
+   ],
+   "firstChapter": 34,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Formidable"
+  },
+  {
+   "id": "stalwart",
+   "name": "Stalwart",
+   "kind": "alien",
+   "species": "Orc?",
+   "role": "Bone Clan warlord",
+   "note": "Punches Chaco; killed by his own war mages",
+   "status": "dead",
+   "firstBook": 4,
+   "chapters": [
+    "42",
+    "61"
+   ],
+   "firstChapter": 42,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Stalwart"
+  },
+  {
+   "id": "d-nadia",
+   "name": "D'Nadia",
+   "kind": "alien",
+   "species": "?",
+   "role": "Empress of the Prism Kingdom",
+   "note": "Killed by Mongo in her own castle",
+   "status": "dead",
+   "firstBook": null,
+   "chapters": [
+    "25",
+    "26"
+   ],
+   "firstChapter": 25,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/D'nadia"
+  },
+  {
+   "id": "vinata",
+   "name": "Vinata",
+   "kind": "alien",
+   "species": "Naga",
+   "role": "Blood Sultanate warlord",
+   "note": "Hides in Club Vanquisher; killed by Carl's slugpox",
+   "status": "dead",
+   "firstBook": null,
+   "chapters": [
+    "43",
+    "46",
+    "48",
+    "49",
+    "52",
+    "54",
+    "58"
+   ],
+   "firstChapter": 43,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Vinata"
+  },
+  {
+   "id": "rishi",
+   "name": "Rishi",
+   "kind": "alien",
+   "species": "Naga",
+   "role": "prisoner",
+   "note": "Explains Naga plans, offers a deal, executed by Carl",
+   "status": "dead",
+   "firstBook": null,
+   "chapters": [
+    "58"
+   ],
+   "firstChapter": 58,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Rishi"
+  },
+  {
+   "id": "houston",
+   "name": "Houston",
+   "kind": "alien",
+   "species": "Viceroy?",
+   "role": "Architect, warlord of the Madness",
+   "note": "Killed by Carl mid-surgery",
+   "status": "dead",
+   "firstBook": 7,
+   "chapters": [
+    "18",
+    "44",
+    "68"
+   ],
+   "firstChapter": 18,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Houston"
+  },
+  {
+   "id": "commander-stockade",
+   "name": "Commander Stockade",
+   "kind": "alien",
+   "species": "?",
+   "role": "Lemig Sortion warlord",
+   "note": "Goes mad from Shi Maria's eye and kills himself",
+   "status": "dead",
+   "firstBook": 7,
+   "chapters": [
+    "18",
+    "19"
+   ],
+   "firstChapter": 18,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Commander_Stockade"
+  },
+  {
+   "id": "epitome-tagg",
+   "name": "Epitome Tagg",
+   "kind": "alien",
+   "species": "? (cyborg)",
+   "role": "warlord of the Dream",
+   "note": "Escapes the ball, then dies, ending the Dream",
+   "status": "dead",
+   "firstBook": 7,
+   "chapters": [
+    "77",
+    "80",
+    "81",
+    "84"
+   ],
+   "firstChapter": 77,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Epitome_Tagg"
+  },
+  {
+   "id": "fang",
+   "name": "Fang",
+   "kind": "alien",
+   "species": "?",
+   "role": "Reavers leader",
+   "note": "Hides inside his dragon pet; killed when the Reaver castle blows",
+   "status": "dead",
+   "firstBook": 7,
+   "chapters": [
+    "77",
+    "79",
+    "80"
+   ],
+   "firstChapter": 77,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Fang"
+  },
+  {
+   "id": "akuma",
+   "name": "Akuma",
+   "kind": "npc",
+   "species": "War Mage",
+   "role": "leader of the War Mage Rebellion",
+   "note": "Seizes the castle, takes the Scavenger's Daughter and leaves the floor",
+   "status": "alive",
+   "firstBook": 7,
+   "chapters": [
+    "61",
+    "69",
+    "73",
+    "78"
+   ],
+   "firstChapter": 61,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Akuma"
+  },
+  {
+   "id": "agatha",
+   "name": "Agatha",
+   "kind": "other",
+   "species": "?",
+   "role": "War Mage co-warlord",
+   "note": "Hunts Carl, then abandons her post; named an enemy to all",
+   "status": "alive",
+   "firstBook": null,
+   "chapters": [
+    "28",
+    "38",
+    "68",
+    "69",
+    "73",
+    "78"
+   ],
+   "firstChapter": 28,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Agatha"
+  },
+  {
+   "id": "lucia-mar",
+   "name": "Lucia Mar",
+   "kind": "crawler",
+   "species": "?",
+   "role": "rival crawler",
+   "note": "Traps Donut in the Nest; cannot be killed without killing Earth's children",
+   "status": "alive",
+   "firstBook": null,
+   "chapters": [
+    "18",
+    "70",
+    "71",
+    "72",
+    "73",
+    "75"
+   ],
+   "firstChapter": 18,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Lucia_Mar"
+  },
+  {
+   "id": "gustavo-3",
+   "name": "Gustavo 3",
+   "kind": "other",
+   "species": "?",
+   "role": "Lucia's ally",
+   "note": "Nearly kills Mongo; killed by Rend",
+   "status": "dead",
+   "firstBook": null,
+   "chapters": [
+    "72"
+   ],
+   "firstChapter": 72,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Gustavo_3"
+  },
+  {
+   "id": "orren",
+   "name": "Orren",
+   "kind": "showrunner",
+   "species": "?",
+   "role": "Syndicate production chief?",
+   "note": "Grills Carl about his illegal implant",
+   "status": "alive",
+   "firstBook": 6,
+   "chapters": [
+    "Prologue",
+    "36",
+    "37",
+    "38",
+    "39"
+   ],
+   "firstChapter": 0,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Orren"
+  },
+  {
+   "id": "glory",
+   "name": "Glory",
+   "kind": "alien",
+   "species": "?",
+   "role": "Syndicate prime minister",
+   "note": "Tries to assassinate Carl; stopped by the AI",
+   "status": "alive",
+   "firstBook": null,
+   "chapters": [
+    "28",
+    "36",
+    "81"
+   ],
+   "firstChapter": 28,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Glory"
+  },
+  {
+   "id": "quasar",
+   "name": "Quasar",
+   "kind": "other",
+   "species": "?",
+   "role": "Carl's lawyer",
+   "note": "Warns Carl of the Dream's moves; brings his 10th-floor deal",
+   "status": "alive",
+   "firstBook": null,
+   "chapters": [
+    "1",
+    "Epilogue"
+   ],
+   "firstChapter": 1,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Quasar"
+  },
+  {
+   "id": "zev",
+   "name": "Zev",
+   "kind": "showrunner",
+   "species": "Kua-Tin?",
+   "role": "Carl and Donut's PR handler",
+   "note": "Relays warnings and ferries them to the warlord council",
+   "status": "alive",
+   "firstBook": 2,
+   "chapters": [
+    "28",
+    "40",
+    "41",
+    "73"
+   ],
+   "firstChapter": 28,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Zev"
+  },
+  {
+   "id": "cascadia",
+   "name": "Cascadia",
+   "kind": "showrunner",
+   "species": "?",
+   "role": "game announcer",
+   "note": "Explains Faction Wars; breaking down after losing her family",
+   "status": "alive",
+   "firstBook": null,
+   "chapters": [
+    "1",
+    "43"
+   ],
+   "firstChapter": 1,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Cascadia"
+  },
+  {
+   "id": "odette",
+   "name": "Odette",
+   "kind": "showrunner",
+   "species": "?",
+   "role": "talk-show host",
+   "note": "Reveals the Sultanate owns Blood Hunter",
+   "status": "alive",
+   "firstBook": null,
+   "chapters": [
+    "43",
+    "44"
+   ],
+   "firstChapter": 43,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Odette"
+  },
+  {
+   "id": "chaco",
+   "name": "Chaco",
+   "kind": "showrunner",
+   "species": "?",
+   "role": "commentator",
+   "note": "Punched by Stalwart at the council",
+   "status": "alive",
+   "firstBook": null,
+   "chapters": [
+    "42",
+    "43"
+   ],
+   "firstChapter": 42,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Chaco"
+  },
+  {
+   "id": "growler-gary",
+   "name": "Growler Gary",
+   "kind": "npc",
+   "species": "?",
+   "role": "avatar of the System AI",
+   "note": "AI speaks through him to Orren and Carl",
+   "status": "alive",
+   "firstBook": null,
+   "chapters": [
+    "36",
+    "37"
+   ],
+   "firstChapter": 36,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Growler_Gary"
+  },
+  {
+   "id": "system-ai",
+   "name": "System AI",
+   "kind": "other",
+   "species": "AI",
+   "role": "dungeon AI",
+   "note": "Freed by Carl; demonstrates the Failsafe is dead",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "Interlude (Christmas Morning)",
+    "37",
+    "38",
+    "53",
+    "57",
+    "69",
+    "81"
+   ],
+   "firstChapter": 37,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/System_AI"
+  },
+  {
+   "id": "shi-maria",
+   "name": "Shi Maria",
+   "kind": "god",
+   "species": "demigod spider (Bedlam Bride)",
+   "role": "sealed inside Carl",
+   "note": "Tries to seize Carl; massacres the Sortion base",
+   "status": "unknown",
+   "firstBook": 6,
+   "chapters": [
+    "14",
+    "16",
+    "17",
+    "18",
+    "19"
+   ],
+   "firstChapter": 14,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Shi_Maria"
+  },
+  {
+   "id": "eileithyia",
+   "name": "Eileithyia",
+   "kind": "god",
+   "species": "?",
+   "role": "goddess",
+   "note": "Grants Katia's boon once Huanxin is ejected",
+   "status": "alive",
+   "firstBook": 6,
+   "chapters": [
+    "86"
+   ],
+   "firstChapter": 86,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Eileithyia"
+  },
+  {
+   "id": "huanxin-jinx",
+   "name": "Huanxin Jinx",
+   "kind": "alien",
+   "species": "Grixist",
+   "role": "Eileithyia's sponsor",
+   "note": "Ejected by Laundry Day and killed by Donut",
+   "status": "dead",
+   "firstBook": 6,
+   "chapters": [
+    "86"
+   ],
+   "firstChapter": 86,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Huanxin_Jinx"
+  },
+  {
+   "id": "emberus",
+   "name": "Emberus",
+   "kind": "god",
+   "species": "?",
+   "role": "god",
+   "note": "Gives Carl a quest; threatens and then burns the floor",
+   "status": "alive",
+   "firstBook": null,
+   "chapters": [
+    "54",
+    "57",
+    "83",
+    "84",
+    "86"
+   ],
+   "firstChapter": 54,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Emberus"
+  },
+  {
+   "id": "hellik",
+   "name": "Hellik",
+   "kind": "god",
+   "species": "?",
+   "role": "god",
+   "note": "Banishes Khepri; says he is innocent of Emberus's son's death",
+   "status": "alive",
+   "firstBook": null,
+   "chapters": [
+    "54"
+   ],
+   "firstChapter": 54,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Hellik"
+  },
+  {
+   "id": "eris",
+   "name": "Eris",
+   "kind": "god",
+   "species": "?",
+   "role": "goddess of chaos",
+   "note": "Freezes the armies into the ball; reveals Carl is married; leaves the Earth system",
+   "status": "alive",
+   "firstBook": 7,
+   "chapters": [
+    "61",
+    "65",
+    "66",
+    "76",
+    "Epilogue"
+   ],
+   "firstChapter": 61,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Eris"
+  },
+  {
+   "id": "harpocrates",
+   "name": "Harpocrates",
+   "kind": "god",
+   "species": "?",
+   "role": "god",
+   "note": "Marks Donut for death; conscripted by Li Na",
+   "status": "unknown",
+   "firstBook": 7,
+   "chapters": [
+    "59",
+    "60",
+    "67",
+    "68",
+    "72",
+    "74",
+    "76"
+   ],
+   "firstChapter": 59,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Harpocrates"
+  },
+  {
+   "id": "volteeg",
+   "name": "Volteeg",
+   "kind": "other",
+   "species": "?",
+   "role": "Weeper commander",
+   "note": "Suicide blast kills Warlord Hortense and 10,000 soldiers",
+   "status": "dead",
+   "firstBook": 7,
+   "chapters": [
+    "Interlude (Volteeg)"
+   ],
+   "firstChapter": null,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Volteeg"
+  },
+  {
+   "id": "the-sledge",
+   "name": "The Sledge",
+   "kind": "npc",
+   "species": "?",
+   "role": "spellcaster",
+   "note": "Casts Zerzura, moving Larracos to the 12th floor",
+   "status": "alive",
+   "firstBook": null,
+   "chapters": [
+    "85"
+   ],
+   "firstChapter": 85,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Sledge"
+  },
+  {
+   "id": "chandra",
+   "name": "Chandra",
+   "kind": "alien",
+   "species": "Naga",
+   "role": "Donut's new lawyer",
+   "note": "Declares herself Carl's wife (epilogue)",
+   "status": "alive",
+   "firstBook": 7,
+   "chapters": [
+    "Epilogue"
+   ],
+   "firstChapter": null,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Chandra"
+  }
+ ],
+ "achievements": [
+  {
+   "name": "Unnamed achievement",
+   "unnamed": true,
+   "for": "Warns Carl that he just walked into a trap (on entering Khepri's temple in Club Vanquisher)",
+   "reward": "?",
+   "earnedBy": "Carl",
+   "floor": 9,
+   "note": ""
+  },
+  {
+   "name": "Unnamed achievement",
+   "unnamed": true,
+   "for": "Using a borrowed skill through an ability tattoo",
+   "reward": "? (a box whose name taunts Carl about the Voodoo Book)",
+   "earnedBy": "Carl",
+   "floor": 9,
+   "note": ""
+  }
+ ],
+ "floorMaps": [
+  {
+   "number": 9,
+   "name": "Faction Wars",
+   "layout": "A giant wagon wheel: the inverted funnel-shaped city of Larracos (66 ring levels cut deep into the ground with a castle at the bottom and a waterfall dropping ring to ring) sits at the hub, ringed by the flat Plains of Larracos, then trenches, hills and deep forest split into nine pie-slice faction territories, with the rocky-mountain castle of King's Point as the only pre-built fortress.",
+   "colors": [
+    "war-banner red",
+    "mud brown",
+    "forest green"
+   ],
+   "rooms": [
+    {
+     "name": "Larracos castle (throne room)",
+     "kind": "boss room",
+     "desc": "The drained city's bottom-level castle and throne room that every team must hold; the War Mage Rebellion occupies it during the Peeling and the Sledge's Zerzura finally carries it to the twelfth floor (ch. 8, 69, 85)"
+    },
+    {
+     "name": "Shanty Town",
+     "kind": "settlement",
+     "desc": "NPC shack town just outside Larracos run by mayor Ferdinand; Carl bargains the mayorship for himself and Lucia Mar later lurks there (ch. 9-10, 18, 28)"
+    },
+    {
+     "name": "Fortress of Unyielding Power and Authority (FUPA)",
+     "kind": "guild hall",
+     "desc": "The Princess Posse headquarters where 50,000 former crawlers arrive, saboteurs and brain worms are fought off and Kiwi gives birth (ch. 11-13, 29-31, 80-82)"
+    },
+    {
+     "name": "Flag Room",
+     "kind": "other",
+     "desc": "The Posse's command room with map displays where Victory shows enemy movements and strategy is planned (ch. 14)"
+    },
+    {
+     "name": "Larracos College of Magic",
+     "kind": "landmark",
+     "desc": "Where War Leader Arief meets the group and proposes Juice Box's marriage alliance with Louis (ch. 7)"
+    },
+    {
+     "name": "The Nest (synergy tower)",
+     "kind": "landmark",
+     "desc": "A tower built as a spell lightning rod; Donut casts from it, gets trapped by Lucia's net spells and commits the War Crime spell combo that makes her Champion of Nekhebit (ch. 56, 59, 70-76)"
+    },
+    {
+     "name": "Prism castle",
+     "kind": "boss room",
+     "desc": "Empress D'Nadia's fortress, stormed through joined trenches; Carl marks her with the ring and Mongo kills her (ch. 24-26)"
+    },
+    {
+     "name": "Club Vanquisher and Khepri's temple",
+     "kind": "boss room",
+     "desc": "The gods' club broken into with Li Na's auras; inside Khepri's temple Carl bombs the room under 90 seconds of immortality, Vinata dies and Hellik passes on a warning about Emberus's son (ch. 50-54)"
+    },
+    {
+     "name": "Madness HQ and Architect Houston's surgical theater",
+     "kind": "boss room",
+     "desc": "Madness territory base where Carl and Dong find Houston merging with a changeling body and kill him, starting the Peeling phase (ch. 63-68)"
+    },
+    {
+     "name": "Reaver castle",
+     "kind": "boss room",
+     "desc": "The cyborg team's castle where Louis is held for surgery; Carl blows it up with No Disassembles, killing Fang and his dragon pet (ch. 79-80)"
+    }
+   ]
+  }
+ ]
+}

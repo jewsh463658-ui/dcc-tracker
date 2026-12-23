@@ -1,0 +1,1461 @@
+{
+ "number": 5,
+ "title": "The Butcher's Masquerade",
+ "published": "2022 (exact date not confirmed)",
+ "floorsText": "6 (The Hunting Grounds) for nearly the whole book; 7 (The Great Race) only in the epilogue, where Prepotente shatters the floor minutes after it opens and everyone is pulled straight down to Floor 8",
+ "floors": [
+  6,
+  7
+ ],
+ "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/The_Butcher%27s_Masquerade_(Book)",
+ "summary": "The sixth floor is the Hunting Grounds, where wealthy alien tourists pay to hunt crawlers through jungle ruins. Carl turns the tables, wrecking a city full of hunters, while Donut takes over a town and Mongo starts a family. A long-running soap opera storyline between two half-sister queens becomes the team's main quest, and behind the scenes Carl and his lawyer plot a much bigger move. It all comes to a head at a masked ball in an elf castle, where alliances shift, several friends die, and the team leaves with a dangerous curse hanging over Katia and Donut.",
+ "keyMoments": [
+  "Floor 6 opens as a jungle-swallowed ruin where paying alien tourists (\"hunters\") stalk crawlers; Donut becomes a Legendary Diva and Carl takes the Agent Provocateur upgrade, while Mordecai is now a tiny pocket kuma.",
+  "Borant pressures Carl to hand over the Gate of the Feral Gods; his new lawyer Quasar trades it (temporarily) for four free mercenaries (Bomo, the Sledge, Clay-ton, Very Sullen) plus copies of two of the gate's powers.",
+  "Carl ambushes the hunters gathered in Zockau, using the Ring of Divine Suffering to mark and kill them and wrecking the city with explosives; Miriam Dom (now a vampire) and Prepotente pull him out.",
+  "Donut murders a stubborn mayor, takes over the town and renames it Point Mongo; Mongo runs off and mates with Kiwi, leader of an all-female dinosaur pack, opening the Recital quest about attacks on the town.",
+  "The team allies with Tsarina Signet, the half-elf, half-naiad Elite, whose war against the naiad Confederacy and her half-sister Queen Imogen becomes the Vengeance of the Daughter quest; the Apothecary signs on as a third sponsor.",
+  "On Odette's show Carl and Donut learn Bea survived and is being held offworld; minutes later a planet-wide bulletin reveals the Valtay Corporation now owns 51% of Borant, a coup Donut quietly helped with.",
+  "Imani becomes guildmaster of the new Safehome Yolanda guild; the assault on Fort Freedom ends with the river borough boss Claude swallowing Samantha and dying, and Miss Nadine killed.",
+  "At CrawlCon Carl clashes with Circe Took, a mantis whose children he hunted, while drugged by his handlers; he uses a fake public plan as cover and then gives the hunter Vrah a nasty double venereal disease with a special arrow.",
+  "Donut fights Lucia Mar to a draw (Lucia is talking to an invisible \"Alexandro\"), Carl gets the Plenty as a new sponsor, and he stabs the showrunner Nihit with a marker during an autograph signing.",
+  "Miriam, trapped with a paralyzed Prepotente and secretly marked by his ring, chooses to die at sunrise; her death cures all the vampirism she had spread, including to Big Tina and the dinosaurs.",
+  "The Creeping Apocalypse world quest fails, locking safe rooms behind a \"blood bar\" and spreading deadly brambles; a dying hunter warns that the system AI is going primal.",
+  "Carl and Quasar's secret plan is to use the Zerzura spell to teleport an entire city of changelings down to the ninth floor.",
+  "At the Butcher's Masquerade in the high elf castle (Imogen is revealed as Ifechi's twin, guarding a peace seal for the god Apito), Signet sacrifices herself to break the seal and bring her tattoos to life.",
+  "All-out battle: Mongo and Kiwi kill Vrah, Donut undoes Kiwi's transformation so Big Tina finds her mother, Circe dies to her own children, the Sledge teleports the castle away, Imogen falls, and several allies (Gwendolyn Duet, Cleiton, Firas, the Popovs) die.",
+  "The Princess Posse earns two Faction Wars slots; on Floor 7 Prepotente breaks the maze level with Apothecary items, and it emerges that Eva put the Crown of the Sepsis Whore on Katia, so only Katia or Donut can pass the ninth floor."
+ ],
+ "chapterCount": 77,
+ "characters": [
+  {
+   "id": "carl",
+   "name": "Carl",
+   "kind": "crawler",
+   "species": "Human",
+   "role": "Compensated Anarchist, upgraded to Agent Provocateur",
+   "note": "Wrecks Zockau, runs the Masquerade plan and ends up a Faction Wars team leader",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "45",
+    "47",
+    "48",
+    "49",
+    "52",
+    "53",
+    "54",
+    "55",
+    "56",
+    "57",
+    "58",
+    "59",
+    "60",
+    "61",
+    "63",
+    "64",
+    "65",
+    "66",
+    "67",
+    "69",
+    "75",
+    "76",
+    "77",
+    "Epilogue"
+   ],
+   "firstChapter": 1,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Carl"
+  },
+  {
+   "id": "princess-donut",
+   "name": "Princess Donut",
+   "kind": "crawler",
+   "species": "Cat (Persian)",
+   "role": "Legendary Diva on Floor 6, Viper Queen on Floor 7",
+   "note": "Conquers towns, runs a fan network, performs at the talent show",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "1",
+    "2",
+    "4",
+    "9",
+    "10",
+    "11",
+    "12",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "23",
+    "24",
+    "26",
+    "27",
+    "28",
+    "30",
+    "32",
+    "34",
+    "36",
+    "37",
+    "39",
+    "43",
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "51",
+    "52",
+    "55",
+    "56",
+    "57",
+    "58",
+    "59",
+    "63",
+    "64",
+    "66",
+    "72",
+    "74",
+    "75",
+    "76",
+    "77",
+    "Epilogue"
+   ],
+   "firstChapter": 1,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Donut"
+  },
+  {
+   "id": "mongo",
+   "name": "Mongo",
+   "kind": "pet",
+   "species": "Dinosaur (Utahraptor-type)",
+   "role": "Donut's war pet",
+   "note": "Mates with Kiwi and helps kill Vrah",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "10",
+    "11",
+    "12",
+    "45",
+    "51",
+    "70",
+    "75"
+   ],
+   "firstChapter": 10,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Mongo"
+  },
+  {
+   "id": "mordecai",
+   "name": "Mordecai",
+   "kind": "game guide",
+   "species": "Pocket Kuma (this floor)",
+   "role": "guide",
+   "note": "Advises from the safe room; warns about the addictive ring",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "2",
+    "6",
+    "7",
+    "18",
+    "50",
+    "69",
+    "70"
+   ],
+   "firstChapter": 2,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Mordecai"
+  },
+  {
+   "id": "katia-grim",
+   "name": "Katia Grim",
+   "kind": "crawler",
+   "species": "Doppelganger",
+   "role": "tank / party leader of her own crew",
+   "note": "Leaves Carl's party, dates Bautista, kills Eva but is crowned with the cursed crown",
+   "status": "alive",
+   "firstBook": 2,
+   "chapters": [
+    "2",
+    "9",
+    "11",
+    "21",
+    "25",
+    "36",
+    "50",
+    "52",
+    "54",
+    "57",
+    "77",
+    "Epilogue"
+   ],
+   "firstChapter": 2,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Katia_Grim"
+  },
+  {
+   "id": "samantha",
+   "name": "Samantha",
+   "kind": "other",
+   "species": "Demigod head (Sex goddess)",
+   "role": "companion",
+   "note": "Used as a living missile and scout; swallowed by Claude, later taken by Vrah",
+   "status": "alive",
+   "firstBook": 2,
+   "chapters": [
+    "17",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "34",
+    "62",
+    "72",
+    "75"
+   ],
+   "firstChapter": 17,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Samantha"
+  },
+  {
+   "id": "prepotente",
+   "name": "Prepotente",
+   "kind": "crawler",
+   "species": "Goat (caprid)",
+   "role": "Forsaken / boss-hunter ?",
+   "note": "Rescues Carl, mourns his mother Miriam, breaks Floor 7",
+   "status": "alive",
+   "firstBook": 2,
+   "chapters": [
+    "5",
+    "7",
+    "44",
+    "47",
+    "48",
+    "49",
+    "56",
+    "57",
+    "67",
+    "76",
+    "77",
+    "Epilogue"
+   ],
+   "firstChapter": 5,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Prepotente"
+  },
+  {
+   "id": "miriam-dom",
+   "name": "Miriam Dom",
+   "kind": "crawler",
+   "species": "Human, turned vampire",
+   "role": "Prepotente's owner",
+   "note": "Spreads vampirism, then lets herself die to cure everyone",
+   "status": "dead",
+   "firstBook": 2,
+   "chapters": [
+    "5",
+    "6",
+    "7",
+    "43",
+    "44",
+    "45",
+    "46",
+    "47",
+    "48",
+    "49"
+   ],
+   "firstChapter": 5,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Miriam_Dom"
+  },
+  {
+   "id": "imani",
+   "name": "Imani",
+   "kind": "crawler",
+   "species": "Human",
+   "role": "healer / Meadow Lark leader",
+   "note": "Becomes guildmaster of Safehome Yolanda",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "20"
+   ],
+   "firstChapter": 20,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Imani"
+  },
+  {
+   "id": "elle-mcgibbons",
+   "name": "Elle McGibbons",
+   "kind": "crawler",
+   "species": "Frost/ice-themed ?",
+   "role": "spellcaster",
+   "note": "Ally at the Masquerade; names the castle the Sugar Cube",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [],
+   "firstChapter": null,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Elle_McGibbons"
+  },
+  {
+   "id": "bautista",
+   "name": "Bautista",
+   "kind": "crawler",
+   "species": "?",
+   "role": "member of Katia's crew",
+   "note": "In a relationship with Katia",
+   "status": "alive",
+   "firstBook": 3,
+   "chapters": [
+    "36",
+    "57"
+   ],
+   "firstChapter": 36,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Bautista"
+  },
+  {
+   "id": "tran",
+   "name": "Tran",
+   "kind": "crawler",
+   "species": "Human",
+   "role": "member of Katia's crew",
+   "note": "Loses his legs in the final battle",
+   "status": "alive",
+   "firstBook": 3,
+   "chapters": [
+    "76"
+   ],
+   "firstChapter": 76,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Tran"
+  },
+  {
+   "id": "firas",
+   "name": "Firas",
+   "kind": "crawler",
+   "species": "?",
+   "role": "ally crawler",
+   "note": "Killed in the Masquerade fight",
+   "status": "dead",
+   "firstBook": 4,
+   "chapters": [
+    "77"
+   ],
+   "firstChapter": 77,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Firas"
+  },
+  {
+   "id": "gwendolyn-duet",
+   "name": "Gwendolyn Duet",
+   "kind": "crawler",
+   "species": "?",
+   "role": "ally crawler",
+   "note": "Killed in the Masquerade fight",
+   "status": "dead",
+   "firstBook": 4,
+   "chapters": [
+    "76"
+   ],
+   "firstChapter": 76,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Gwendolyn_Duet"
+  },
+  {
+   "id": "cleiton",
+   "name": "Cleiton",
+   "kind": "crawler",
+   "species": "?",
+   "role": "ally crawler",
+   "note": "Killed in the Masquerade fight",
+   "status": "dead",
+   "firstBook": null,
+   "chapters": [
+    "76"
+   ],
+   "firstChapter": 76,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Cleiton"
+  },
+  {
+   "id": "maxim-dmitri-popov",
+   "name": "Maxim & Dmitri Popov",
+   "kind": "crawler",
+   "species": "Human",
+   "role": "the Popov brothers",
+   "note": "Sign autographs with Carl at CrawlCon; die and are reborn as infants, then removed from the crawl",
+   "status": "dead",
+   "firstBook": null,
+   "chapters": [
+    "40",
+    "41",
+    "77"
+   ],
+   "firstChapter": 40,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Popov_Brothers_(Maxim_%26_Dmitri)"
+  },
+  {
+   "id": "britney",
+   "name": "Britney",
+   "kind": "crawler",
+   "species": "?",
+   "role": "ally",
+   "note": "Attends the Masquerade with Carl; face badly burned",
+   "status": "alive",
+   "firstBook": null,
+   "chapters": [
+    "64",
+    "77"
+   ],
+   "firstChapter": 64,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Britney"
+  },
+  {
+   "id": "florin",
+   "name": "Florin",
+   "kind": "crawler",
+   "species": "?",
+   "role": "ally (Lucia-sympathetic)",
+   "note": "Senses multiple minds inside Lucia Mar",
+   "status": "alive",
+   "firstBook": null,
+   "chapters": [
+    "67",
+    "71"
+   ],
+   "firstChapter": 67,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Florin"
+  },
+  {
+   "id": "langley",
+   "name": "Langley",
+   "kind": "crawler",
+   "species": "?",
+   "role": "archer, ex-salesman",
+   "note": "His team falls to Vrah",
+   "status": "dead?",
+   "firstBook": 4,
+   "chapters": [
+    "25"
+   ],
+   "firstChapter": 25,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Langley"
+  },
+  {
+   "id": "louis",
+   "name": "Louis",
+   "kind": "crawler",
+   "species": "?",
+   "role": "ally",
+   "note": "Part of the guild alliance",
+   "status": "alive",
+   "firstBook": 4,
+   "chapters": [],
+   "firstChapter": null,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Louis"
+  },
+  {
+   "id": "lucia-mar",
+   "name": "Lucia Mar",
+   "kind": "crawler",
+   "species": "Human (child) with dog pets",
+   "role": "rival / town mayor of Alucarda",
+   "note": "Ambushes Carl, draws with Donut, shows multiple personalities",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "29",
+    "34",
+    "35",
+    "37",
+    "64",
+    "67",
+    "71"
+   ],
+   "firstChapter": 29,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Lucia_Mar"
+  },
+  {
+   "id": "alexandro",
+   "name": "Alexandro",
+   "kind": "other",
+   "species": "? (invisible)",
+   "role": "Lucia's unseen \"youth assistant",
+   "note": "Lucia talks to him mid-fight",
+   "status": "unknown",
+   "firstBook": 5,
+   "chapters": [
+    "37"
+   ],
+   "firstChapter": 37,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Alexandro"
+  },
+  {
+   "id": "cici",
+   "name": "Cici",
+   "kind": "pet",
+   "species": "Dog (Rottweiler ?)",
+   "role": "Lucia's war dog",
+   "note": "Attacks Donut and is killed",
+   "status": "dead",
+   "firstBook": null,
+   "chapters": [
+    "37"
+   ],
+   "firstChapter": 37,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Cici"
+  },
+  {
+   "id": "eva",
+   "name": "Eva",
+   "kind": "crawler",
+   "species": "?",
+   "role": "Lucia's ally",
+   "note": "Killed by Katia but slips the cursed crown onto her",
+   "status": "dead",
+   "firstBook": null,
+   "chapters": [
+    "64",
+    "67",
+    "77",
+    "Epilogue"
+   ],
+   "firstChapter": 64,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Eva"
+  },
+  {
+   "id": "tsarina-signet",
+   "name": "Tsarina Signet",
+   "kind": "npc",
+   "species": "Half high elf, half naiad",
+   "role": "Elite / rebel leader",
+   "note": "Leads the war on the Confederacy; sacrifices herself at the ball",
+   "status": "dead",
+   "firstBook": 2,
+   "chapters": [
+    "13",
+    "14",
+    "17",
+    "24",
+    "25",
+    "26",
+    "28",
+    "29",
+    "55",
+    "63",
+    "64",
+    "65",
+    "66",
+    "67",
+    "68",
+    "74",
+    "75"
+   ],
+   "firstChapter": 13,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Tsarina_Signet"
+  },
+  {
+   "id": "miss-nadine",
+   "name": "Miss Nadine",
+   "kind": "npc",
+   "species": "Bearded sage caterpillar",
+   "role": "Signet's ally",
+   "note": "Dies at Fort Freedom, later lives on as a tattoo",
+   "status": "dead",
+   "firstBook": 5,
+   "chapters": [
+    "14",
+    "27",
+    "29"
+   ],
+   "firstChapter": 14,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Nadine"
+  },
+  {
+   "id": "clint-smashgrab",
+   "name": "Clint Smashgrab",
+   "kind": "npc",
+   "species": "Were-kin",
+   "role": "leader of Signet's were allies",
+   "note": "Ends up as a living tattoo with Nadine",
+   "status": "unknown",
+   "firstBook": 5,
+   "chapters": [
+    "13",
+    "16",
+    "29"
+   ],
+   "firstChapter": 13,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Clint_Smashgrab"
+  },
+  {
+   "id": "edgar",
+   "name": "Edgar",
+   "kind": "npc",
+   "species": "Tortoise",
+   "role": "tattoo artist",
+   "note": "Inks Nadine and Clint onto Signet",
+   "status": "alive",
+   "firstBook": null,
+   "chapters": [
+    "29"
+   ],
+   "firstChapter": 29,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Edgar"
+  },
+  {
+   "id": "queen-imogen",
+   "name": "Queen Imogen",
+   "kind": "boss",
+   "species": "High elf (Ifechi's twin)",
+   "role": "country boss / Masquerade host",
+   "note": "Tries to enforce Apito's peace seal; defeated",
+   "status": "dead",
+   "firstBook": 5,
+   "chapters": [
+    "14",
+    "20",
+    "28",
+    "51",
+    "63",
+    "64",
+    "65",
+    "68",
+    "69",
+    "72",
+    "76",
+    "77"
+   ],
+   "firstChapter": 14,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Imogen"
+  },
+  {
+   "id": "ferdinand",
+   "name": "Ferdinand",
+   "kind": "boss",
+   "species": "Cat (Bea's former pet ?)",
+   "role": "Imogen's familiar",
+   "note": "Attacks Mongo; charmed by Donut into her minion",
+   "status": "alive?",
+   "firstBook": 1,
+   "chapters": [
+    "51",
+    "71",
+    "72",
+    "74"
+   ],
+   "firstChapter": 51,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Ferdinand"
+  },
+  {
+   "id": "big-tina",
+   "name": "Big Tina",
+   "kind": "boss",
+   "species": "Dinosaur, originally an Ursine child",
+   "role": "rampaging dinosaur",
+   "note": "Wants to dance at a recital; reunited with her mother",
+   "status": "alive",
+   "firstBook": 5,
+   "chapters": [
+    "28",
+    "39",
+    "44",
+    "45",
+    "52",
+    "64",
+    "74",
+    "75"
+   ],
+   "firstChapter": 28,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Big_Tina"
+  },
+  {
+   "id": "kiwi",
+   "name": "Kiwi",
+   "kind": "npc",
+   "species": "Mongoliensis dinosaur (originally Ursine)",
+   "role": "pack leader",
+   "note": "Mongo's mate; restored to Ursine form as Tina's mother",
+   "status": "alive",
+   "firstBook": 5,
+   "chapters": [
+    "11",
+    "49",
+    "52",
+    "75"
+   ],
+   "firstChapter": 11,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Kiwi"
+  },
+  {
+   "id": "claude-sludgington-the-fourth",
+   "name": "Claude Sludgington the Fourth",
+   "kind": "boss",
+   "species": "River monster",
+   "role": "borough boss",
+   "note": "Seizes the naiad throne room, swallows Samantha, killed",
+   "status": "dead",
+   "firstBook": 5,
+   "chapters": [
+    "27"
+   ],
+   "firstChapter": 27,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Claude_Sludgington_the_Fourth"
+  },
+  {
+   "id": "sierra",
+   "name": "Sierra",
+   "kind": "boss",
+   "species": "Vampire mount",
+   "role": "boss (mount of Viscount Fog)",
+   "note": "Fought on the way to Miriam",
+   "status": "dead",
+   "firstBook": 5,
+   "chapters": [
+    "46"
+   ],
+   "firstChapter": 46,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Sierra"
+  },
+  {
+   "id": "vrah",
+   "name": "Vrah",
+   "kind": "other",
+   "species": "Mantis",
+   "role": "hunter (The Hive)",
+   "note": "Hunts Carl, steals Samantha, infected by Carl; killed by Mongo and Kiwi",
+   "status": "dead",
+   "firstBook": 5,
+   "chapters": [
+    "10",
+    "25",
+    "32",
+    "33",
+    "34",
+    "35",
+    "37",
+    "62",
+    "66",
+    "67",
+    "75"
+   ],
+   "firstChapter": 10,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Vrah"
+  },
+  {
+   "id": "circe-took",
+   "name": "Circe Took",
+   "kind": "alien",
+   "species": "Mantis",
+   "role": "CrawlCon moderator, mother of Vrah and Xindy",
+   "note": "Feuds with Carl; dies to her own children",
+   "status": "dead",
+   "firstBook": 5,
+   "chapters": [
+    "32",
+    "33",
+    "55",
+    "76"
+   ],
+   "firstChapter": 32,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Circe_Took"
+  },
+  {
+   "id": "edict",
+   "name": "Edict",
+   "kind": "alien",
+   "species": "Mantis (male)",
+   "role": "last male mantis",
+   "note": "Attacks inside a safe room and is teleported to his death",
+   "status": "dead",
+   "firstBook": 5,
+   "chapters": [
+    "37",
+    "38"
+   ],
+   "firstChapter": 37,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Edict"
+  },
+  {
+   "id": "iota",
+   "name": "Iota",
+   "kind": "other",
+   "species": "?",
+   "role": "hunter",
+   "note": "Reveals the AI is going primal before Carl kills him",
+   "status": "dead",
+   "firstBook": 5,
+   "chapters": [
+    "53"
+   ],
+   "firstChapter": 53,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Iota"
+  },
+  {
+   "id": "osvaldo",
+   "name": "Osvaldo",
+   "kind": "crawler",
+   "species": "?",
+   "role": "crawler",
+   "note": "Grabs Imogen's memorial crystal",
+   "status": "alive",
+   "firstBook": 5,
+   "chapters": [
+    "77"
+   ],
+   "firstChapter": 77,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Osvaldo"
+  },
+  {
+   "id": "diwata",
+   "name": "Diwata",
+   "kind": "god",
+   "species": "Forest goddess",
+   "role": "god (sponsored by Circe)",
+   "note": "Marks Carl for death and gives birth to mantis spawn",
+   "status": "unknown",
+   "firstBook": 5,
+   "chapters": [
+    "36",
+    "55",
+    "61",
+    "62",
+    "70",
+    "76"
+   ],
+   "firstChapter": 36,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Diwata"
+  },
+  {
+   "id": "apito",
+   "name": "Apito",
+   "kind": "god",
+   "species": "?",
+   "role": "god",
+   "note": "Backer of the peace seal at the ball",
+   "status": "unknown",
+   "firstBook": 5,
+   "chapters": [
+    "65",
+    "68"
+   ],
+   "firstChapter": 65,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Apito"
+  },
+  {
+   "id": "bomo",
+   "name": "Bomo",
+   "kind": "npc",
+   "species": "Rock monster",
+   "role": "mercenary (from Quasar's deal)",
+   "note": "Teleports the team, carries bombs",
+   "status": "alive",
+   "firstBook": 4,
+   "chapters": [
+    "3",
+    "4",
+    "9",
+    "10",
+    "37",
+    "70"
+   ],
+   "firstChapter": 3,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Bomo"
+  },
+  {
+   "id": "the-sledge",
+   "name": "The Sledge",
+   "kind": "npc",
+   "species": "Rock monster",
+   "role": "mercenary",
+   "note": "Casts the Zerzura spell that moves the castle",
+   "status": "alive",
+   "firstBook": 4,
+   "chapters": [
+    "3",
+    "70",
+    "75"
+   ],
+   "firstChapter": 3,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Sledge"
+  },
+  {
+   "id": "clay-ton",
+   "name": "Clay-ton",
+   "kind": "npc",
+   "species": "?",
+   "role": "mercenary",
+   "note": "One of the four mercs",
+   "status": "unknown",
+   "firstBook": 5,
+   "chapters": [
+    "3"
+   ],
+   "firstChapter": 3,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Clay-ton"
+  },
+  {
+   "id": "very-sullen",
+   "name": "Very Sullen",
+   "kind": "npc",
+   "species": "?",
+   "role": "mercenary",
+   "note": "One of the four mercs",
+   "status": "unknown",
+   "firstBook": 5,
+   "chapters": [
+    "3"
+   ],
+   "firstChapter": 3,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Very_Sullen"
+  },
+  {
+   "id": "quasar",
+   "name": "Quasar",
+   "kind": "alien",
+   "species": "?",
+   "role": "Carl's lawyer",
+   "note": "Negotiates the Gate deal and helps plan the changeling rescue",
+   "status": "alive",
+   "firstBook": 5,
+   "chapters": [
+    "3",
+    "13",
+    "56",
+    "59"
+   ],
+   "firstChapter": 3,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Quasar"
+  },
+  {
+   "id": "zev",
+   "name": "Zev",
+   "kind": "showrunner",
+   "species": "Kua-tin (fish-like alien) ?",
+   "role": "Carl and Donut's liaison",
+   "note": "Handles schedules and covert politics",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "6",
+    "12",
+    "17",
+    "19",
+    "20",
+    "29",
+    "30",
+    "32",
+    "40",
+    "42",
+    "60"
+   ],
+   "firstChapter": 6,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Zev"
+  },
+  {
+   "id": "odette",
+   "name": "Odette",
+   "kind": "showrunner",
+   "species": "? (Syndicate host)",
+   "role": "talk show host",
+   "note": "Reveals Bea is alive",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "12",
+    "17",
+    "18",
+    "19",
+    "20",
+    "41"
+   ],
+   "firstChapter": 12,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Odette"
+  },
+  {
+   "id": "lexis",
+   "name": "Lexis",
+   "kind": "showrunner",
+   "species": "?",
+   "role": "Odette's assistant",
+   "note": "Relays Odette's warnings about Imogen",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "20"
+   ],
+   "firstChapter": 20,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Lexis"
+  },
+  {
+   "id": "orren",
+   "name": "Orren",
+   "kind": "showrunner",
+   "species": "?",
+   "role": "Borant/production executive",
+   "note": "Demands the Gate; later warns he is leaving",
+   "status": "alive",
+   "firstBook": 4,
+   "chapters": [
+    "1",
+    "59"
+   ],
+   "firstChapter": 1,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Orren"
+  },
+  {
+   "id": "nihit-kumar",
+   "name": "Nihit Kumar",
+   "kind": "showrunner",
+   "species": "?",
+   "role": "rival show producer",
+   "note": "Gets stabbed by Carl with a marker",
+   "status": "alive",
+   "firstBook": null,
+   "chapters": [
+    "41",
+    "42"
+   ],
+   "firstChapter": 41,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Nihit_Kumar"
+  },
+  {
+   "id": "uptown-hal",
+   "name": "Uptown Hal",
+   "kind": "alien",
+   "species": "?",
+   "role": "CrawlCon panelist",
+   "note": "On Carl's panel",
+   "status": "alive",
+   "firstBook": 5,
+   "chapters": [
+    "33"
+   ],
+   "firstChapter": 33,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Uptown_Hal"
+  },
+  {
+   "id": "sydnee-iglacia",
+   "name": "Sydnee Iglacia",
+   "kind": "alien",
+   "species": "?",
+   "role": "CrawlCon panelist",
+   "note": "On Carl's panel",
+   "status": "alive",
+   "firstBook": 5,
+   "chapters": [
+    "33"
+   ],
+   "firstChapter": 33,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Sydnee_Iglacia"
+  },
+  {
+   "id": "drick",
+   "name": "Drick",
+   "kind": "alien",
+   "species": "?",
+   "role": "CrawlCon panelist",
+   "note": "On Carl's panel",
+   "status": "alive",
+   "firstBook": 5,
+   "chapters": [
+    "33"
+   ],
+   "firstChapter": 33,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Drick"
+  },
+  {
+   "id": "d-nadia",
+   "name": "D'Nadia",
+   "kind": "alien",
+   "species": "?",
+   "role": "Princess, now Empress; Donut's sponsor",
+   "note": "Judges the talent show; helps the Posse get Faction Wars slots",
+   "status": "alive",
+   "firstBook": 2,
+   "chapters": [
+    "66",
+    "77"
+   ],
+   "firstChapter": 66,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/D%27nadia"
+  },
+  {
+   "id": "chaco",
+   "name": "Chaco",
+   "kind": "npc",
+   "species": "?",
+   "role": "prize counter keeper",
+   "note": "Won't explain Mordecai's grudge",
+   "status": "alive",
+   "firstBook": 5,
+   "chapters": [
+    "66",
+    "69"
+   ],
+   "firstChapter": 66,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Chaco"
+  },
+  {
+   "id": "beatrice-bea",
+   "name": "Beatrice (Bea)",
+   "kind": "other",
+   "species": "Human",
+   "role": "Carl's ex, Donut's former owner",
+   "note": "Revealed alive and drugged on Odette's show",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "17",
+    "18",
+    "19"
+   ],
+   "firstChapter": 17,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Beatrice"
+  },
+  {
+   "id": "cascadia",
+   "name": "Cascadia",
+   "kind": "showrunner",
+   "species": "System voice ?",
+   "role": "announcer",
+   "note": "Voices floor announcements; begs Prepotente not to break Floor 7",
+   "status": "unknown",
+   "firstBook": 1,
+   "chapters": [],
+   "firstChapter": null,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Cascadia"
+  },
+  {
+   "id": "system-ai",
+   "name": "System AI",
+   "kind": "other",
+   "species": "AI",
+   "role": "the dungeon's controlling AI",
+   "note": "Grows erratic and starts defying court orders",
+   "status": "unknown",
+   "firstBook": 1,
+   "chapters": [
+    "52",
+    "53",
+    "60",
+    "76"
+   ],
+   "firstChapter": 52,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/System_AI"
+  }
+ ],
+ "achievements": [
+  {
+   "name": "I Wanna Go Home",
+   "unnamed": false,
+   "for": "Teleporting into a stairwell during the floor's first 30 hours",
+   "reward": "Advice",
+   "earnedBy": "?",
+   "floor": 6,
+   "note": ""
+  },
+  {
+   "name": "You Crossed a Line You Didn't Even Know Was There",
+   "unnamed": false,
+   "for": "Using an artifact of Divine Suffering",
+   "reward": "Gold Junkie's Box",
+   "earnedBy": "Carl ?",
+   "floor": 6,
+   "note": ""
+  },
+  {
+   "name": "Hand that Claws the Master",
+   "unnamed": false,
+   "for": "Killing a non-crawler biological being for good (i.e. a hunter)",
+   "reward": "Gold Hunter-Killer Box",
+   "earnedBy": "Carl ?",
+   "floor": 6,
+   "note": ""
+  },
+  {
+   "name": "Mass Casualty Event",
+   "unnamed": false,
+   "for": "Causing over 250 non-mob deaths",
+   "reward": "Platinum Asshole's Box",
+   "earnedBy": "Carl ?",
+   "floor": 6,
+   "note": ""
+  },
+  {
+   "name": "Insurgent",
+   "unnamed": false,
+   "for": "Killing a target with an explosive trap",
+   "reward": "Gold Trapmaster Box",
+   "earnedBy": "Carl ?",
+   "floor": 6,
+   "note": ""
+  },
+  {
+   "name": "Double-Billed",
+   "unnamed": false,
+   "for": "Being among the first five crawlers booked on two shows simultaneously",
+   "reward": "Platinum Fan Box",
+   "earnedBy": "Carl ?",
+   "floor": 6,
+   "note": ""
+  },
+  {
+   "name": "Premature Questjaculation",
+   "unnamed": false,
+   "for": "Finishing a quest before it officially begins",
+   "reward": "Nothing!",
+   "earnedBy": "Carl and team",
+   "floor": 6,
+   "note": ""
+  },
+  {
+   "name": "Uprooted",
+   "unnamed": false,
+   "for": "Forcing a boss that's fixed in place to move, then killing it",
+   "reward": "You already got a Boss Box",
+   "earnedBy": "?",
+   "floor": 6,
+   "note": ""
+  },
+  {
+   "name": "Bisected",
+   "unnamed": false,
+   "for": "Teleporting into a solid object",
+   "reward": "Silver Lucky Bastard Box",
+   "earnedBy": "?",
+   "floor": 6,
+   "note": ""
+  },
+  {
+   "name": "Desecrated",
+   "unnamed": false,
+   "for": "Stumbling on a desecrated temple",
+   "reward": "No reward",
+   "earnedBy": "Carl ?",
+   "floor": 6,
+   "note": ""
+  },
+  {
+   "name": "Temple Defiler",
+   "unnamed": false,
+   "for": "Defiling a temple shrine",
+   "reward": "Gold Apostate Box",
+   "earnedBy": "Carl ?",
+   "floor": 6,
+   "note": ""
+  },
+  {
+   "name": "That's not how you use arrows, dumbass",
+   "unnamed": false,
+   "for": "Stabbing someone by hand with an arrow",
+   "reward": "Gold Ranged Weapon Box",
+   "earnedBy": "Carl ?",
+   "floor": 6,
+   "note": ""
+  },
+  {
+   "name": "It itches when I pee",
+   "unnamed": false,
+   "for": "Giving another combatant a venereal disease",
+   "reward": "Bronze Condom",
+   "earnedBy": "Carl ?",
+   "floor": 6,
+   "note": ""
+  },
+  {
+   "name": "This Little Piggy Made a Boom Boom!",
+   "unnamed": false,
+   "for": "Setting off a bomb with your foot",
+   "reward": "Gold Spicy Box",
+   "earnedBy": "Carl ?",
+   "floor": 6,
+   "note": ""
+  },
+  {
+   "name": "What Big Muscles You Have!",
+   "unnamed": false,
+   "for": "Reaching a base strength above 100",
+   "reward": "Swole Upgrade Benefit",
+   "earnedBy": "Carl",
+   "floor": 6,
+   "note": ""
+  },
+  {
+   "name": "B'sieging",
+   "unnamed": false,
+   "for": "Hitting a boss from range with siege equipment",
+   "reward": "Silver Siege Master Box",
+   "earnedBy": "?",
+   "floor": 6,
+   "note": ""
+  },
+  {
+   "name": "Sex Pervert",
+   "unnamed": false,
+   "for": "Putting on a nipple ring",
+   "reward": "None",
+   "earnedBy": "Carl ?",
+   "floor": 6,
+   "note": ""
+  },
+  {
+   "name": "Fuck This Floor",
+   "unnamed": false,
+   "for": "Taking the stairs within an hour of arriving on the level; opened on Floor 8",
+   "reward": "Platinum Here's Some Good Shit Because You're Gonna Need It Box",
+   "earnedBy": "Carl/Donut ?",
+   "floor": 7,
+   "note": ""
+  },
+  {
+   "name": "Pacifist",
+   "unnamed": false,
+   "for": "Getting through the entire floor without harming a single mob; opened on Floor 8",
+   "reward": "Gold Pacifist's Box",
+   "earnedBy": "Carl/Donut ?",
+   "floor": 7,
+   "note": ""
+  }
+ ],
+ "floorMaps": [
+  {
+   "number": 6,
+   "name": "The Hunting Grounds",
+   "layout": "A vast overgrown ruin about 400 km north-south by 300 km east-west, laid out like the third floor's Over City but swallowed by jungle; a 500 km river snakes through it, splitting the old council-run metropolis side from the high-elf jungle side, with the capital Zockau in the north and the white cubic High Elf Castle in the far southeast corner.",
+   "colors": [
+    "jungle green",
+    "river blue",
+    "sugar-cube white"
+   ],
+   "rooms": [
+    {
+     "name": "Zockau",
+     "kind": "settlement",
+     "desc": "The floor's only named city and hunter base in the north; Carl teleports into its stairwell, marks hunters with his Ring of Divine Suffering and levels much of the city with explosives (ch. 4-5)"
+    },
+    {
+     "name": "Desperado Club (Hunting Grounds)",
+     "kind": "club",
+     "desc": "The club's hunter floor, where Carl's bombs trap many hunters and where Carl and Donut later blackmail their way in to warn the hidden changelings about the masquerade plan (ch. 5, 58)"
+    },
+    {
+     "name": "Medium dryad settlement",
+     "kind": "settlement",
+     "desc": "The first village where Carl rejoins Donut and Katia and finds Mordecai turned into a pocket kuma (ch. 2)"
+    },
+    {
+     "name": "Point Mongo",
+     "kind": "settlement",
+     "desc": "A former ursine town guarded by Funeral Bell mushrooms; Donut kills its rule-bound mayor, renames it and picks up the Recital quest about dinosaur attacks (ch. 10-11)"
+    },
+    {
+     "name": "Fort Freedom",
+     "kind": "boss room",
+     "desc": "The half-drowned old naiad palace; Samantha draws off the guards while Signet's forces strike the throne room, and Claude the river monster bursts out as a borough boss and is killed, along with Miss Nadine (ch. 24-27)"
+    },
+    {
+     "name": "Alucarda",
+     "kind": "safe room",
+     "desc": "Village run by mayor Lucia Mar; its safe room becomes a trap-laden ambush zone when Carl returns from CrawlCon and fights his way past hunters and Vrah (ch. 29, 34-35)"
+    },
+    {
+     "name": "Prepotente Town #4",
+     "kind": "settlement",
+     "desc": "A town wrecked by the vampire-turned Big Tina, where Miriam Dom is trapped with a paralysed Prepotente and later dies at sunrise, curing the vampirism (ch. 39, 44-48)"
+    },
+    {
+     "name": "Desecrated church (Diwata's shrine)",
+     "kind": "landmark",
+     "desc": "The defiled temple shrine that earns Carl the Enemy of the Church tattoo; later the church raid where the goddess Diwata enters the realm and flees toward Vrah (ch. 36, 61-62)"
+    },
+    {
+     "name": "High Elf Castle (\"The Sugar Cube\")",
+     "kind": "boss room",
+     "desc": "Queen Imogen's giant white cube in the southeast jungle and host of the Butcher's Masquerade; ballroom talent show and pet contest, Chaco's prize counter, then a four-way boss battle that ends with the castle teleported away by Zerzura (ch. 64-77)"
+    },
+    {
+     "name": "Ballroom prize counter",
+     "kind": "shop",
+     "desc": "Inside the castle; Chaco trades prizes for hunter hands, where Carl buys a shrink wand, the eighth-floor lore book and potions and Prepotente buys Seventh Floor Pole Position (ch. 66, 69)"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "name": "The Great Race",
+   "layout": "A corkscrew stack of glass starting pods wrapped around a central shaft of glowing exit portals, opening onto several hundred kilometres of branching one-way tubes with node safe rooms; the whole level is held in tension like a Prince Rupert's drop and shatters to dust before anyone enters the maze.",
+   "colors": [
+    "glass clear",
+    "portal cyan",
+    "dust grey"
+   ],
+   "rooms": [
+    {
+     "name": "Pole Position Chamber",
+     "kind": "other",
+     "desc": "Living-room sized glass pods with barred fronts stacked in a spiral; Carl, Donut and Prepotente start in the lowest pod and shrug off a string of debuffs and ambushing gnolls (Epilogue)"
+    },
+    {
+     "name": "Central exit shaft",
+     "kind": "stairwell",
+     "desc": "A column of door-less glowing portals directly behind the pods; when the floor breaks, every crawler is sucked into them at once (Epilogue)"
+    },
+    {
+     "name": "The Maze",
+     "kind": "other",
+     "desc": "The never-seen tube network with danger-rated branches, puzzle gates, one-use zero tubes and paths that close behind parties; known only from Cascadia's rules speech (Epilogue)"
+    },
+    {
+     "name": "Node pit-stop safe rooms",
+     "kind": "safe room",
+     "desc": "Rest points planned at the maze's branching nodes; never reached because the floor was destroyed (Epilogue)"
+    },
+    {
+     "name": "Shattered rear wall",
+     "kind": "landmark",
+     "desc": "The glass wall Prepotente soaks with a potion and strikes with the Apothecary's hammer and stick, collapsing the entire floor minutes after it opens (Epilogue)"
+    }
+   ]
+  }
+ ]
+}

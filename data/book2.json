@@ -1,0 +1,1036 @@
+{
+ "number": 2,
+ "title": "Carl's Doomsday Scenario",
+ "published": "January 2021",
+ "floorsText": "3 (\"The Over City\")",
+ "floors": [
+  3
+ ],
+ "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Carl%27s_Doomsday_Scenario_(Book)",
+ "summary": "The real game begins on the third floor, a sprawling city of villages built over monster-filled ruins. Carl takes on a class built around chaos and Donut becomes a former child actor, while a circus of the undead roams the streets at night. A murder mystery points to a corrupt magistrate, Carl ends up running the town, and a new ally, the shapeshifter Katia, joins the team. When the floor's hidden doomsday spell starts to go off, Carl chooses to contain it rather than flee, saving thousands at the cost of nearly all his gear and his pants.",
+ "keyMoments": [
+  "With the training floors over, Donut takes Odette's advice and becomes a Former Child Actor (Mordecai grudgingly becomes her \"manager\"), while Carl turns Primal and picks the Compensated Anarchist class.",
+  "Mordecai explains the Over City: hundreds of NPC villages amid monster-filled ruins, part of a six-floor \"volcano\" storyline tied to the monster Scolopendra.",
+  "Their first quest (Show Must Go On) leads them toward Grimaldi's Traveling Circus, an undead circus that roams the ruins at night; they meet the banished Elite Tsarina Signet, who sends them after Heather the Bear as a sacrifice.",
+  "Carl fights the parasite-ridden Heather, then walks into the circus, deliberately poisons himself and lets the parasitic Ringmaster Grimaldi feed on him; infected and mind-linked, he talks Grimaldi into lifting Signet's banishment and signs on to appear in her \"Vengeance of the Daughter\" storyline on the Sixth Floor.",
+  "Back with Donut, who survived a street-urchin attack thanks to her Cockroach skill, they reach a medium Skyfowl settlement, hit \"One Quadrillion!\" views, and earn their first Fan Boxes.",
+  "Mordecai shows them the Desperado Club; they meet club pharmacist Quint and hobgoblin merchant Pustule and stock up on hobgoblin explosives.",
+  "They find the quest-giver GumGum murdered, and Donut takes up the \"Sex Workers Who Fell from the Heavens\" murder mystery; clues point at the town's magistrate, Featherfall.",
+  "On the talk show \"Danger Zone with Ripper Wonton,\" Carl stirs trouble between alien factions: the Skull Empire's retaliation kills Manasa, and the Valtay hit back, destroying Prince Stalwart's yacht and killing his mother and the Maestro.",
+  "A street brawl with the 201st Security Group mages, a pregnant dwarf named Eunice and the city guards ends with Carl setting everyone on fire; the doppelganger crawler Katia Grim (from Hekla's party) joins them.",
+  "Carl blows up Miss Quill with dynamite hidden in her shelves and becomes town magistrate; they find Featherfall's remains and a Krasue nest, which Carl wipes out with a max-level fireball.",
+  "Remex, Quill's undead husband, turns out to be a soul-leech capacitor she used to power an apocalyptic spell called \"The Final War\"; that opens the \"Fools Who Broke the Glass\" quest.",
+  "Rather than run and doom Katia and others, Carl seals the soul gem in a glass case and gets the \"Doomsday Scenario\" bomb as Remex starts to blow; magical shockwaves disable gear, detonate weapons and hotlist items, and destroy Donut's Sepsis crown.",
+  "Katia detonates the guards' depot as they flee, softening the final blast and saving many NPCs and crawlers; Carl leaves the floor completely pantsless.",
+  "Epilogue: the Bandit achievement would have handed out 83 Celestial boxes, so Borant spends its one season veto (after Quan Ch opens his); Carl and Donut make the leaderboard, and Odette warns them about Grull, Hekla's plans for Donut, and the bounties on their heads."
+ ],
+ "chapterCount": 25,
+ "characters": [
+  {
+   "id": "carl",
+   "name": "Carl",
+   "kind": "crawler",
+   "species": "Primal",
+   "role": "Compensated Anarchist",
+   "note": "Takes on circus, quests and the town's corrupt magistracy; ends up magistrate and sets off the Doomsday Scenario",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "Epilogue"
+   ],
+   "firstChapter": 1,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Carl"
+  },
+  {
+   "id": "princess-donut",
+   "name": "Princess Donut",
+   "kind": "crawler",
+   "species": "Cat",
+   "role": "Former Child Actor",
+   "note": "Takes the GumGum murder quest; loses her Sepsis crown in the final blasts",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "Epilogue"
+   ],
+   "firstChapter": 1,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Donut"
+  },
+  {
+   "id": "mongo",
+   "name": "Mongo",
+   "kind": "pet",
+   "species": "Velociraptor",
+   "role": "Donut's pet",
+   "note": "Guards Donut, eats a dwarf's arm, generally has a great time",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "8",
+    "12",
+    "13",
+    "16",
+    "18",
+    "20"
+   ],
+   "firstChapter": 8,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Mongo"
+  },
+  {
+   "id": "mordecai",
+   "name": "Mordecai",
+   "kind": "game guide",
+   "species": "? (form changes per floor)",
+   "role": "game guide / Donut's \"manager",
+   "note": "Explains the Over City, Elites and the Desperado Club; plans Carl's poison gambit",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "1",
+    "3",
+    "4",
+    "7",
+    "10",
+    "14",
+    "15",
+    "16"
+   ],
+   "firstChapter": 1,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Mordecai"
+  },
+  {
+   "id": "zev",
+   "name": "Zev",
+   "kind": "showrunner",
+   "species": "Kua-Tin",
+   "role": "Borant PR agent",
+   "note": "Updates on class selection and deals with the Vengeance of the Daughter showrunners",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "4",
+    "9"
+   ],
+   "firstChapter": 4,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Zev"
+  },
+  {
+   "id": "odette",
+   "name": "Odette",
+   "kind": "showrunner",
+   "species": "?",
+   "role": "talk show host",
+   "note": "Her advice shapes Donut's class; warns them in the epilogue",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "1",
+    "Epilogue"
+   ],
+   "firstChapter": 1,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Odette"
+  },
+  {
+   "id": "tsarina-signet",
+   "name": "Tsarina Signet",
+   "kind": "npc",
+   "species": "High Elf? (Elite)",
+   "role": "banished Elite / summoner",
+   "note": "Banished princess whose storyline Carl joins; summons blood and ink elementals",
+   "status": "alive",
+   "firstBook": 2,
+   "chapters": [
+    "6",
+    "7",
+    "8",
+    "9",
+    "11"
+   ],
+   "firstChapter": 6,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Tsarina_Signet"
+  },
+  {
+   "id": "heather-the-bear",
+   "name": "Heather the Bear",
+   "kind": "npc",
+   "species": "Bear",
+   "role": "sacrifice target",
+   "note": "Parasite-infested old bear Carl must kill for Signet",
+   "status": "dead",
+   "firstBook": 2,
+   "chapters": [
+    "8",
+    "9"
+   ],
+   "firstChapter": 8,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Heather_the_Bear"
+  },
+  {
+   "id": "ringmaster-grimaldi",
+   "name": "Ringmaster Grimaldi",
+   "kind": "boss",
+   "species": "Pestiferous Vine (parasitic plant)",
+   "role": "circus ringmaster / Elite",
+   "note": "Parasitic vine running the undead circus; Carl poisons and mind-links with him",
+   "status": "unknown",
+   "firstBook": 2,
+   "chapters": [
+    "6",
+    "10",
+    "11"
+   ],
+   "firstChapter": 6,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Ringmaster_Grimaldi"
+  },
+  {
+   "id": "clammy-the-clown",
+   "name": "Clammy the Clown",
+   "kind": "npc",
+   "species": "Clown",
+   "role": "circus doorman",
+   "note": "Checks Carl's Big Top Ticket",
+   "status": "unknown",
+   "firstBook": 2,
+   "chapters": [
+    "10"
+   ],
+   "firstChapter": 10,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Clammy_the_Clown"
+  },
+  {
+   "id": "apollon-the-mighty",
+   "name": "Apollon the Mighty",
+   "kind": "npc",
+   "species": "?",
+   "role": "circus performer",
+   "note": "Serves Carl the parasite-worm ice cream",
+   "status": "unknown",
+   "firstBook": 2,
+   "chapters": [
+    "11"
+   ],
+   "firstChapter": 11,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Apollon_the_Mighty"
+  },
+  {
+   "id": "terror-the-clown",
+   "name": "Terror the Clown",
+   "kind": "boss",
+   "species": "Clown",
+   "role": "early mob/boss",
+   "note": "Fought near the start of the floor",
+   "status": "dead",
+   "firstBook": 2,
+   "chapters": [
+    "4"
+   ],
+   "firstChapter": 4,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Terror_the_Clown"
+  },
+  {
+   "id": "grace-bautista",
+   "name": "Grace Bautista",
+   "kind": "crawler",
+   "species": "?",
+   "role": "fallen crawler",
+   "note": "Dead party member whose anklet Donut takes",
+   "status": "dead",
+   "firstBook": 2,
+   "chapters": [
+    "6"
+   ],
+   "firstChapter": 6,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Grace_Bautista_3"
+  },
+  {
+   "id": "daniel-bautista",
+   "name": "Daniel Bautista",
+   "kind": "crawler",
+   "species": "Tigran",
+   "role": "Swashbuckler",
+   "note": "Grace's family; thanks Carl and Donut for avenging them",
+   "status": "alive",
+   "firstBook": 2,
+   "chapters": [
+    "18",
+    "23"
+   ],
+   "firstChapter": 18,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Daniel_Bautista"
+  },
+  {
+   "id": "brandon-andrews",
+   "name": "Brandon Andrews",
+   "kind": "crawler",
+   "species": "?",
+   "role": "Meadow Lark leader",
+   "note": "Sends Carl updates on Meadow Lark's progress",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "8"
+   ],
+   "firstChapter": 8,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Brandon_Andrews"
+  },
+  {
+   "id": "gumgum",
+   "name": "GumGum",
+   "kind": "npc",
+   "species": "?",
+   "role": "quest giver",
+   "note": "Tries to hand out the sex-worker quest; later found murdered",
+   "status": "dead",
+   "firstBook": 2,
+   "chapters": [
+    "14",
+    "16",
+    "17"
+   ],
+   "firstChapter": 14,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/GumGum"
+  },
+  {
+   "id": "quint",
+   "name": "Quint",
+   "kind": "npc",
+   "species": "?",
+   "role": "Desperado Club pharmacist",
+   "note": "Mordecai's old friend who sells them a starter kit",
+   "status": "alive",
+   "firstBook": 2,
+   "chapters": [
+    "15"
+   ],
+   "firstChapter": 15,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Quint"
+  },
+  {
+   "id": "pustule",
+   "name": "Pustule",
+   "kind": "npc",
+   "species": "Hobgoblin",
+   "role": "Silk Road merchant",
+   "note": "Sells hoblobbers, dynamite and smoke curtains",
+   "status": "alive",
+   "firstBook": 2,
+   "chapters": [
+    "16"
+   ],
+   "firstChapter": 16,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Pustule"
+  },
+  {
+   "id": "vincente",
+   "name": "Vincente",
+   "kind": "npc",
+   "species": "City Elf",
+   "role": "street thug",
+   "note": "Found at GumGum's body; Carl kicks him",
+   "status": "unknown",
+   "firstBook": 2,
+   "chapters": [
+    "16"
+   ],
+   "firstChapter": 16,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Vincente"
+  },
+  {
+   "id": "magistrate-featherfall",
+   "name": "Magistrate Featherfall",
+   "kind": "npc",
+   "species": "Skyfowl?",
+   "role": "town magistrate",
+   "note": "Main suspect, later found long dead",
+   "status": "dead",
+   "firstBook": 2,
+   "chapters": [
+    "17",
+    "22"
+   ],
+   "firstChapter": 17,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Magistrate_Featherfall"
+  },
+  {
+   "id": "miss-quill",
+   "name": "Miss Quill",
+   "kind": "npc",
+   "species": "?",
+   "role": "magistrate's secretary / true villain",
+   "note": "Was secretly powering \"The Final War\"; killed by Carl's hidden dynamite",
+   "status": "dead",
+   "firstBook": 2,
+   "chapters": [
+    "18",
+    "21",
+    "22",
+    "24"
+   ],
+   "firstChapter": 18,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Miss_Quill"
+  },
+  {
+   "id": "remex",
+   "name": "Remex",
+   "kind": "npc",
+   "species": "Soul Leech Capacitor (undead)",
+   "role": "Quill's husband",
+   "note": "Siphoned soul energy for Quill's spell; becomes the doomsday device",
+   "status": "dead?",
+   "firstBook": 2,
+   "chapters": [
+    "22",
+    "23",
+    "24",
+    "25"
+   ],
+   "firstChapter": 22,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Remex"
+  },
+  {
+   "id": "burgundy",
+   "name": "Burgundy",
+   "kind": "npc",
+   "species": "?",
+   "role": "rescued victim",
+   "note": "Survivor of the Krasue nest who points them to Remex",
+   "status": "alive?",
+   "firstBook": 2,
+   "chapters": [
+    "22"
+   ],
+   "firstChapter": 22,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Burgundy"
+  },
+  {
+   "id": "salvatore",
+   "name": "Salvatore",
+   "kind": "npc",
+   "species": "Elf?",
+   "role": "201st Security Group mage",
+   "note": "Caught in the street brawl and cut in half",
+   "status": "dead",
+   "firstBook": 2,
+   "chapters": [
+    "20"
+   ],
+   "firstChapter": 20,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Salvatore"
+  },
+  {
+   "id": "eunice",
+   "name": "Eunice",
+   "kind": "npc",
+   "species": "Dwarf",
+   "role": "angry townsperson",
+   "note": "Pregnant dwarf whose attack on Salvatore starts the brawl",
+   "status": "unknown",
+   "firstBook": 2,
+   "chapters": [
+    "20"
+   ],
+   "firstChapter": 20,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Eunice"
+  },
+  {
+   "id": "ricky-joe",
+   "name": "Ricky Joe",
+   "kind": "npc",
+   "species": "Dwarf",
+   "role": "Eunice's son",
+   "note": "Loses an arm to Mongo",
+   "status": "unknown",
+   "firstBook": 2,
+   "chapters": [
+    "20"
+   ],
+   "firstChapter": 20,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/(no_page_found)"
+  },
+  {
+   "id": "katia-grim",
+   "name": "Katia Grim",
+   "kind": "crawler",
+   "species": "Doppelganger",
+   "role": "?",
+   "note": "Hekla's party member who joins Carl and Donut and blows the depot at the end",
+   "status": "alive",
+   "firstBook": 2,
+   "chapters": [
+    "19",
+    "21",
+    "23",
+    "24",
+    "25",
+    "Epilogue"
+   ],
+   "firstChapter": 19,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Katia_Grim"
+  },
+  {
+   "id": "hekla",
+   "name": "Hekla",
+   "kind": "crawler",
+   "species": "?",
+   "role": "party leader",
+   "note": "Asks Carl to help Katia; has designs on Donut",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "7",
+    "19",
+    "Epilogue"
+   ],
+   "firstChapter": 7,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Hekla"
+  },
+  {
+   "id": "lucia-mar",
+   "name": "Lucia Mar",
+   "kind": "crawler",
+   "species": "?",
+   "role": "rival crawler",
+   "note": "Rampages at the Desperado Club and swears revenge on Carl and Donut",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "7",
+    "15",
+    "21"
+   ],
+   "firstChapter": 7,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Lucia_Mar"
+  },
+  {
+   "id": "florin",
+   "name": "Florin",
+   "kind": "crawler",
+   "species": "?",
+   "role": "?",
+   "note": "Featured in recaps; teams up with Ifechi",
+   "status": "alive",
+   "firstBook": 2,
+   "chapters": [
+    "14",
+    "21"
+   ],
+   "firstChapter": 14,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Florin"
+  },
+  {
+   "id": "ifechi",
+   "name": "Ifechi",
+   "kind": "crawler",
+   "species": "?",
+   "role": "?",
+   "note": "Florin's party partner",
+   "status": "alive",
+   "firstBook": 2,
+   "chapters": [
+    "21"
+   ],
+   "firstChapter": 21,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Ifechi"
+  },
+  {
+   "id": "miriam-dom",
+   "name": "Miriam Dom",
+   "kind": "crawler",
+   "species": "?",
+   "role": "?",
+   "note": "First appears in a recap",
+   "status": "alive",
+   "firstBook": 2,
+   "chapters": [
+    "14"
+   ],
+   "firstChapter": 14,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Miriam_Dom"
+  },
+  {
+   "id": "prepotente",
+   "name": "Prepotente",
+   "kind": "crawler",
+   "species": "Goat?",
+   "role": "?",
+   "note": "Miriam's goat, nicknamed Pony; first shown in a recap",
+   "status": "alive",
+   "firstBook": 2,
+   "chapters": [
+    "14"
+   ],
+   "firstChapter": 14,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Prepotente"
+  },
+  {
+   "id": "bianca",
+   "name": "Bianca",
+   "kind": "crawler",
+   "species": "?",
+   "role": "?",
+   "note": "First appears in a recap",
+   "status": "alive",
+   "firstBook": 2,
+   "chapters": [
+    "14"
+   ],
+   "firstChapter": 14,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Bianca"
+  },
+  {
+   "id": "ripper-wonton",
+   "name": "Ripper Wonton",
+   "kind": "showrunner",
+   "species": "?",
+   "role": "talk show host",
+   "note": "Hosts \"Danger Zone\" where Carl sows interstellar chaos",
+   "status": "alive",
+   "firstBook": 2,
+   "chapters": [
+    "19"
+   ],
+   "firstChapter": 19,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Ripper_Wonton"
+  },
+  {
+   "id": "evo",
+   "name": "Evo",
+   "kind": "alien",
+   "species": "?",
+   "role": "Danger Zone guest",
+   "note": "Fellow guest on Ripper's show",
+   "status": "alive",
+   "firstBook": 2,
+   "chapters": [
+    "19"
+   ],
+   "firstChapter": 19,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Evo"
+  },
+  {
+   "id": "princess-d-nadia",
+   "name": "Princess D'nadia",
+   "kind": "alien",
+   "species": "?",
+   "role": "Danger Zone guest",
+   "note": "Royal guest on the show",
+   "status": "alive",
+   "firstBook": 2,
+   "chapters": [
+    "19"
+   ],
+   "firstChapter": 19,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/D%27nadia"
+  },
+  {
+   "id": "manasa",
+   "name": "Manasa",
+   "kind": "alien",
+   "species": "?",
+   "role": "Danger Zone guest",
+   "note": "Killed by mistake in the Skull Empire's retaliation",
+   "status": "dead",
+   "firstBook": 2,
+   "chapters": [
+    "19"
+   ],
+   "firstChapter": 19,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Manasa"
+  },
+  {
+   "id": "tucker-butler",
+   "name": "Tucker (\"Butler\")",
+   "kind": "alien",
+   "species": "?",
+   "role": "Danger Zone guest",
+   "note": "Another guest on the show",
+   "status": "alive",
+   "firstBook": 2,
+   "chapters": [
+    "19"
+   ],
+   "firstChapter": 19,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Tucker"
+  },
+  {
+   "id": "prince-stalwart",
+   "name": "Prince Stalwart",
+   "kind": "alien",
+   "species": "? (Skull Empire)",
+   "role": "royal",
+   "note": "His yacht is destroyed in the Valtay counterstrike",
+   "status": "alive",
+   "firstBook": 2,
+   "chapters": [
+    "19"
+   ],
+   "firstChapter": 19,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Prince_Stalwart"
+  },
+  {
+   "id": "queen-consort-ugloo",
+   "name": "Queen Consort Ugloo",
+   "kind": "alien",
+   "species": "?",
+   "role": "royal",
+   "note": "Stalwart's mother, killed in the counterstrike",
+   "status": "dead",
+   "firstBook": 2,
+   "chapters": [
+    "19"
+   ],
+   "firstChapter": 19,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Queen_Consort_Ugloo"
+  },
+  {
+   "id": "maestro",
+   "name": "Maestro",
+   "kind": "alien",
+   "species": "?",
+   "role": "Death Watch host",
+   "note": "Killed in the Valtay retaliation",
+   "status": "dead",
+   "firstBook": 1,
+   "chapters": [
+    "19"
+   ],
+   "firstChapter": 19,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Maestro"
+  },
+  {
+   "id": "conrad-e",
+   "name": "Conrad E",
+   "kind": "crawler",
+   "species": "?",
+   "role": "Ranger",
+   "note": "Blown up when the second shockwave sets off weapons",
+   "status": "dead",
+   "firstBook": 2,
+   "chapters": [
+    "25"
+   ],
+   "firstChapter": 25,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Conrad_E"
+  },
+  {
+   "id": "quan-ch",
+   "name": "Quan Ch",
+   "kind": "crawler",
+   "species": "?",
+   "role": "?",
+   "note": "The one crawler who opens a Celestial box before Borant's veto",
+   "status": "alive",
+   "firstBook": 2,
+   "chapters": [
+    "Epilogue"
+   ],
+   "firstChapter": null,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Quan_Ch"
+  },
+  {
+   "id": "grull",
+   "name": "Grull",
+   "kind": "god",
+   "species": "?",
+   "role": "god",
+   "note": "Odette warns Carl about him",
+   "status": "alive",
+   "firstBook": 2,
+   "chapters": [
+    "Epilogue"
+   ],
+   "firstChapter": null,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Grull"
+  },
+  {
+   "id": "the-dispenser",
+   "name": "The Dispenser",
+   "kind": "boss",
+   "species": "?",
+   "role": "city boss?",
+   "note": "Killed while grinding near the settlement",
+   "status": "dead",
+   "firstBook": 2,
+   "chapters": [
+    "14"
+   ],
+   "firstChapter": 14,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Dispenser"
+  },
+  {
+   "id": "beatrice-bea",
+   "name": "Beatrice (Bea)",
+   "kind": "other",
+   "species": "Human",
+   "role": "Donut's owner",
+   "note": "Appears in a photo in Donut's Fan Box; Carl remembers her and her mother",
+   "status": "unknown",
+   "firstBook": 1,
+   "chapters": [
+    "12",
+    "17"
+   ],
+   "firstChapter": 12,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Beatrice"
+  },
+  {
+   "id": "brad",
+   "name": "Brad",
+   "kind": "other",
+   "species": "Human",
+   "role": "Bea's companion?",
+   "note": "In the Fan Box photo with Bea",
+   "status": "unknown",
+   "firstBook": 2,
+   "chapters": [
+    "17"
+   ],
+   "firstChapter": 17,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Brad"
+  },
+  {
+   "id": "system-ai",
+   "name": "System AI",
+   "kind": "other",
+   "species": "AI",
+   "role": "dungeon controller",
+   "note": "Hands out the floor's achievements and quests",
+   "status": "unknown",
+   "firstBook": 1,
+   "chapters": [],
+   "firstChapter": null,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/System_AI"
+  }
+ ],
+ "achievements": [
+  {
+   "name": "It's Elementary, My Dear Crawler",
+   "unnamed": false,
+   "for": "Receiving a quest",
+   "reward": "joke reward: you're no longer bored",
+   "earnedBy": "Carl and Donut? (first quest, Show Must Go On)",
+   "floor": 3,
+   "note": ""
+  },
+  {
+   "name": "Meet an Elite",
+   "unnamed": false,
+   "for": "Meeting an Elite NPC",
+   "reward": "Elites are marked on your map",
+   "earnedBy": "Carl and Donut? (Signet)",
+   "floor": 3,
+   "note": ""
+  },
+  {
+   "name": "Lazarus",
+   "unnamed": false,
+   "for": "Being hit by an offensive spell above level 15",
+   "reward": "Platinum Lucky Bastard Box",
+   "earnedBy": "?",
+   "floor": 3,
+   "note": ""
+  },
+  {
+   "name": "You Can't Fight City Hall!",
+   "unnamed": false,
+   "for": "Locating a city boss",
+   "reward": "joke reward: lots of viewers get to see you die",
+   "earnedBy": "?",
+   "floor": 3,
+   "note": ""
+  },
+  {
+   "name": "One Quadrillion!",
+   "unnamed": false,
+   "for": "Being among the first ten crawlers to reach one quadrillion views",
+   "reward": "Gold Fan Box",
+   "earnedBy": "Carl and Donut",
+   "floor": 3,
+   "note": ""
+  },
+  {
+   "name": "Yellow-Bellied Chickenshit!",
+   "unnamed": false,
+   "for": "Starting a boss fight and leaving with both sides still alive",
+   "reward": "no prize (mocking message)",
+   "earnedBy": "?",
+   "floor": 3,
+   "note": ""
+  },
+  {
+   "name": "Johnny Quest",
+   "unnamed": false,
+   "for": "Finishing a quest",
+   "reward": "Gold Quest Box",
+   "earnedBy": "?",
+   "floor": 3,
+   "note": ""
+  },
+  {
+   "name": "Hadji",
+   "unnamed": false,
+   "for": "Finishing a quest in an unusual way",
+   "reward": "Gold Quest Box bumped up to Platinum",
+   "earnedBy": "? (Borant later patched it out)",
+   "floor": 3,
+   "note": ""
+  },
+  {
+   "name": "Assassin!",
+   "unnamed": false,
+   "for": "Killing a ranking NPC",
+   "reward": "Bronze Assassin's Box",
+   "earnedBy": "Carl? (Miss Quill)",
+   "floor": 3,
+   "note": ""
+  },
+  {
+   "name": "Ultimate Extreme Power",
+   "unnamed": false,
+   "for": "Becoming a town magistrate",
+   "reward": "Platinum Tyrant Box",
+   "earnedBy": "Carl",
+   "floor": 3,
+   "note": ""
+  },
+  {
+   "name": "CockBlock",
+   "unnamed": false,
+   "for": "Stopping another crawler from finishing a quest",
+   "reward": "Silver Quest Box",
+   "earnedBy": "?",
+   "floor": 3,
+   "note": ""
+  },
+  {
+   "name": "Bandit",
+   "unnamed": false,
+   "for": "Finishing a quest in a truly unique way",
+   "reward": "Platinum Quest Box upgraded twice to Celestial",
+   "earnedBy": "surviving Fools Who Broke the Glass participants (83 boxes); Borant vetoed them after Quan Ch opened his",
+   "floor": 3,
+   "note": ""
+  }
+ ],
+ "floorMaps": [
+  {
+   "number": 3,
+   "name": "The Over City",
+   "layout": "A vast open-air stage set (about the size of Arizona) under a fake starry nebula sky and a red sun: hundreds of walled faux-medieval villages with wooden-slat streets, scattered across foggy, moss-covered brick ruins and overgrown parks full of monsters. It is the top layer of a six-floor volcano storyline, so smoke drifts up through the slats.",
+   "colors": [
+    "crimson sunlight",
+    "sooty brick brown",
+    "nebula purple"
+   ],
+   "rooms": [
+    {
+     "name": "Game guide entry hall",
+     "kind": "other",
+     "desc": "A golden-brick hallway with a red carpet to Mordecai's door, where Donut becomes a Former Child Actor and Carl a Primal Compensated Anarchist"
+    },
+    {
+     "name": "The Belly-Rubbed Pug",
+     "kind": "safe room",
+     "desc": "A Renaissance-fair-style inn (ten gold a night) where Mordecai passes out in his own vomit and they open boxes"
+    },
+    {
+     "name": "Grimaldi's Traveling Circus",
+     "kind": "boss room",
+     "desc": "An undead circus that roams the ruins at night, home to the level 85 city boss Ringmaster Grimaldi; Carl poisons himself and mind-links with the vine to free Signet"
+    },
+    {
+     "name": "Signet's camp in the ruins",
+     "kind": "other",
+     "desc": "Where the banished Elite Tsarina Signet sends Carl to kill Heather the Bear and summons her blood and ink elementals"
+    },
+    {
+     "name": "Medium Skyfowl Settlement",
+     "kind": "settlement",
+     "desc": "The eagle-folk village where most of the book happens; GumGum's murder quest, the city guards and the final doomsday blast"
+    },
+    {
+     "name": "The One-Eyed Narwhal",
+     "kind": "safe room",
+     "desc": "A pricier pub-inn in the settlement used as a base"
+    },
+    {
+     "name": "Desperado Club",
+     "kind": "club",
+     "desc": "A Vegas/Mardi Gras/disco nightclub where Mordecai buys a kit from Quint and they learn of Lucia's rampage"
+    },
+    {
+     "name": "The Silk Road (Pustule's stall)",
+     "kind": "shop",
+     "desc": "Where the hobgoblin Pustule sells them Hoblobbers, dynamite and smoke curtains"
+    },
+    {
+     "name": "Magistrate's building",
+     "kind": "other",
+     "desc": "Miss Quill's office; Carl hides dynamite in her shelves, kills her, becomes magistrate and finds Featherfall's remains and a Krasue nest"
+    },
+    {
+     "name": "Swordsmen Depot",
+     "kind": "landmark",
+     "desc": "The guard depot Katia blows up during the escape, blunting the final Doomsday Scenario blast"
+    },
+    {
+     "name": "Remex's lair (soul crystal)",
+     "kind": "boss room",
+     "desc": "Where the soul-leech capacitor Remex reveals Quill's Final War spell and Carl seals the soul gem in a glass case"
+    },
+    {
+     "name": "Park stairwell",
+     "kind": "stairwell",
+     "desc": "The stairs to Floor 4 appear where the circus stood once its quest is resolved"
+    }
+   ]
+  }
+ ]
+}

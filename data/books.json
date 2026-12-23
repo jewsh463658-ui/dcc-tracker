@@ -1,0 +1,138 @@
+{
+ "books": [
+  {
+   "number": 1,
+   "title": "Dungeon Crawler Carl",
+   "published": "September 2020",
+   "floors": [
+    1,
+    2
+   ],
+   "floorNames": [
+    "The First Floor (Tutorial)",
+    "The Second Floor (Tutorial)"
+   ],
+   "counts": {
+    "characters": 37,
+    "achievements": 57,
+    "rooms": 17
+   }
+  },
+  {
+   "number": 2,
+   "title": "Carl's Doomsday Scenario",
+   "published": "January 2021",
+   "floors": [
+    3
+   ],
+   "floorNames": [
+    "The Over City"
+   ],
+   "counts": {
+    "characters": 49,
+    "achievements": 12,
+    "rooms": 12
+   }
+  },
+  {
+   "number": 3,
+   "title": "The Dungeon Anarchist's Cookbook",
+   "published": "March 2021",
+   "floors": [
+    4
+   ],
+   "floorNames": [
+    "The Iron Tangle"
+   ],
+   "counts": {
+    "characters": 50,
+    "achievements": 16,
+    "rooms": 12
+   }
+  },
+  {
+   "number": 4,
+   "title": "The Gate of the Feral Gods",
+   "published": "June 2021",
+   "floors": [
+    5
+   ],
+   "floorNames": [
+    "The Bubbles"
+   ],
+   "counts": {
+    "characters": 52,
+    "achievements": 15,
+    "rooms": 10
+   }
+  },
+  {
+   "number": 5,
+   "title": "The Butcher's Masquerade",
+   "published": "2022 (exact date not confirmed)",
+   "floors": [
+    6,
+    7
+   ],
+   "floorNames": [
+    "The Hunting Grounds",
+    "The Great Race"
+   ],
+   "counts": {
+    "characters": 59,
+    "achievements": 19,
+    "rooms": 15
+   }
+  },
+  {
+   "number": 6,
+   "title": "The Eye of the Bedlam Bride",
+   "published": "July 2023",
+   "floors": [
+    8
+   ],
+   "floorNames": [
+    "Ghosts of Earth"
+   ],
+   "counts": {
+    "characters": 70,
+    "achievements": 33,
+    "rooms": 10
+   }
+  },
+  {
+   "number": 7,
+   "title": "This Inevitable Ruin",
+   "published": "November 2024",
+   "floors": [
+    9
+   ],
+   "floorNames": [
+    "Faction Wars"
+   ],
+   "counts": {
+    "characters": 64,
+    "achievements": 2,
+    "rooms": 10
+   }
+  },
+  {
+   "number": 8,
+   "title": "A Parade of Horribles",
+   "published": "May 2026",
+   "floors": [
+    10,
+    11
+   ],
+   "floorNames": [
+    "Don't Come in Last",
+    "A Parade of Horribles"
+   ],
+   "counts": {
+    "characters": 70,
+    "achievements": 6,
+    "rooms": 15
+   }
+  }
+ ]
+}

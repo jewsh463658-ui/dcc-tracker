@@ -1,0 +1,1161 @@
+{
+ "number": 4,
+ "title": "The Gate of the Feral Gods",
+ "published": "June 2021",
+ "floorsText": "Floor 5 (The Bubbles: 1,172 sealed domes, each split into Land/Water/Air/Subterranean quadrants with one castle each; 15 days)",
+ "floors": [
+  5
+ ],
+ "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/The_Gate_of_the_Feral_Gods_(Book)",
+ "summary": "The fifth floor splits the world into more than a thousand sealed bubbles, each divided into land, water, air and underground zones. Carl, Donut and Katia bring down a flying gnome fortress, uncover a plot by shapeshifting changelings, and hunt the three pieces of the Gate of the Feral Gods, a portal that can unleash wild gods. Along the way Carl gains a talking head named Samantha, wins seven lawsuits at once, earns a sun god's favour, and finally uses the Gate to strike at a future floor instead of saving it for himself.",
+ "keyMoments": [
+  "Carl, Donut and Katia start in the Air quadrant of Bubble 543, sitting on top of a giant necropolis. Donut picks the Glass Cannon class, and Mordecai shows up in Hump Town as a Skyfowl.",
+  "Their quadrant enemy is the Dirigible Gnomes, whose flying fortress (the Wasteland) bombs the desert towns. The party teams up with Firas, Louis, and Langley's archer squad of former car salesmen, and builds the Royal Chariot.",
+  "Louis brings home a changeling, Juice Box. In the town hall the party finds out the changelings have been holding the gnome Wynne hostage and want to give the tomb guardian Quetzalcoatlus a body.",
+  "New sponsors arrive: Open Intellect Pacifist Action Network for Carl, Veriluxx RealPet Companions for Donut, and the Squim Conglomerate for Katia. Ruckus's description points Carl to the Gate of the Feral Gods, a three-part portal artifact.",
+  "Disguised as the reanimated Wynne, Carl, Donut and Katia hijack a gnome balloon and shoot the Wasteland's bombs. The fortress breaks up, and inside its floating house Carl and Donut kill Denise, the feral goose who had killed Commandant Kane. The Air quadrant falls.",
+  "Chris Andrews has quietly been taken over by the infiltrator Maggie My. Katia petrifies the body and Donut buries it with Hole.",
+  "Showrunner Loita pulls Carl and Donut out for a Veriluxx infomercial, and the exploding Robot Donut kills her. Syndicate liaison Orren can't prove it was deliberate, so he lets them go after five days away.",
+  "In the Sandcastle, Carl takes the Mad Dune Mage Ghazi's winding box and the team beats the sand ooze. Katia kills Ghazi for his notes. Carl carries off a doll head possessed by half of the soul of Psamathe, who becomes \"Samantha\".",
+  "In the drowned Water quadrant, Carl, Katia and Tran find Henrik's body and his gate piece aboard the submarine and kill the sharktopus boss Lusca. Vadim dies running away, and using the gate to escape lets loose the feral god Orthrus.",
+  "Carl earns seven \"Fight the Power!\" achievements. Morris and Low Thi die electrocuting Quetzalcoatlus, which pops Bubble 543. Emberus searches the floor for his lost puppy Orthrus.",
+  "Carl and Donut lead Orthrus to safety while a rival quest pays crawlers to kill it. Quan Ch attacks; Carl worships Emberus, summons him with a celestial grenade, and cuts off Quan's arm.",
+  "Carl becomes an acolyte of Emberus, with quests to find who killed Emberus's son Geyrun and to kill Hellik. Elle and Imani use the gate to pull crawlers out of bubbles that can't be cleared.",
+  "Louis and Firas send the changelings through a portal to the sixth floor. Samantha's mother kills the feral demon Slit, and Carl phases through Chris's body to kill Maggie My.",
+  "Instead of loosing a feral god on the ninth floor, Carl uses the gate to flood the city of Larracos with the Water quadrant's contents. Juice Box goes through, telling Louis she loves him. Carl vows to kill every hunter on Floor 6.",
+  "Epilogue: the Pacifist Network discusses Carl. Off-world hunters search Earth's surface, and Bea turns out to be alive up there, taken to safety by Lexis on Odette's orders."
+ ],
+ "chapterCount": 34,
+ "characters": [
+  {
+   "id": "carl",
+   "name": "Carl",
+   "kind": "crawler",
+   "species": "Human",
+   "role": "Compensated Anarchist; later acolyte of Emberus",
+   "note": "Plans every castle takedown, assembles and uses the Gate, kills Maggie My, maims Quan Ch",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "Epilogue"
+   ],
+   "firstChapter": 1,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Carl"
+  },
+  {
+   "id": "princess-donut",
+   "name": "Princess Donut",
+   "kind": "crawler",
+   "species": "Cat",
+   "role": "Glass Cannon class (new this floor)",
+   "note": "Gets the AI to crash the Wasteland, buries Chris-Maggie with Hole, protects Orthrus",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34"
+   ],
+   "firstChapter": 1,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Donut"
+  },
+  {
+   "id": "mongo",
+   "name": "Mongo",
+   "kind": "pet",
+   "species": "Dinosaur",
+   "role": "Donut's war pet",
+   "note": "Rides along and smashes the frozen Lika statue",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "13",
+    "21"
+   ],
+   "firstChapter": 13,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Mongo"
+  },
+  {
+   "id": "katia-grim",
+   "name": "Katia Grim",
+   "kind": "crawler",
+   "species": "Doppelganger",
+   "role": "shapeshifter (class ?)",
+   "note": "Disguises herself as Wynne, holds the fort for five days, kills Ghazi, opens the final portal to Larracos",
+   "status": "alive",
+   "firstBook": 2,
+   "chapters": [
+    "1",
+    "4",
+    "6",
+    "8",
+    "11",
+    "12",
+    "14",
+    "15",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "33",
+    "34"
+   ],
+   "firstChapter": 1,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Katia_Grim"
+  },
+  {
+   "id": "mordecai",
+   "name": "Mordecai",
+   "kind": "game guide",
+   "species": "Skyfowl (form on this floor)",
+   "role": "game guide",
+   "note": "Meets the party in Hump Town and explains how the later floors work",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "1",
+    "5",
+    "7",
+    "23",
+    "24"
+   ],
+   "firstChapter": 1,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Mordecai"
+  },
+  {
+   "id": "firas",
+   "name": "Firas",
+   "kind": "crawler",
+   "species": "?",
+   "role": "ally",
+   "note": "A former addict detoxed by Mordecai; flies support and drops chum bombs",
+   "status": "alive",
+   "firstBook": 4,
+   "chapters": [
+    "3",
+    "5",
+    "6",
+    "11",
+    "25",
+    "33"
+   ],
+   "firstChapter": 3,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Firas"
+  },
+  {
+   "id": "louis",
+   "name": "Louis",
+   "kind": "crawler",
+   "species": "?",
+   "role": "ally",
+   "note": "Falls for Juice Box and helps send the changelings to Floor 6",
+   "status": "alive",
+   "firstBook": 4,
+   "chapters": [
+    "3",
+    "5",
+    "6",
+    "11",
+    "25",
+    "33",
+    "34"
+   ],
+   "firstChapter": 3,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Louis"
+  },
+  {
+   "id": "langley",
+   "name": "Langley",
+   "kind": "crawler",
+   "species": "?",
+   "role": "leader of the former car salesmen archers",
+   "note": "Helps hijack the gnome balloon and later escorts rescued refugees",
+   "status": "alive",
+   "firstBook": 4,
+   "chapters": [
+    "3",
+    "12"
+   ],
+   "firstChapter": 3,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Langley"
+  },
+  {
+   "id": "gwendolyn-duet-gwen",
+   "name": "Gwendolyn Duet (Gwen)",
+   "kind": "crawler",
+   "species": "?",
+   "role": "Land quadrant crawler leader",
+   "note": "Opens the drain valve that washes away the Sandcastle and works the necropolis plan",
+   "status": "alive",
+   "firstBook": 4,
+   "chapters": [
+    "2",
+    "20",
+    "22",
+    "26",
+    "30"
+   ],
+   "firstChapter": 2,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Gwendolyn_Duet"
+  },
+  {
+   "id": "tran",
+   "name": "Tran",
+   "kind": "crawler",
+   "species": "?",
+   "role": "Gwen's teammate",
+   "note": "Helps kill Lusca and runs the drain",
+   "status": "alive",
+   "firstBook": 4,
+   "chapters": [
+    "22",
+    "25",
+    "26",
+    "27",
+    "30"
+   ],
+   "firstChapter": 22,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Tran"
+  },
+  {
+   "id": "chris-andrews",
+   "name": "Chris Andrews",
+   "kind": "crawler",
+   "species": "Igneous (rock race)",
+   "role": "took the Water castle",
+   "note": "Body hijacked by Maggie My, then freed when she dies",
+   "status": "alive?",
+   "firstBook": 2,
+   "chapters": [
+    "9",
+    "10",
+    "13",
+    "14",
+    "29",
+    "34"
+   ],
+   "firstChapter": 9,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Chris_Andrews"
+  },
+  {
+   "id": "maggie-my",
+   "name": "Maggie My",
+   "kind": "crawler",
+   "species": "?",
+   "role": "Infiltrator class",
+   "note": "Takes over Chris's body; Carl kills her",
+   "status": "dead",
+   "firstBook": 2,
+   "chapters": [
+    "14",
+    "29",
+    "34"
+   ],
+   "firstChapter": 14,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Maggie_My"
+  },
+  {
+   "id": "britney",
+   "name": "Britney",
+   "kind": "crawler",
+   "species": "?",
+   "role": "new ally",
+   "note": "Joins the group in the Water quadrant",
+   "status": "alive",
+   "firstBook": 4,
+   "chapters": [
+    "25"
+   ],
+   "firstChapter": 25,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Britney"
+  },
+  {
+   "id": "vadim",
+   "name": "Vadim",
+   "kind": "crawler",
+   "species": "?",
+   "role": "new ally",
+   "note": "Flees the Lusca fight and dies in an escape pod",
+   "status": "dead",
+   "firstBook": 4,
+   "chapters": [
+    "25",
+    "27"
+   ],
+   "firstChapter": 25,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Vadim"
+  },
+  {
+   "id": "morris",
+   "name": "Morris",
+   "kind": "crawler",
+   "species": "?",
+   "role": "Subterranean quadrant crawler",
+   "note": "Tells Carl about the tomb; dies electrocuting Quetzalcoatlus",
+   "status": "dead",
+   "firstBook": 4,
+   "chapters": [
+    "7",
+    "29"
+   ],
+   "firstChapter": 7,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Morris"
+  },
+  {
+   "id": "low-thi",
+   "name": "Low Thi",
+   "kind": "crawler",
+   "species": "?",
+   "role": "Subterranean quadrant crawler",
+   "note": "Dies beside Morris taking down Quetzalcoatlus",
+   "status": "dead",
+   "firstBook": 4,
+   "chapters": [
+    "29"
+   ],
+   "firstChapter": 29,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Low_Thi"
+  },
+  {
+   "id": "bobby",
+   "name": "Bobby",
+   "kind": "crawler",
+   "species": "?",
+   "role": "Subterranean quadrant crawler",
+   "note": "Meets Carl at the Desperado Club",
+   "status": "dead?",
+   "firstBook": 4,
+   "chapters": [
+    "7"
+   ],
+   "firstChapter": 7,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Bobby"
+  },
+  {
+   "id": "mike-barnes",
+   "name": "Mike Barnes",
+   "kind": "crawler",
+   "species": "?",
+   "role": "Subterranean quadrant crawler",
+   "note": "Listed in the Subterranean quadrant, where every crawler died",
+   "status": "dead?",
+   "firstBook": 4,
+   "chapters": [],
+   "firstChapter": null,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Mike_Barnes"
+  },
+  {
+   "id": "tyler-storm",
+   "name": "Tyler Storm",
+   "kind": "crawler",
+   "species": "?",
+   "role": "Subterranean quadrant crawler",
+   "note": "Listed in the Subterranean quadrant, where every crawler died",
+   "status": "dead?",
+   "firstBook": 4,
+   "chapters": [],
+   "firstChapter": null,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Tyler_Storm"
+  },
+  {
+   "id": "elle-mcgibbons",
+   "name": "Elle McGibbons",
+   "kind": "crawler",
+   "species": "?",
+   "role": "ice caster",
+   "note": "Pops her own bubble, then runs gate rescues with Imani",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "2",
+    "28",
+    "32"
+   ],
+   "firstChapter": 2,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Elle_McGibbons"
+  },
+  {
+   "id": "imani",
+   "name": "Imani",
+   "kind": "crawler",
+   "species": "?",
+   "role": "Meadow Lark leader",
+   "note": "Helps run the gate rescues",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "10",
+    "32",
+    "33"
+   ],
+   "firstChapter": 10,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Imani"
+  },
+  {
+   "id": "quan-ch",
+   "name": "Quan Ch",
+   "kind": "crawler",
+   "species": "?",
+   "role": "top leaderboard rival",
+   "note": "Attacks Orthrus and loses an arm to Carl",
+   "status": "alive",
+   "firstBook": 2,
+   "chapters": [
+    "4",
+    "30",
+    "31"
+   ],
+   "firstChapter": 4,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Quan_Ch"
+  },
+  {
+   "id": "prepotente",
+   "name": "Prepotente",
+   "kind": "crawler",
+   "species": "Goat",
+   "role": "rival top-ten crawler",
+   "note": "Kills the level 150 feral turkey god with Miriam",
+   "status": "alive",
+   "firstBook": 3,
+   "chapters": [
+    "4"
+   ],
+   "firstChapter": 4,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Prepotente"
+  },
+  {
+   "id": "miriam-dom",
+   "name": "Miriam Dom",
+   "kind": "crawler",
+   "species": "Human",
+   "role": "Prepotente's partner",
+   "note": "Helps kill the giant turkey",
+   "status": "alive",
+   "firstBook": 3,
+   "chapters": [
+    "4"
+   ],
+   "firstChapter": 4,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Miriam_Dom"
+  },
+  {
+   "id": "lucia-mar",
+   "name": "Lucia Mar",
+   "kind": "crawler",
+   "species": "?",
+   "role": "rival crawler",
+   "note": "Kills Ifechi on the recap by reflecting Florin's bullets",
+   "status": "alive",
+   "firstBook": 3,
+   "chapters": [
+    "4"
+   ],
+   "firstChapter": 4,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Lucia_Mar"
+  },
+  {
+   "id": "juice-box",
+   "name": "Juice Box",
+   "kind": "npc",
+   "species": "Changeling",
+   "role": "sex worker turned ally",
+   "note": "Joins the party, wants to reach the Hunting Grounds, goes through to Larracos",
+   "status": "alive",
+   "firstBook": 4,
+   "chapters": [
+    "5",
+    "10",
+    "15",
+    "17",
+    "34"
+   ],
+   "firstChapter": 5,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Juice_Box"
+  },
+  {
+   "id": "henrik",
+   "name": "Henrik",
+   "kind": "npc",
+   "species": "Changeling",
+   "role": "holder of one gate piece",
+   "note": "Tortured Wynne; his body and gate piece turn up in the submarine",
+   "status": "dead",
+   "firstBook": 4,
+   "chapters": [
+    "6",
+    "10",
+    "11",
+    "15",
+    "26"
+   ],
+   "firstChapter": 6,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Henrik"
+  },
+  {
+   "id": "wynne",
+   "name": "Wynne",
+   "kind": "npc",
+   "species": "Gnome",
+   "role": "hostage held as collateral",
+   "note": "Killed at the quadrant border, then reanimated for the disguise plan",
+   "status": "dead",
+   "firstBook": 4,
+   "chapters": [
+    "6",
+    "11",
+    "12"
+   ],
+   "firstChapter": 6,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Wynne"
+  },
+  {
+   "id": "commandant-kane",
+   "name": "Commandant Kane",
+   "kind": "npc",
+   "species": "Dirigible Gnome",
+   "role": "gnome commander, holder of a gate piece",
+   "note": "Found already killed by Denise",
+   "status": "dead",
+   "firstBook": 4,
+   "chapters": [
+    "15",
+    "16"
+   ],
+   "firstChapter": 15,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Commandant_Kane"
+  },
+  {
+   "id": "bonnie",
+   "name": "Bonnie",
+   "kind": "npc",
+   "species": "Gnome",
+   "role": "Commandant Kane's daughter",
+   "note": "Lets Carl and Donut in; taken in by Juice Box and the dromedarians",
+   "status": "alive",
+   "firstBook": 4,
+   "chapters": [
+    "15",
+    "16",
+    "17"
+   ],
+   "firstChapter": 15,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Bonnie"
+  },
+  {
+   "id": "leon",
+   "name": "Leon",
+   "kind": "npc",
+   "species": "Gnome",
+   "role": "gnome negotiator",
+   "note": "Brokers passage onto the Wasteland",
+   "status": "unknown",
+   "firstBook": 4,
+   "chapters": [
+    "11"
+   ],
+   "firstChapter": 11,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Leon"
+  },
+  {
+   "id": "skarn",
+   "name": "Skarn",
+   "kind": "npc",
+   "species": "Dromedarian?",
+   "role": "Hump Town resident",
+   "note": "Lends Carl his telescope",
+   "status": "unknown",
+   "firstBook": 4,
+   "chapters": [
+    "2"
+   ],
+   "firstChapter": 2,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Skarn"
+  },
+  {
+   "id": "ghazi-the-mad-dune-mage",
+   "name": "Ghazi (the Mad Dune Mage)",
+   "kind": "boss",
+   "species": "?",
+   "role": "Land castle ruler, holder of the winding box",
+   "note": "Trapped by Psamathe; Katia kills him for his notes",
+   "status": "dead",
+   "firstBook": 4,
+   "chapters": [
+    "15",
+    "21",
+    "22",
+    "24"
+   ],
+   "firstChapter": 15,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Ghazi"
+  },
+  {
+   "id": "mrs-ghazi",
+   "name": "Mrs. Ghazi",
+   "kind": "boss",
+   "species": "Sand ooze",
+   "role": "Sandcastle guardian",
+   "note": "Defeated before the castle collapses",
+   "status": "dead?",
+   "firstBook": 4,
+   "chapters": [
+    "21",
+    "22"
+   ],
+   "firstChapter": 21,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Mrs._Ghazi"
+  },
+  {
+   "id": "samantha-psamathe",
+   "name": "Samantha (Psamathe)",
+   "kind": "other",
+   "species": "Withering spirit / demigod half-soul in a doll head",
+   "role": "trainer kept in the saferoom",
+   "note": "Rescued from Ghazi's castle; her mother kills the demon Slit",
+   "status": "alive",
+   "firstBook": 4,
+   "chapters": [
+    "24",
+    "34"
+   ],
+   "firstChapter": 24,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Samantha"
+  },
+  {
+   "id": "lika",
+   "name": "Lika",
+   "kind": "npc",
+   "species": "? (soul inside a doll)",
+   "role": "Ghazi's beloved",
+   "note": "Her frozen statue is shattered by Mongo",
+   "status": "unknown",
+   "firstBook": 4,
+   "chapters": [
+    "21",
+    "24"
+   ],
+   "firstChapter": 21,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Lika"
+  },
+  {
+   "id": "denise",
+   "name": "Denise",
+   "kind": "boss",
+   "species": "Feral Goose (mother)",
+   "role": "Air quadrant boss",
+   "note": "Killed Commandant Kane, then killed by Carl and Donut",
+   "status": "dead",
+   "firstBook": 4,
+   "chapters": [
+    "16"
+   ],
+   "firstChapter": 16,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Denise"
+  },
+  {
+   "id": "ruckus",
+   "name": "Ruckus",
+   "kind": "boss",
+   "species": "?",
+   "role": "borough boss",
+   "note": "Killed; his description reveals the Gate",
+   "status": "dead",
+   "firstBook": 4,
+   "chapters": [
+    "8",
+    "9"
+   ],
+   "firstChapter": 8,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Ruckus"
+  },
+  {
+   "id": "lusca",
+   "name": "Lusca",
+   "kind": "boss",
+   "species": "Octo-Shark Brood Mother Queen",
+   "role": "Water quadrant city boss",
+   "note": "Killed with her brood by Carl, Katia and Tran",
+   "status": "dead",
+   "firstBook": 4,
+   "chapters": [
+    "26",
+    "27"
+   ],
+   "firstChapter": 26,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Lusca"
+  },
+  {
+   "id": "quetzalcoatlus",
+   "name": "Quetzalcoatlus",
+   "kind": "boss",
+   "species": "?",
+   "role": "Necropolis guardian",
+   "note": "Killed by Morris's electric trap, which pops the bubble",
+   "status": "dead",
+   "firstBook": 4,
+   "chapters": [
+    "6",
+    "15",
+    "25",
+    "26",
+    "29"
+   ],
+   "firstChapter": 6,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Quetzalcoatlus"
+  },
+  {
+   "id": "slit",
+   "name": "Slit",
+   "kind": "boss",
+   "species": "Feral demon",
+   "role": "hunter from the Nothing",
+   "note": "Comes after Samantha and is killed by her mother",
+   "status": "dead",
+   "firstBook": 4,
+   "chapters": [
+    "34"
+   ],
+   "firstChapter": 34,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Slit"
+  },
+  {
+   "id": "orthrus",
+   "name": "Orthrus",
+   "kind": "god",
+   "species": "Feral god (giant two-headed puppy)",
+   "role": "Geyrun's pet",
+   "note": "Released by the gate, led to safety, reunited with Emberus",
+   "status": "alive",
+   "firstBook": 4,
+   "chapters": [
+    "27",
+    "28",
+    "29",
+    "30",
+    "31"
+   ],
+   "firstChapter": 27,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Orthrus"
+  },
+  {
+   "id": "emberus",
+   "name": "Emberus",
+   "kind": "god",
+   "species": "God of fire",
+   "role": "Carl's new patron",
+   "note": "Hunts for Orthrus, turns Bubble 18 to lava, gives Carl two god quests",
+   "status": "alive",
+   "firstBook": 4,
+   "chapters": [
+    "28",
+    "31",
+    "32"
+   ],
+   "firstChapter": 28,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Emberus"
+  },
+  {
+   "id": "loita",
+   "name": "Loita",
+   "kind": "showrunner",
+   "species": "Kua-tin?",
+   "role": "PR liaison",
+   "note": "Rants about humanity and is killed by the exploding Robot Donut",
+   "status": "dead",
+   "firstBook": 3,
+   "chapters": [
+    "18"
+   ],
+   "firstChapter": 18,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Loita"
+  },
+  {
+   "id": "orren",
+   "name": "Orren",
+   "kind": "showrunner",
+   "species": "?",
+   "role": "Syndicate liaison",
+   "note": "Questions Carl and Donut over Loita's death and has to free them",
+   "status": "alive",
+   "firstBook": 4,
+   "chapters": [
+    "19"
+   ],
+   "firstChapter": 19,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Orren"
+  },
+  {
+   "id": "maestro",
+   "name": "Maestro",
+   "kind": "showrunner",
+   "species": "?",
+   "role": "Prince, sponsor of Maggie My",
+   "note": "Backs Maggie My",
+   "status": "alive",
+   "firstBook": 3,
+   "chapters": [
+    "14"
+   ],
+   "firstChapter": 14,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Maestro"
+  },
+  {
+   "id": "stalwart",
+   "name": "Stalwart",
+   "kind": "alien",
+   "species": "?",
+   "role": "Crown Prince, sponsor of Maggie My",
+   "note": "Backs Maggie My",
+   "status": "alive",
+   "firstBook": 4,
+   "chapters": [
+    "14"
+   ],
+   "firstChapter": 14,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Stalwart"
+  },
+  {
+   "id": "princess-formidable",
+   "name": "Princess Formidable",
+   "kind": "alien",
+   "species": "?",
+   "role": "Katia's sponsor",
+   "note": "Sends Katia an emergency box with a petrify bolt",
+   "status": "alive",
+   "firstBook": 3,
+   "chapters": [
+    "14"
+   ],
+   "firstChapter": 14,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Formidable"
+  },
+  {
+   "id": "kevin",
+   "name": "Kevin",
+   "kind": "showrunner",
+   "species": "?",
+   "role": "live commentator",
+   "note": "Commentates the Lusca fight",
+   "status": "alive",
+   "firstBook": 4,
+   "chapters": [
+    "26"
+   ],
+   "firstChapter": 26,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Kevin"
+  },
+  {
+   "id": "magnificent-troy",
+   "name": "Magnificent Troy",
+   "kind": "showrunner",
+   "species": "?",
+   "role": "live commentator",
+   "note": "Commentates the Lusca fight",
+   "status": "alive",
+   "firstBook": 4,
+   "chapters": [
+    "26"
+   ],
+   "firstChapter": 26,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Magnificent_Troy"
+  },
+  {
+   "id": "lexis",
+   "name": "Lexis",
+   "kind": "other",
+   "species": "?",
+   "role": "Odette's agent",
+   "note": "Gets Bea to safety on the surface (epilogue)",
+   "status": "alive",
+   "firstBook": 4,
+   "chapters": [
+    "Epilogue"
+   ],
+   "firstChapter": null,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Lexis"
+  },
+  {
+   "id": "bea-beatrice",
+   "name": "Bea (Beatrice)",
+   "kind": "other",
+   "species": "Human",
+   "role": "Carl's ex, Donut's former owner",
+   "note": "Revealed alive on Earth's surface (epilogue)",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "Epilogue"
+   ],
+   "firstChapter": null,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Beatrice"
+  }
+ ],
+ "achievements": [
+  {
+   "name": "Fight the Power!",
+   "unnamed": false,
+   "for": "Being named a co-defendant alongside the System AI in a lawsuit and winning; Carl earns it seven times",
+   "reward": "Silver Summary Judgement Box (x7)",
+   "earnedBy": "Carl (ch. 28)",
+   "floor": 5,
+   "note": ""
+  },
+  {
+   "name": "Total, Utter Failure",
+   "unnamed": false,
+   "for": "Failing a quest within five minutes of getting it",
+   "reward": "a one-word joke reward: \"Ha.\"",
+   "earnedBy": "? (Carl's team?)",
+   "floor": 5,
+   "note": ""
+  },
+  {
+   "name": "Who Let the Gods Out?",
+   "unnamed": false,
+   "for": "Releasing a feral god through the Gate of the Feral Gods",
+   "reward": "a joke that you are about to land on the blooper reel",
+   "earnedBy": "Carl? (Ch27)",
+   "floor": 5,
+   "note": ""
+  },
+  {
+   "name": "Quarry Sees Another Spring",
+   "unnamed": false,
+   "for": "Going down a stairwell while ranked in the top 10",
+   "reward": "Gold Venison Box",
+   "earnedBy": "top-ten crawlers such as Carl, Donut and Katia?",
+   "floor": 5,
+   "note": ""
+  },
+  {
+   "name": "Cannonball!",
+   "unnamed": false,
+   "for": "Falling from a great height and living",
+   "reward": "Silver Skydiver's Box",
+   "earnedBy": "Carl and Donut, after the plane crash in ch31?",
+   "floor": 5,
+   "note": ""
+  },
+  {
+   "name": "You're the Reason Why Daddy Drinks!",
+   "unnamed": false,
+   "for": "Angering the System AI and then fixing it",
+   "reward": "Gold Makeup Sex is the Best Sex Box",
+   "earnedBy": "Carl, who has to appease the AI in ch13?",
+   "floor": 5,
+   "note": ""
+  },
+  {
+   "name": "Wild Goose Chase!",
+   "unnamed": false,
+   "for": "Mistaking lemonade for a potion",
+   "reward": "joke reward: \"it really is delicious",
+   "earnedBy": "?",
+   "floor": 5,
+   "note": ""
+  },
+  {
+   "name": "Milquetoast",
+   "unnamed": false,
+   "for": "Winning an important boss fight without killing the boss",
+   "reward": "Silver Pacifist's Box",
+   "earnedBy": "?",
+   "floor": 5,
+   "note": ""
+  },
+  {
+   "name": "I was in the Pool!",
+   "unnamed": false,
+   "for": "Staying fully underwater for more than 60 seconds",
+   "reward": "Bronze I'm Wet Box",
+   "earnedBy": "Carl, Katia, Tran or Donut in the flooded tomb/Water quadrant?",
+   "floor": 5,
+   "note": ""
+  },
+  {
+   "name": "Rock Bottom",
+   "unnamed": false,
+   "for": "Diving more than 1,000 meters under the surface",
+   "reward": "Gold I'm Wet Box",
+   "earnedBy": "the submarine dive team?",
+   "floor": 5,
+   "note": ""
+  },
+  {
+   "name": "Janet Jackson's Nipple",
+   "unnamed": false,
+   "for": "Being shown during a live special event",
+   "reward": "Platinum Fan Box",
+   "earnedBy": "Carl, during the live Lusca fight?",
+   "floor": 5,
+   "note": ""
+  },
+  {
+   "name": "Soft Vore",
+   "unnamed": false,
+   "for": "Being swallowed by a much larger monster and getting out unchewed",
+   "reward": "Platinum Spicy Box",
+   "earnedBy": "Carl, Katia and Tran when the sharktopus swallows the sub?",
+   "floor": 5,
+   "note": ""
+  },
+  {
+   "name": "Flex in the City",
+   "unnamed": false,
+   "for": "Killing a city boss with five or fewer crawlers",
+   "reward": "joke reward: go open your Boss Box",
+   "earnedBy": "Carl, Katia and Tran for Lusca?",
+   "floor": 5,
+   "note": ""
+  },
+  {
+   "name": "Man of God",
+   "unnamed": false,
+   "for": "Finding religion",
+   "reward": "you now have religion",
+   "earnedBy": "Carl, on worshipping Emberus in ch31",
+   "floor": 5,
+   "note": ""
+  },
+  {
+   "name": "Disarming Personality",
+   "unnamed": false,
+   "for": "Tearing off another crawler's arm",
+   "reward": "Silver Savage Box",
+   "earnedBy": "Carl, who cuts off Quan Ch's arm in ch31",
+   "floor": 5,
+   "note": ""
+  }
+ ],
+ "floorMaps": [
+  {
+   "number": 5,
+   "name": "The Bubbles",
+   "layout": "1,172 sealed glass domes set into sunken hollows of a dark, egg-carton-like void called the lacuna; each dome is cut into four quadrants (Land, Water, Air, Subterranean) with one castle each. In Bubble 543 the Air quadrant's desert towns sit on top of a colossal necropolis tower whose trap-filled insides are the Subterranean quadrant, beside a sandy Land quadrant and a drowned Water quadrant.",
+   "colors": [
+    "sand gold",
+    "sky blue",
+    "deep-sea teal"
+   ],
+   "rooms": [
+    {
+     "name": "Hump Town",
+     "kind": "settlement",
+     "desc": "Walled town of camel-like dromedarians in the Air quadrant where they meet Mordecai (a Skyfowl) and find the changelings holding the gnome Wynne in the town hall basement"
+    },
+    {
+     "name": "Acrotomophilia Oasis (Weird Shit Alley)",
+     "kind": "safe room",
+     "desc": "Hump Town's only true safe room, a tavern the party uses as a base"
+    },
+    {
+     "name": "The Wasteland",
+     "kind": "boss room",
+     "desc": "The Dirigible Gnomes' flying fortress; Carl hijacks a balloon, shoots its bombs, and in its floating house he and Donut kill the goose Denise to take the Air quadrant"
+    },
+    {
+     "name": "Bactrian village",
+     "kind": "settlement",
+     "desc": "The neighboring desert town the gnomes bomb"
+    },
+    {
+     "name": "Desperado Club",
+     "kind": "club",
+     "desc": "Where Carl meets Morris and Bobby, who tell him about the Tomb of Anser"
+    },
+    {
+     "name": "Sandcastle of the Mad Dune Mage",
+     "kind": "boss room",
+     "desc": "A three-story sand fortress guarding the tomb entrance; Carl takes Ghazi's winding box, the team beats the sand ooze, and Carl leaves with the doll head that becomes Samantha"
+    },
+    {
+     "name": "Pandinus",
+     "kind": "settlement",
+     "desc": "A Land quadrant town of half-scorpion pazuzu with a Club Vanquisher entrance but no Desperado Club"
+    },
+    {
+     "name": "Bridge of the Akula",
+     "kind": "boss room",
+     "desc": "The Water quadrant castle, a giant submarine once owned by a dead bugbear treasure hunter; Carl, Katia and Tran find Henrik's body and gate piece and kill the sharktopus Lusca"
+    },
+    {
+     "name": "Necropolis of Anser",
+     "kind": "boss room",
+     "desc": "The huge trap-filled tomb (Crypt of Anser at the bottom) guarded by Quetzalcoatlus; Morris and Low Thi electrocute it and die, popping the bubble"
+    },
+    {
+     "name": "Saferoom (Royal Palace personal space)",
+     "kind": "safe room",
+     "desc": "Where NPCs shelter from the flooding tomb, Carl collects seven Fight the Power! achievements and Samantha is kept as a trainer"
+    }
+   ]
+  }
+ ]
+}
