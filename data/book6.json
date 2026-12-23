@@ -109,7 +109,68 @@
     "72"
    ],
    "firstChapter": 1,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Carl"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Carl",
+   "look": {
+    "hair": "#5a3a22",
+    "skinNote": "not described",
+    "hairNote": "brown",
+    "species": "Primal (human-like)",
+    "race": "Primal"
+   },
+   "prog": {
+    "level": "73",
+    "stats": "not given (Book 6 states no stat totals). Gear changes: Scavenger's Daughter patch doubles patch stat bonuses and adds +25 STR and +25 DEX when no deity is near; Peace patch +10% DEX; Book Burner patch +15% INT.",
+    "spells": [
+     "Black Nimbus (item spell from the Nipple Ring of the Defiler; strips a target's god blessing and buffs)",
+     "Self-Immolation (10; from Devotee rank, once a day, ring of Sheol fire)",
+     "Plus earlier: Bang Bro",
+     "Fear",
+     "Heal (1)",
+     "Ping",
+     "Protective Shell (15)",
+     "Tripper (15)",
+     "Wisp Armor"
+    ],
+    "skills": [
+     "Find Crawler (5)",
+     "Chopper Pilot (9, likely; trained riding his father's motorcycle)",
+     "Marked for Death (from ring)",
+     "Earlier skills carry over (Dangerous Explosives Handling 12, Find Traps 10, Sapper's Table 5, Sewing, etc.). Walk on Air was gained at the end of this floor (from eating Li Jun's eye) but only discovered in Book 7"
+    ],
+    "gear": [
+     "Drakea's Enchanted Kerchief of Disorder",
+     "Enchanted Nightgaunt Cloak of Stoutness",
+     "Enchanted Necklace of Haute Bourgeoisie (with amethyst)",
+     "Enchanted Anarchist's Battle Rattle with Earth, Skyfowl, Bomb, Midnight Epicure, Peace and Book Burner patches plus The Scavenger's Daughter (divine back patch; soul-essence melee charge, climbing, deity alerts)",
+     "Enchanted Nipple Ring of the Defiler (chest; anti-cleric, Black Nimbus)",
+     "Enchanted Trollskin Shirt of Pummeling",
+     "Enchanted War Gauntlet of the Exalted Grull",
+     "Carl's Xistera",
+     "Enchanted Right Back Atcha Personal Shield (left-arm shield that catches and reflects attacks; replaced the Peach Pit buckler)",
+     "Silver Rings (+1 CON, +2 CON)",
+     "Two rings of +2 STR",
+     "Rockard's Ring of Sniping",
+     "Enchanted Night Wyrm's Ring of Divine Suffering",
+     "Enchanted Pauper's Ring of the Steadfast Emberus (made from one of his STR rings with a 990,000-gold temple loan; numbs disease and health-drain debuffs)",
+     "Enchanted BigBoi Boxers",
+     "Enchanted Spiked Kneepads",
+     "Enchanted Toe Rings of the Splatter Skunk and Leprous Bandit",
+     "Tattoos: Desperado Pass, Goblin Pass, Extinction Sigil, Emberus, Night Wyrm's Web, Enemy of the Church, Eye of the Bedlam Bride (center of chest, put there by Shi Maria)",
+     "1965 Harley-Davidson FLH Electra Glide Panhead (his father's motorcycle)",
+     "His father's 9mm Glock and ammunition",
+     "His father's Centipede arcade cabinet",
+     "Enchanted Prison Tattoo Kit",
+     "Doctor Ratchet's Automaton Build-It Kit",
+     "Book of Lore -- Commonwealth of the Bahamas",
+     "Enchanted Pedicure Kit of the Sylph",
+     "Dungeon Anarchist's Cookbook",
+     "Loita's rebreather",
+     "Enchanted Handcuffs",
+     "Ring of Water Breathing",
+     "Sapper's Table, Advanced Bomber's Studio, Instacot 60 bed (personal space)"
+    ],
+    "other": "Rank Devotee of Emberus; has SlugPox (suppressed, not cured)"
+   }
   },
   {
    "id": "princess-donut",
@@ -173,7 +234,54 @@
     "72"
    ],
    "firstChapter": 1,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Donut"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Donut",
+   "prog": {
+    "level": "63",
+    "stats": "STR 74, INT 73 (95 with gear incl. the floor-only Psychic +5 and Dragonfly Tiara +10), CON 8 (31 with gear, before % bonuses from nipple ring +5%, upgraded brush +10%, and Eileithyia's floor boon +10%), DEX 22 (41 with gear; +10 permanent from a Cosmic Buff Potion), CHA 164. Eighth Floor specialty: Master Telephone Psychic. (Calculated by wiki from Enhanced Growth Buff plus stated values.)",
+    "spells": [
+     "Bad Attitude (specialty; stronger Fear that drains INT and lowers resistances)",
+     "Brain Freeze (8, specialty; single-target health drain)",
+     "Why Are You Hitting Yourself (specialty; targets stab themselves)",
+     "Bitch, What? (item spell from the Fire Demon nipple ring; flaming berserk once per 30 hours)",
+     "Legionnaires of the Damned (1; spirits animate stripped armor to fight for her)",
+     "Mute (1; stops a monster casting briefly)",
+     "Rigorous (1; party buff reflecting debuffs onto attackers)",
+     "Skedaddle (teleport song from sheet music)",
+     "Laundry Day (15, max)",
+     "Torch (14)",
+     "Magic Missile (11)",
+     "Diva songs Encore, Entourage, Standing Ovation (kept)",
+     "Fireball (10, from bracelet)",
+     "Clockwork Triplicate (5)",
+     "Earlier spells carry over"
+    ],
+    "skills": [
+     "Hover (10, from Dragonfly Tiara; short floating flight, five uses a day)",
+     "Love Vampire (6)",
+     "Automaton Pilot (5)",
+     "Trap (3)",
+     "Venom Spitter (3; kept from her minutes-long Viper Queen specialty)",
+     "Character Actor (?)",
+     "Dodge (11?)",
+     "Snitch (10?)"
+    ],
+    "gear": [
+     "Enchanted Tiara of the Inebriated Dragonfly (simple silver tiara set with a citrine; +10 INT, Hover, halves potion cooldown)",
+     "Prism Industries goggles",
+     "Talisman of the Slate Butterfly",
+     "Enchanted Collar Charm of the Effete Bourgeoisie",
+     "Bull Rush, Bespoke Personal Shield (opalescent longhorn-cow pin on her collar; protective bubble that can cover Mongo)",
+     "Constitution nipple ring",
+     "Enchanted Nipple Ring of the Superior Fire Demon's Hand Maiden (glowing red ring; fire and lava immunity, stronger fire spells)",
+     "Enchanted Fae Scale Quadruped Crupper of the Fleet",
+     "Raggle Rouser and Ab-solar bracelets (forelegs)",
+     "+2 DEX bracelet and Anklet of the Fallen Oak (back legs)",
+     "Desperado Pass Tattoo",
+     "Enchanted Mongoliensis Saddle (on Mongo)",
+     "In inventory: Enchanted Tiara of Mana Genita (spare), The Bard's Golden Throat (golden amethyst-studded headset mic that autotunes her singing, worn only to sing), white sailor hat, upgraded Fur Brush, train engineer's hats, free Town Upgrade coupon"
+    ],
+    "other": "Sponsor D'nadia sold her sponsorship to Long Haul Biological Waste Management Solutions; Katia now wears Donut's old crown"
+   }
   },
   {
    "id": "mongo",
@@ -191,7 +299,22 @@
     "71"
    ],
    "firstChapter": 15,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Mongo"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Mongo",
+   "prog": {
+    "level": "40",
+    "stats": "not given",
+    "spells": [],
+    "skills": [
+     "Earthquake",
+     "Jump Attack"
+    ],
+    "gear": [
+     "Enchanted Mongoliensis Saddle",
+     "Teeth caps",
+     "Location collar",
+     "Mordecai brewing him Liquid Therapy (potion against blindness, insanity and fear debuffs). Injury at book end: lost his right wing and the right side of his body burned and scarred"
+    ]
+   }
   },
   {
    "id": "mordecai",
@@ -214,7 +337,11 @@
     "64"
    ],
    "firstChapter": 0,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Mordecai"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Mordecai",
+   "look": {
+    "skinNote": "golden feathers in his Skyfowl form",
+    "fur": "#d9a63a"
+   }
   },
   {
    "id": "samantha",
@@ -274,7 +401,36 @@
     "71"
    ],
    "firstChapter": 1,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Katia_Grim"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Katia_Grim",
+   "look": {
+    "skin": "#f0d2bc",
+    "hair": "#8a3fc8",
+    "eyes": "#cfd8e0",
+    "skinNote": "pale",
+    "hairNote": "purple from Book 3 on",
+    "species": "Doppelganger"
+   },
+   "prog": {
+    "level": "? (not given)",
+    "stats": "drug addiction lowers her CON and CHA and raises her STR (no numbers); permanently susceptible to addictive spells",
+    "spells": [
+     "Hanzo",
+     "I Need My Personal Space"
+    ],
+    "skills": [
+     "As Book 5 (no changes listed)"
+    ],
+    "gear": [
+     "Orchid of Eileithyia's Grace (goddess's orchid offering three boons; held, not yet eaten)",
+     "Bolt of Ophiotaurus (god-killing bolt; lent to Paz, recovered unbroken)",
+     "Crown of the Sepsis Whore",
+     "Left Fang",
+     "Crossbow",
+     "Backpack",
+     "Baton and shield (?)"
+    ],
+    "other": "Deity Eileithyia; top ten #6"
+   }
   },
   {
    "id": "imani",
@@ -300,7 +456,29 @@
     "70"
    ],
    "firstChapter": 1,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Imani"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Imani",
+   "look": {
+    "skinNote": "not described",
+    "species": "Obsidian Butterfly",
+    "wings": "#e8902a"
+   },
+   "prog": {
+    "level": "? (not given)",
+    "stats": "not given",
+    "spells": [
+     "Counterspell",
+     "Smart Juice",
+     "Dread",
+     "Can cure diseases (incl. SlugPox)"
+    ],
+    "skills": [
+     "As Book 5"
+    ],
+    "gear": [
+     "Card deck of 15 cards (incl. a unique mothman and a reverse tooth fairy card; totem Amhuluk, a disease-dealing card)"
+    ],
+    "other": "16 player-killer skulls (4 added this book)"
+   }
   },
   {
    "id": "elle-mcgibbons",
@@ -318,7 +496,29 @@
     "65"
    ],
    "firstChapter": 1,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Elle_McGibbons"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Elle_McGibbons",
+   "look": {
+    "hair": "#f2f2f2",
+    "hairNote": "white with a brown streak",
+    "skinNote": "light blue",
+    "species": "Frost Maiden",
+    "skin": "#a9cfe8",
+    "streak": "#7a4a2a"
+   },
+   "prog": {
+    "level": "72",
+    "stats": "",
+    "spells": [
+     "Graupel (cast once at level 16 by surprise)"
+    ],
+    "skills": [],
+    "gear": [
+     "Ice staff",
+     "Totem cards: sasquatch, gumberoo, batsquatch",
+     "Wedding ring on chain",
+     "Anti-slip socks"
+    ]
+   }
   },
   {
    "id": "chris-andrews",
@@ -333,7 +533,14 @@
     "64"
    ],
    "firstChapter": 64,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Chris_Andrews"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Chris_Andrews",
+   "look": {
+    "skin": "#4a3a34",
+    "skinNote": "rock body",
+    "species": "Igneous (rock body)",
+    "eyes": "#ff7a2a",
+    "eyeNote": "glow like coals"
+   }
   },
   {
    "id": "louis",
@@ -350,7 +557,28 @@
     "66"
    ],
    "firstChapter": 48,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Louis"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Louis",
+   "look": {
+    "hair": null,
+    "hairNote": "balding",
+    "skinNote": "not described",
+    "species": "Human"
+   },
+   "prog": {
+    "level": "? (not given)",
+    "stats": "",
+    "spells": [
+     "Cloud of Exhaust (one cast killed about 200 trolls)"
+    ],
+    "skills": [
+     "Tent the House"
+    ],
+    "gear": [
+     "Baseball bat (?)",
+     "Celestial box (for surviving Ysalte's death mark; opened in Book 7)",
+     "Five-plus player-killer skulls"
+    ]
+   }
   },
   {
    "id": "tran",
@@ -397,7 +625,18 @@
     "62"
    ],
    "firstChapter": 62,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Prepotente"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Prepotente",
+   "prog": {
+    "level": "? (not given)",
+    "stats": "",
+    "spells": [],
+    "skills": [],
+    "gear": [
+     "As Book 5 (no changes listed)",
+     "Holds a stairwell key"
+    ],
+    "other": "Leaderboard #1 at floor start; no guild"
+   }
   },
   {
    "id": "lucia-mar",
@@ -412,7 +651,14 @@
     "63"
    ],
    "firstChapter": 63,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Lucia_Mar"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Lucia_Mar",
+   "look": {
+    "skin": "#c48c5e",
+    "hair": "#15100e",
+    "skinNote": "light-to-medium brown (from how Carl describes her)",
+    "hairNote": "black",
+    "species": "Lajabless (adult form)"
+   }
   },
   {
    "id": "paz-lo",
@@ -501,7 +747,12 @@
     "59"
    ],
    "firstChapter": 56,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Tserendolgor"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Tserendolgor",
+   "look": {
+    "skinNote": "tan and black coat",
+    "species": "Dog Soldier (shepherd-like)",
+    "fur": "#b07a3a"
+   }
   },
   {
    "id": "garret",
@@ -588,7 +839,13 @@
     "34"
    ],
    "firstChapter": 19,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Astrid"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Astrid",
+   "look": {
+    "hair": "#141018",
+    "hairNote": "raven black",
+    "skinNote": "not described",
+    "species": "Bloodlust Sprite (fairy)"
+   }
   },
   {
    "id": "night-wyrm-hamed",
@@ -805,7 +1062,13 @@
     "69"
    ],
    "firstChapter": 18,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Emberus"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Emberus",
+   "look": {
+    "skin": "#3f7ab8",
+    "skinNote": "blue rock that turns to orange fire when he's angry",
+    "species": "God of fire",
+    "eyes": "#ff7a2a"
+   }
   },
   {
    "id": "ysalte",
@@ -1118,7 +1381,12 @@
     "12"
    ],
    "firstChapter": 12,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Quasar"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Quasar",
+   "look": {
+    "skin": "#9aa0a8",
+    "skinNote": "grey",
+    "species": "Nullian (grey alien)"
+   }
   },
   {
    "id": "odette",
@@ -1140,7 +1408,12 @@
     "38"
    ],
    "firstChapter": 0,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Odette"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Odette",
+   "look": {
+    "skin": "#6b4128",
+    "skinNote": "dark brown (her on-air look)",
+    "species": "Human (talk-show host)"
+   }
   },
   {
    "id": "orren",
@@ -1156,7 +1429,12 @@
     "51"
    ],
    "firstChapter": 48,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Orren"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Orren",
+   "look": {
+    "skin": "#2a1830",
+    "skinNote": "very dark purple, almost black",
+    "species": "Gondii (hooded figure)"
+   }
   },
   {
    "id": "cascadia",
@@ -1233,7 +1511,14 @@
     "22"
    ],
    "firstChapter": 21,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Juice_Box"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Juice_Box",
+   "look": {
+    "skin": "#f0d2bc",
+    "hair": "#e3c56a",
+    "skinNote": "pale in her default form",
+    "hairNote": "blonde in her default form",
+    "species": "Changeling"
+   }
   },
   {
    "id": "rishi",
@@ -1263,7 +1548,11 @@
     "22"
    ],
    "firstChapter": 22,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Florin"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Florin",
+   "look": {
+    "species": "Crocodilian",
+    "skinNote": "scales, colour not described"
+   }
   },
   {
    "id": "victory",
@@ -1278,7 +1567,12 @@
     "36"
    ],
    "firstChapter": 36,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Victory"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Victory",
+   "look": {
+    "skin": "#4e3a30",
+    "skinNote": "dark, like her kin",
+    "species": "Orc (boar-like)"
+   }
   },
   {
    "id": "d-nadia",
@@ -1294,7 +1588,12 @@
     "35"
    ],
    "firstChapter": 29,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/D%27nadia"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/D%27nadia",
+   "look": {
+    "skin": "#8c8e96",
+    "skinNote": "grey",
+    "species": "Saccathian (squid-faced)"
+   }
   },
   {
    "id": "tipid",
@@ -1358,6 +1657,159 @@
    ],
    "firstChapter": 18,
    "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/System_AI"
+  },
+  {
+   "id": "carl-s-father",
+   "name": "Carl's father",
+   "kind": "other",
+   "species": "Human (memory of Earth)",
+   "role": "heart of the Phase 2 final-boss memory",
+   "note": "First raised in Rosetta's interview as the dad who left when Carl was 15; the floor splices in his deathbed in a trailer, where Carl watches him die and learns he had a second family",
+   "status": "dead",
+   "firstBook": 6,
+   "chapters": [
+    "13",
+    "43",
+    "44",
+    "45"
+   ],
+   "firstChapter": 13,
+   "wiki": "",
+   "added": true
+  },
+  {
+   "id": "carl-s-stepmother",
+   "name": "Carl's stepmother",
+   "kind": "other",
+   "species": "Human (memory of Earth)",
+   "role": "his father's new wife",
+   "note": "In the trailer memory she gives Carl's father a fatal morphine dose; mother of Asher",
+   "status": "unknown",
+   "firstBook": 6,
+   "chapters": [
+    "45"
+   ],
+   "firstChapter": 45,
+   "wiki": "",
+   "added": true
+  },
+  {
+   "id": "carl-s-mother",
+   "name": "Carl's mother",
+   "kind": "other",
+   "species": "Human",
+   "role": "mentioned",
+   "note": "Her suicide is a painful topic Rosetta pushes Carl on during the Shadow Boxer interview",
+   "status": "dead",
+   "firstBook": 6,
+   "chapters": [
+    "13"
+   ],
+   "firstChapter": 13,
+   "wiki": "",
+   "added": true
+  },
+  {
+   "id": "the-experience",
+   "name": "The Experience",
+   "kind": "boss",
+   "species": "? (folklore mob)",
+   "role": "first T'Ghee fight",
+   "note": "The first named mob the party beats on Floor 8, earning their first T'Ghee card",
+   "status": "dead",
+   "firstBook": 6,
+   "chapters": [
+    "4"
+   ],
+   "firstChapter": 4,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Experience_(Mob)",
+   "added": true
+  },
+  {
+   "id": "uzi-jesus",
+   "name": "Uzi Jesus",
+   "kind": "other",
+   "species": "totem card",
+   "role": "Donut's totem",
+   "note": "A totem card Florin hands Donut; later fused with Asojano to make Lazarus-A-Bang-Bang",
+   "status": "unknown",
+   "firstBook": 6,
+   "chapters": [
+    "22",
+    "39"
+   ],
+   "firstChapter": 22,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/HeyZoos",
+   "added": true
+  },
+  {
+   "id": "leveled-up-frank",
+   "name": "Leveled-Up Frank",
+   "kind": "other",
+   "species": "totem card",
+   "role": "boss reward",
+   "note": "One of the totems Donut grabs from the hydra's rewards by accident",
+   "status": "unknown",
+   "firstBook": 6,
+   "chapters": [
+    "47"
+   ],
+   "firstChapter": 47,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Leveled-Up_Frank",
+   "added": true
+  },
+  {
+   "id": "geyrun",
+   "name": "Geyrun",
+   "kind": "god",
+   "species": "?",
+   "role": "mentioned",
+   "note": "Emberus's dead son; Carl asks Amayon who killed him, and Amayon trades the answer for Emberus's help",
+   "status": "dead",
+   "firstBook": 4,
+   "chapters": [
+    "69"
+   ],
+   "firstChapter": 69,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Geyrun",
+   "added": true
+  },
+  {
+   "id": "li-na",
+   "name": "Li Na",
+   "kind": "crawler",
+   "species": "Human",
+   "role": "allied squad leader",
+   "note": "Her squad reaches the Havana church through Lucia's doggy-door upgrades and joins the final push",
+   "status": "alive",
+   "firstBook": 3,
+   "chapters": [
+    "63"
+   ],
+   "firstChapter": 63,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Li_Na",
+   "added": true,
+   "look": {
+    "hair": "#141018",
+    "hairNote": "black",
+    "skinNote": "not described"
+   }
+  },
+  {
+   "id": "eulogist",
+   "name": "Eulogist",
+   "kind": "other",
+   "species": "? (ancient primal entity ?)",
+   "role": "mentioned in epilogue",
+   "note": "Agatha's people want to free it so it can go back to sleep, which puts them at odds with the Apothecary's side",
+   "status": "unknown",
+   "firstBook": 6,
+   "chapters": [
+    "Epilogue"
+   ],
+   "firstChapter": null,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Eulogist",
+   "added": true
   }
  ],
  "achievements": [
@@ -1657,6 +2109,15 @@
    "earnedBy": "Carl / Donut ?",
    "floor": 6,
    "note": "earned Floor 6, opened Book 6"
+  },
+  {
+   "name": "Fumble",
+   "unnamed": false,
+   "for": "Losing the ball at the goal line when everything is on the line",
+   "reward": "The AI warns this is how you'll be remembered unless you fix it",
+   "earnedBy": "Carl (Book 6, ch. 56)",
+   "floor": 8,
+   "note": "added from the wiki's achievement pages"
   }
  ],
  "floorMaps": [
@@ -1721,6 +2182,208 @@
      "desc": "Imani's exit church, demolished so crawlers can tunnel under the stairwell chambers, and the collapsing 32-storey tower where Louis kills Sister Ines and the Missing Piece quest frees Amayon (ch. 60, 63-69)"
     }
    ]
+  }
+ ],
+ "gear": [
+  {
+   "name": "The Scavenger's Daughter (Scavenger's Daughter Upgrade Patch)",
+   "type": "trinket",
+   "who": "Carl (back of jacket)",
+   "rarity": "celestial",
+   "looks": "A large patch sewn across the back of the jacket",
+   "does": "Doubles patch bonuses, +25 STR/DEX away from gods, stores melee-kill soul energy for one big strike, warns when a deity is near",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Scavenger's_Daughter_Upgrade_Patch"
+  },
+  {
+   "name": "Peace Upgrade Patch",
+   "type": "trinket",
+   "who": "Carl (jacket)",
+   "rarity": "?",
+   "looks": "A small round black patch with a white screen-printed peace sign",
+   "does": "+10% dexterity; neutral mobs less likely to attack",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Peace_Upgrade_Patch"
+  },
+  {
+   "name": "Book Burner Patch",
+   "type": "trinket",
+   "who": "Carl (jacket)",
+   "rarity": "?",
+   "looks": "A sew-on patch",
+   "does": "+15% intelligence; once a day makes an enemy forget a spell",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Book_Burner_Patch"
+  },
+  {
+   "name": "Enchanted Right Back Atcha Personal Shield",
+   "type": "armour",
+   "who": "Carl (left arm)",
+   "rarity": "?",
+   "looks": "An arm-mounted personal shield",
+   "does": "Catches physical and magic bolts and often reflects them",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Right_Back_Atcha_Personal_Shield"
+  },
+  {
+   "name": "Enchanted Nipple Ring of the Defiler",
+   "type": "trinket",
+   "who": "Carl (chest)",
+   "rarity": "?",
+   "looks": "A nipple ring",
+   "does": "Only for someone a god has marked for death; Black Nimbus strips divine blessings; safe shrine-wrecking",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Nipple_Ring_of_the_Defiler"
+  },
+  {
+   "name": "Enchanted Pauper's Ring of the Steadfast Emberus",
+   "type": "ring",
+   "who": "Carl",
+   "rarity": "?",
+   "looks": "A reforged ring that looks like a plain strength ring to outsiders",
+   "does": "Dulls disease and health-drain debuffs so he can carry SlugPox; bought on a 990,000-gold temple loan",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Paupers_Ring_of_the_Steadfast_Emberus"
+  },
+  {
+   "name": "Eye of the Bedlam Bride Tattoo",
+   "type": "trinket",
+   "who": "Carl (centre of chest above the breastbone)",
+   "rarity": "?",
+   "looks": "An eye tattoo inked by the spider demigod Shi Maria",
+   "does": "Binds Shi Maria to him",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Eye_of_the_Bedlam_Bride_Tattoo"
+  },
+  {
+   "name": "1965 Harley-Davidson FLH Electra Glide Panhead",
+   "type": "vehicle",
+   "who": "Carl (his father's)",
+   "rarity": "?",
+   "looks": "A vintage motorcycle from his father's trailer",
+   "does": "His ride for the rest of the series",
+   "wiki": ""
+  },
+  {
+   "name": "9mm Glock",
+   "type": "weapon",
+   "who": "Carl (his father's)",
+   "rarity": "?",
+   "looks": "A black handgun with two boxes of bullets",
+   "does": "An Earth gun from the trailer",
+   "wiki": ""
+  },
+  {
+   "name": "Enchanted Prison Tattoo Kit",
+   "type": "other",
+   "who": "Carl",
+   "rarity": "?",
+   "looks": "A crude tattoo kit",
+   "does": "Lets the party tattoo skills (later used by Katia)",
+   "wiki": ""
+  },
+  {
+   "name": "T'Ghee cards (Asojano, Shi Maria)",
+   "type": "other",
+   "who": "Carl",
+   "rarity": "?",
+   "looks": "Playing cards holding trapped beings",
+   "does": "Card-game summons; Shi Maria fights for the party as a card",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/T'Ghee_Cards"
+  },
+  {
+   "name": "Bard's Golden Throat",
+   "type": "trinket",
+   "who": "Donut (Platinum Fan Box)",
+   "rarity": "?",
+   "looks": "?",
+   "does": "Boosts her singing ?",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Bard's_Golden_Throat"
+  }
+ ],
+ "boxes": [
+  {
+   "name": "Predator Box",
+   "tier": "Celestial",
+   "how": "Carl: Apex Predator (most hunter kills, Floor 6)",
+   "contents": "The Scavenger's Daughter back patch; box was a glowing spinning demon skull that burst into fireflies"
+  },
+  {
+   "name": "Hunter Champion Box",
+   "tier": "Legendary",
+   "how": "Carl: Scourge (most hunter hands at the masquerade)",
+   "contents": "?"
+  },
+  {
+   "name": "Apostate Box",
+   "tier": "Platinum",
+   "how": "Carl: Marked for Life (survived a god who marked him entering his realm)",
+   "contents": "? (Nipple Ring of the Defiler likely ?)"
+  },
+  {
+   "name": "Orgy Guy Box",
+   "tier": "Platinum",
+   "how": "Ménage à Quatro: surviving the four-way boss battle",
+   "contents": "?"
+  },
+  {
+   "name": "Stranger Danger Box",
+   "tier": "Bronze",
+   "how": "Interloper: letting a boss (Asojano) into a safe room",
+   "contents": "?"
+  },
+  {
+   "name": "Spam Box",
+   "tier": "Silver",
+   "how": "Carl: Smeat (acting as a minion in a card battle)",
+   "contents": "?"
+  },
+  {
+   "name": "Prepotente Box",
+   "tier": "Gold",
+   "how": "Cascadia's Turquoise Taco: ending a card fight before any card is played",
+   "contents": "?"
+  },
+  {
+   "name": "Talk of the Town Box",
+   "tier": "Gold",
+   "how": "LBC: taunting an enemy with clothing",
+   "contents": "?"
+  },
+  {
+   "name": "That was Disgusting Box",
+   "tier": "Platinum",
+   "how": "Pincushioned: both eyes stabbed",
+   "contents": "?"
+  },
+  {
+   "name": "Wand Box",
+   "tier": "Gold",
+   "how": "Using a wand in a fight",
+   "contents": "?"
+  },
+  {
+   "name": "Hell In A Handbasket Box",
+   "tier": "Platinum",
+   "how": "Holy Hell: being near royalty of Sheol",
+   "contents": "?"
+  },
+  {
+   "name": "Gobble Box",
+   "tier": "Gold",
+   "how": "?",
+   "contents": "?; the box is shaped like a turkey"
+  },
+  {
+   "name": "Fan Box",
+   "tier": "Platinum",
+   "how": "Donut: singing at the Butcher's Masquerade",
+   "contents": "The Bard's Golden Throat"
+  },
+  {
+   "name": "Fan Box",
+   "tier": "Gold",
+   "how": "Carl: viewership during the meeting with Imogen",
+   "contents": "Massage coupon for a Desperado Club back-room spa"
+  },
+  {
+   "name": "Benefactor Box",
+   "tier": "Celestial",
+   "how": "Donut, from Long Haul Biological Waste Management Solutions",
+   "contents": "? (her first Celestial)"
   }
  ]
 }

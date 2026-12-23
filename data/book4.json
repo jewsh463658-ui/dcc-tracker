@@ -74,7 +74,65 @@
     "Epilogue"
    ],
    "firstChapter": 1,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Carl"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Carl",
+   "look": {
+    "hair": "#5a3a22",
+    "skinNote": "not described",
+    "hairNote": "brown",
+    "species": "Primal (human-like)",
+    "race": "Primal"
+   },
+   "prog": {
+    "level": "47",
+    "stats": "STR 75 (stated as his unenhanced STR at floor end); DEX 32 with gear (stated mid-floor, level 44); INT, CON, CHA not given for this floor. Battle Rattle adds +1 to all stats plus +1 per patch.",
+    "spells": [
+     "Bang Bro",
+     "Fear",
+     "Heal (1)",
+     "Ping (5 mana; reveals non-crawler mobs nearby)",
+     "Protective Shell (15, from BigBoi Boxers)",
+     "Tripper (15, item spell from Drakea's Kerchief; sets off traps from a distance)",
+     "Wisp Armor"
+    ],
+    "skills": [
+     "Biplane Pilot (4)",
+     "Infusion (3)",
+     "Detect Traps (+5 from kerchief)",
+     "Powerful Strike (13 with gear?)",
+     "Talon Strike (5?)",
+     "Iron Punch (10 with gauntlet)",
+     "Pugilism (?)",
+     "Class skills Backfire, Escape Plan, Find Trap (5?)"
+    ],
+    "gear": [
+     "Drakea's Enchanted Kerchief of Disorder (worn on his head or as a mask; trap tools and remote detonation)",
+     "Enchanted Nightgaunt Cloak of Stoutness",
+     "Enchanted Necklace of Haute Bourgeoisie",
+     "Enchanted Anarchist's Battle Rattle (sleeveless patch jacket that replaced the burned leather jacket; better thrown explosives) with Earth Upgrade Patch (+5% STR, cloud immunity)",
+     "Enchanted Trollskin Shirt of Pummeling",
+     "Enchanted War Gauntlet of the Exalted Grull",
+     "Carl's Xistera",
+     "Enchanted Auto Buckler of the Peach Pit",
+     "Silver Rings (+1 CON, +2 CON)",
+     "Three rings of +2 STR (third taken from Quan Ch's arm)",
+     "Rockard's Ring of Sniping (marks weak and magic-geared creatures on his map)",
+     "Enchanted BigBoi Boxers",
+     "Enchanted Spiked Kneepads",
+     "Enchanted Toe Ring of the Splatter Skunk",
+     "Enchanted Toe Ring of the Leprous Bandit (left pinky toe; Sticky Feet and Super Spreader)",
+     "Tattoos: Desperado Pass, Goblin Pass, Extinction Sigil (face, under left eye), Emberus Tattoos (sun on each hand)",
+     "Enchanted Pedicure Kit of the Sylph",
+     "Dungeon Anarchist's Cookbook",
+     "Night Wyrm's ring (not worn)",
+     "Pawna's Tears (unused +5 skill potion)",
+     "Loita's rebreather",
+     "Enchanted Handcuffs",
+     "Ring of Water Breathing (not worn)",
+     "25 Surefires (guided-projectile crafting items, some may be used?)",
+     "Nightmare II (renamed gnomish biplane he flew in the final battle; whether kept is ?)",
+     "Royal Palace (shared)"
+    ]
+   }
   },
   {
    "id": "princess-donut",
@@ -119,7 +177,48 @@
     "34"
    ],
    "firstChapter": 1,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Donut"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Donut",
+   "prog": {
+    "level": "39",
+    "stats": "STR 46, INT 49 (53 with gear; about 64 effective with rest and shower buffs), CON 8 (11 with brush and anklet), DEX 12 (17 with gear), CHA 120. Fifth Floor specialty: Glass Cannon (cheaper, faster-training, stronger spells; no CON bonus).",
+    "spells": [
+     "Astral Paw (1; a ghostly paw that handles things at a distance)",
+     "Wall of Fire (1; 15 mana wall of flame)",
+     "Twinkle Toes (1; makes Mongo or a minion sprint)",
+     "Second Chance (10)",
+     "Puddle Jumper (6)",
+     "Clockwork Triplicate (5)",
+     "Hole (stronger, widened)",
+     "Magic Missile (9+, stronger)",
+     "Minion Army (1?)",
+     "Heal (1)",
+     "Heal Critter (?)",
+     "Torch (10?)",
+     "Used her saved Meat Hooks scroll on Orthrus"
+    ],
+    "skills": [
+     "Animal Wrangling (8)",
+     "Dodge (10; permanent Deflection buff makes missiles miss her)",
+     "Character Actor (?)",
+     "Cockroach (5?)",
+     "Love Vampire",
+     "Mascot (?)",
+     "Negotiation (4?)"
+    ],
+    "gear": [
+     "Enchanted Tiara of Mana Genita",
+     "Prism Industries goggles",
+     "Talisman of the Slate Butterfly",
+     "Enchanted Fae Scale Quadruped Crupper of the Fleet",
+     "Bracelet of +2 DEX",
+     "Enchanted Anklet of the Fallen Oak",
+     "Desperado Pass Tattoo",
+     "Enchanted Mongoliensis Saddle (on Mongo)",
+     "Enchanted Fur Brush of the Ecclesiastic",
+     "Train engineer's hats",
+     "Scroll of Water Breathing (unused?). Robot Donut toys from new sponsor Veriluxx were destroyed or left behind"
+    ]
+   }
   },
   {
    "id": "mongo",
@@ -135,7 +234,23 @@
     "21"
    ],
    "firstChapter": 13,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Mongo"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Mongo",
+   "prog": {
+    "level": "33",
+    "stats": "not given (Mongo's Teeth Caps: +15% movement speed, +15% strength)",
+    "spells": [],
+    "skills": [
+     "Earthquake",
+     "Jump Attack"
+    ],
+    "gear": [
+     "Mongo's Teeth Caps (second pair of fang caps)",
+     "Enchanted Mongoliensis Saddle",
+     "Location collar",
+     "Fang Caps of the Expectorating Tizheruk (? whether still worn alongside)",
+     "Pet carrier"
+    ]
+   }
   },
   {
    "id": "katia-grim",
@@ -168,7 +283,42 @@
     "34"
    ],
    "firstChapter": 1,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Katia_Grim"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Katia_Grim",
+   "look": {
+    "skin": "#f0d2bc",
+    "hair": "#8a3fc8",
+    "eyes": "#cfd8e0",
+    "skinNote": "pale",
+    "hairNote": "purple from Book 3 on",
+    "species": "Doppelganger"
+   },
+   "prog": {
+    "level": "44",
+    "stats": "not given",
+    "spells": [
+     "Hanzo"
+    ],
+    "skills": [
+     "Catcher (11)",
+     "Crowd Blast",
+     "Walk in Their Shoes",
+     "Rooted in Place",
+     "Find Crawler",
+     "Second Fuel Tank",
+     "Pathfinder",
+     "Gear Head"
+    ],
+    "gear": [
+     "Left Fang of the Green Sultan (half of Eva's lost weapon; from Carl at floor end)",
+     "Crossbow of the Scavenger Mother",
+     "Ugly Ass Backpack",
+     "Crowd Control Baton and Shield (?)",
+     "Ring of CON+15",
+     "Ring of Water Breathing (? when acquired)",
+     "Drove the Royal Chariot (party vehicle Carl and she built)"
+    ],
+    "other": "Sponsor Squim Conglomerate added"
+   }
   },
   {
    "id": "mordecai",
@@ -187,7 +337,11 @@
     "24"
    ],
    "firstChapter": 1,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Mordecai"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Mordecai",
+   "look": {
+    "skinNote": "golden feathers in his Skyfowl form",
+    "fur": "#d9a63a"
+   }
   },
   {
    "id": "firas",
@@ -207,7 +361,12 @@
     "33"
    ],
    "firstChapter": 3,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Firas"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Firas",
+   "look": {
+    "skin": "#c39a6c",
+    "skinNote": "olive",
+    "species": "Human"
+   }
   },
   {
    "id": "louis",
@@ -228,7 +387,28 @@
     "34"
    ],
    "firstChapter": 3,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Louis"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Louis",
+   "look": {
+    "hair": null,
+    "hairNote": "balding",
+    "skinNote": "not described",
+    "species": "Human"
+   },
+   "prog": {
+    "level": "30 (last stated; met at 22)",
+    "stats": "not given",
+    "spells": [
+     "Cloud of Exhaust (11; legendary-tier cloud that knocks mobs unconscious; class cuts cooldown to ten minutes)",
+     "An unnamed spellbook from a Platinum Quest Box at floor end (?)"
+    ],
+    "skills": [],
+    "gear": [
+     "Glowing spiked baseball bat",
+     "The Twister (captured gnomish flying house he and Firas pilot, roof cut off)",
+     "Drove the Royal Chariot for a battle",
+     "Mother's roofless Chevy Astro van, the \"Tiddy Twister\" (how he entered the dungeon; whether still owned ?)"
+    ]
+   }
   },
   {
    "id": "langley",
@@ -244,7 +424,15 @@
     "12"
    ],
    "firstChapter": 3,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Langley"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Langley",
+   "look": {
+    "hair": "#c8bc96",
+    "eyes": "#9fd4f0",
+    "hairNote": "greying blond",
+    "eyeNote": "ice blue",
+    "skinNote": "not described",
+    "species": "Human"
+   }
   },
   {
    "id": "gwendolyn-duet-gwen",
@@ -263,7 +451,13 @@
     "30"
    ],
    "firstChapter": 2,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Gwendolyn_Duet"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Gwendolyn_Duet",
+   "look": {
+    "hair": "#2a1d17",
+    "hairNote": "dark and short",
+    "skinNote": "not described",
+    "species": "Human"
+   }
   },
   {
    "id": "tran",
@@ -302,7 +496,14 @@
     "34"
    ],
    "firstChapter": 9,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Chris_Andrews"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Chris_Andrews",
+   "look": {
+    "skin": "#4a3a34",
+    "skinNote": "rock body",
+    "species": "Igneous (rock body)",
+    "eyes": "#ff7a2a",
+    "eyeNote": "glow like coals"
+   }
   },
   {
    "id": "maggie-my",
@@ -319,7 +520,14 @@
     "34"
    ],
    "firstChapter": 14,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Maggie_My"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Maggie_My",
+   "look": {
+    "skin": "#f0d2bc",
+    "hair": "#6a4326",
+    "skinNote": "light",
+    "hairNote": "brown, cropped close",
+    "species": "Human"
+   }
   },
   {
    "id": "britney",
@@ -334,7 +542,13 @@
     "25"
    ],
    "firstChapter": 25,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Britney"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Britney",
+   "look": {
+    "hair": "#2a1d17",
+    "hairNote": "dark",
+    "skinNote": "not described",
+    "species": "Human"
+   }
   },
   {
    "id": "vadim",
@@ -439,7 +653,27 @@
     "32"
    ],
    "firstChapter": 2,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Elle_McGibbons"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Elle_McGibbons",
+   "look": {
+    "hair": "#f2f2f2",
+    "hairNote": "white with a brown streak",
+    "skinNote": "light blue",
+    "species": "Frost Maiden",
+    "skin": "#a9cfe8",
+    "streak": "#7a4a2a"
+   },
+   "prog": {
+    "level": "47",
+    "stats": "",
+    "spells": [
+     "Graupel (50-mana ice storm, long cooldown)"
+    ],
+    "skills": [],
+    "gear": [
+     "Anti-slip socks",
+     "Held the Gate of the Feral Gods for a while, then returned it to Carl"
+    ]
+   }
   },
   {
    "id": "imani",
@@ -456,7 +690,23 @@
     "33"
    ],
    "firstChapter": 10,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Imani"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Imani",
+   "look": {
+    "skinNote": "not described",
+    "species": "Obsidian Butterfly",
+    "wings": "#e8902a"
+   },
+   "prog": {
+    "level": "? (not given)",
+    "stats": "not given",
+    "spells": [
+     "Acid-negating spell (?)"
+    ],
+    "skills": [
+     "Wing buffs as Book 3"
+    ],
+    "gear": []
+   }
   },
   {
    "id": "quan-ch",
@@ -488,7 +738,14 @@
     "4"
    ],
    "firstChapter": 4,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Prepotente"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Prepotente",
+   "prog": {
+    "level": "55",
+    "stats": "not given",
+    "spells": [],
+    "skills": [],
+    "gear": []
+   }
   },
   {
    "id": "miriam-dom",
@@ -503,7 +760,13 @@
     "4"
    ],
    "firstChapter": 4,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Miriam_Dom"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Miriam_Dom",
+   "look": {
+    "hair": "#2a1d17",
+    "hairNote": "dark",
+    "skinNote": "not described",
+    "species": "Human"
+   }
   },
   {
    "id": "lucia-mar",
@@ -518,7 +781,14 @@
     "4"
    ],
    "firstChapter": 4,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Lucia_Mar"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Lucia_Mar",
+   "look": {
+    "skin": "#c48c5e",
+    "hair": "#15100e",
+    "skinNote": "light-to-medium brown (from how Carl describes her)",
+    "hairNote": "black",
+    "species": "Lajabless (adult form)"
+   }
   },
   {
    "id": "juice-box",
@@ -537,7 +807,14 @@
     "34"
    ],
    "firstChapter": 5,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Juice_Box"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Juice_Box",
+   "look": {
+    "skin": "#f0d2bc",
+    "hair": "#e3c56a",
+    "skinNote": "pale in her default form",
+    "hairNote": "blonde in her default form",
+    "species": "Changeling"
+   }
   },
   {
    "id": "henrik",
@@ -819,7 +1096,13 @@
     "32"
    ],
    "firstChapter": 28,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Emberus"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Emberus",
+   "look": {
+    "skin": "#3f7ab8",
+    "skinNote": "blue rock that turns to orange fire when he's angry",
+    "species": "God of fire",
+    "eyes": "#ff7a2a"
+   }
   },
   {
    "id": "loita",
@@ -834,7 +1117,10 @@
     "18"
    ],
    "firstChapter": 18,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Loita"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Loita",
+   "look": {
+    "species": "Kua-Tin (fish-like)"
+   }
   },
   {
    "id": "orren",
@@ -849,7 +1135,12 @@
     "19"
    ],
    "firstChapter": 19,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Orren"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Orren",
+   "look": {
+    "skin": "#2a1830",
+    "skinNote": "very dark purple, almost black",
+    "species": "Gondii (hooded figure)"
+   }
   },
   {
    "id": "maestro",
@@ -864,7 +1155,13 @@
     "14"
    ],
    "firstChapter": 14,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Maestro"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Maestro",
+   "look": {
+    "skin": "#4e3a30",
+    "hair": "#16120f",
+    "skinNote": "dark, with black bristles",
+    "species": "Orc (boar-like)"
+   }
   },
   {
    "id": "stalwart",
@@ -939,7 +1236,13 @@
     "Epilogue"
    ],
    "firstChapter": null,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Lexis"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Lexis",
+   "look": {
+    "hair": "#e3c56a",
+    "hairNote": "blonde, worn in a bun",
+    "skinNote": "not described",
+    "species": "Human (staff)"
+   }
   },
   {
    "id": "bea-beatrice",
@@ -955,6 +1258,186 @@
    ],
    "firstChapter": null,
    "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Beatrice"
+  },
+  {
+   "id": "ifechi",
+   "name": "Ifechi",
+   "kind": "crawler",
+   "species": "?",
+   "role": "rival crawler (recap only)",
+   "note": "The floor recap shows Ifechi dying when Lucia Mar bounces Florin's bullets back",
+   "status": "dead",
+   "firstBook": 2,
+   "chapters": [
+    "4"
+   ],
+   "firstChapter": 4,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Ifechi",
+   "added": true
+  },
+  {
+   "id": "florin",
+   "name": "Florin",
+   "kind": "crawler",
+   "species": "?",
+   "role": "rival crawler (recap only)",
+   "note": "Appears in the recap; his reflected bullets kill his partner Ifechi",
+   "status": "alive",
+   "firstBook": 2,
+   "chapters": [
+    "4"
+   ],
+   "firstChapter": 4,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Florin",
+   "added": true,
+   "look": {
+    "species": "Crocodilian",
+    "skinNote": "scales, colour not described"
+   }
+  },
+  {
+   "id": "eva-sigrid",
+   "name": "Eva Sigrid",
+   "kind": "crawler",
+   "species": "?",
+   "role": "mentioned only",
+   "note": "Katia plans to split off next floor to shield the former Daughters from Eva",
+   "status": "alive",
+   "firstBook": 3,
+   "chapters": [
+    "33"
+   ],
+   "firstChapter": 33,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Eva",
+   "added": true
+  },
+  {
+   "id": "yarilo",
+   "name": "Yarilo",
+   "kind": "god",
+   "species": "?",
+   "role": "mentioned only",
+   "note": "The goddess Ghazi meant to summon through the gate to win Lika's love, before he got Psamathe instead",
+   "status": "unknown",
+   "firstBook": 4,
+   "chapters": [
+    "21"
+   ],
+   "firstChapter": 21,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Yarilo",
+   "added": true
+  },
+  {
+   "id": "hellik",
+   "name": "Hellik",
+   "kind": "god",
+   "species": "?",
+   "role": "quest target (mentioned only)",
+   "note": "Emberus gives Carl a quest to kill Hellik after Carl becomes his acolyte",
+   "status": "alive",
+   "firstBook": 4,
+   "chapters": [
+    "32"
+   ],
+   "firstChapter": 32,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Hellik",
+   "added": true
+  },
+  {
+   "id": "emberus-s-son-geyrun",
+   "name": "Emberus's son (Geyrun)",
+   "kind": "god",
+   "species": "?",
+   "role": "mentioned only",
+   "note": "Emberus's second quest asks Carl to find out who killed his son",
+   "status": "dead",
+   "firstBook": 4,
+   "chapters": [
+    "32"
+   ],
+   "firstChapter": 32,
+   "wiki": "",
+   "added": true
+  },
+  {
+   "id": "samantha-s-mother",
+   "name": "Samantha's mother",
+   "kind": "god",
+   "species": "? (divine being)",
+   "role": "summoned ally",
+   "note": "Is summoned during the fight with the feral demon Slit and kills it",
+   "status": "alive",
+   "firstBook": 4,
+   "chapters": [
+    "34"
+   ],
+   "firstChapter": 34,
+   "wiki": "",
+   "added": true
+  },
+  {
+   "id": "porthus-dr-hu",
+   "name": "Porthus (\"Dr. Hu\")",
+   "kind": "other",
+   "species": "?",
+   "role": "OIPAN figure",
+   "note": "In the epilogue he talks over Carl's progress with an unnamed OIPAN woman",
+   "status": "alive",
+   "firstBook": 4,
+   "chapters": [
+    "Epilogue"
+   ],
+   "firstChapter": null,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Porthus",
+   "added": true
+  },
+  {
+   "id": "sadir",
+   "name": "Sadir",
+   "kind": "alien",
+   "species": "?",
+   "role": "off-world hunter",
+   "note": "Searches Earth's surface with Gennrik for the Walk-On target \"Gravy Boat",
+   "status": "alive",
+   "firstBook": 4,
+   "chapters": [
+    "Epilogue"
+   ],
+   "firstChapter": null,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Sadir",
+   "added": true
+  },
+  {
+   "id": "gennrik",
+   "name": "Gennrik",
+   "kind": "alien",
+   "species": "?",
+   "role": "off-world hunter",
+   "note": "Partners with Sadir on the surface hunt for \"Gravy Boat",
+   "status": "alive",
+   "firstBook": 4,
+   "chapters": [
+    "Epilogue"
+   ],
+   "firstChapter": null,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Gennrik",
+   "added": true
+  },
+  {
+   "id": "ferdinand-gravy-boat",
+   "name": "Ferdinand (\"Gravy Boat\")",
+   "kind": "pet",
+   "species": "? (cat per later books)",
+   "role": "Walk-On list target",
+   "note": "The wiki links the hunted surface target Gravy Boat to Ferdinand",
+   "status": "alive",
+   "firstBook": 1,
+   "chapters": [
+    "Epilogue"
+   ],
+   "firstChapter": null,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Ferdinand",
+   "added": true
   }
  ],
  "achievements": [
@@ -1092,6 +1575,60 @@
    "earnedBy": "Carl, who cuts off Quan Ch's arm in ch31",
    "floor": 5,
    "note": ""
+  },
+  {
+   "name": "Let There Be Chaos",
+   "unnamed": false,
+   "for": "Summoning a god into the dungeon",
+   "reward": "No prize, just the entertainment",
+   "earnedBy": "Carl (summoned Grull; Book 4, ch. 2)",
+   "floor": 4,
+   "note": "added from the wiki's achievement pages"
+  },
+  {
+   "name": "Divine Epiphany",
+   "unnamed": false,
+   "for": "Seeing a deity, which the AI says nearly every long-lived crawler gets",
+   "reward": "The option to worship that god (a new tab in the interface)",
+   "earnedBy": "Carl and others who fought Grull (Book 4, ch. 2)",
+   "floor": 4,
+   "note": "added from the wiki's achievement pages"
+  },
+  {
+   "name": "Indomitable",
+   "unnamed": false,
+   "for": "Surviving a physical attack from a deity",
+   "reward": "Legendary Deity's Box",
+   "earnedBy": "Carl (Book 4, ch. 2)",
+   "floor": 4,
+   "note": "added from the wiki's achievement pages"
+  },
+  {
+   "name": "Smushed for Daddy",
+   "unnamed": false,
+   "for": "Being stepped on by a deity and living",
+   "reward": "Platinum Spicy Box",
+   "earnedBy": "Carl (stepped on by Grull; Book 4, ch. 2)",
+   "floor": 4,
+   "note": "added from the wiki's achievement pages"
+  },
+  {
+   "name": "Hail Mary",
+   "unnamed": false,
+   "for": "Starting an attack that kills more than 100 from over 100 km away",
+   "reward": "Gold Sniper's Box",
+   "earnedBy": "Carl (the train attack; Book 4, ch. 2)",
+   "floor": 4,
+   "note": "added from the wiki's achievement pages"
+  },
+  {
+   "name": "Extinction Event",
+   "unnamed": false,
+   "for": "Wiping out every member of a non-unique species on a floor in one attack",
+   "reward": "Platinum Asshole's Box",
+   "earnedBy": "Carl (the Wall Monitors; Book 4, ch. 2)",
+   "floor": 4,
+   "note": "added from the wiki's achievement pages"
   }
  ],
  "floorMaps": [
@@ -1156,6 +1693,262 @@
      "desc": "Where NPCs shelter from the flooding tomb, Carl collects seven Fight the Power! achievements and Samantha is kept as a trainer"
     }
    ]
+  }
+ ],
+ "gear": [
+  {
+   "name": "Enchanted Toe Ring of the Leprous Bandit",
+   "type": "ring",
+   "who": "Carl (left pinky toe)",
+   "rarity": "? (Platinum Spicy Box)",
+   "looks": "A small toe ring",
+   "does": "Sticky Feet (walk on walls and ceilings barefoot) and Super Spreader (pass his debuffs to a target)",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Toe_Ring_of_the_Leprous_Bandit"
+  },
+  {
+   "name": "Extinction Sigil Tattoo (Wall Monitor Race)",
+   "type": "trinket",
+   "who": "Carl (face, below left eye)",
+   "rarity": "? (Platinum Asshole's Box)",
+   "looks": "A small tattoo shaped like a lizard's footprint",
+   "does": "Lizard foes deal more damage to him; their natural enemies leave him alone",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Extinction_Sigil_Tattoo_(Wall_Monitor_Race)"
+  },
+  {
+   "name": "Enchanted Anarchist's Battle Rattle",
+   "type": "armour",
+   "who": "Carl",
+   "rarity": "?",
+   "looks": "A sleeveless leather patch jacket (vest) covered in sewn-on patches",
+   "does": "+1 to all stats plus 1 per patch; thrown explosives fly further and truer",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Anarchist's_Battle_Rattle"
+  },
+  {
+   "name": "Earth Upgrade Patch",
+   "type": "trinket",
+   "who": "Carl (on the jacket)",
+   "rarity": "?",
+   "looks": "A sew-on patch",
+   "does": "+5% strength and immunity to cloud attacks",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Earth_Upgrade_Patch"
+  },
+  {
+   "name": "Drakea's Enchanted Kerchief of Disorder",
+   "type": "headwear",
+   "who": "Carl",
+   "rarity": "?",
+   "looks": "A bandana worn tied on his head or as a face mask",
+   "does": "Trap-detection bonus, the Tripper spell that sets off nearby traps, and remote detonation",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Drakea's_Enchanted_Kerchief_of_Disorder"
+  },
+  {
+   "name": "Rockard's Ring of Sniping",
+   "type": "ring",
+   "who": "Carl (taken off Quan Ch's arm)",
+   "rarity": "?",
+   "looks": "A ring",
+   "does": "Marks weakened creatures and creatures wearing magic gear on his map",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Rockard's_Ring_of_Sniping"
+  },
+  {
+   "name": "Emberus Tattoos",
+   "type": "trinket",
+   "who": "Carl (backs of both hands)",
+   "rarity": "divine",
+   "looks": "Round tribal-style suns with a faint orange glow",
+   "does": "Mark him as Emberus's follower: burn chance, burn immunity, temple access",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Emberus_Tattoos"
+  },
+  {
+   "name": "Celestial grenade",
+   "type": "bomb",
+   "who": "Carl",
+   "rarity": "celestial",
+   "looks": "A grenade",
+   "does": "Meant to summon a god against him; once he worships Emberus it summons Emberus instead",
+   "wiki": ""
+  },
+  {
+   "name": "Nightmare II (Drop Bear biplane)",
+   "type": "vehicle",
+   "who": "Carl",
+   "rarity": "?",
+   "looks": "A gnomish propeller biplane",
+   "does": "Flown in the floor's final chase and battle",
+   "wiki": ""
+  },
+  {
+   "name": "Royal Chariot",
+   "type": "vehicle",
+   "who": "party",
+   "rarity": "crafted ?",
+   "looks": "A built war chariot",
+   "does": "Party transport across the desert",
+   "wiki": ""
+  },
+  {
+   "name": "Gate of the Feral Gods",
+   "type": "other",
+   "who": "Carl and party",
+   "rarity": "artifact",
+   "looks": "A three-piece portal artifact",
+   "does": "Opens a gate that can release feral gods or move huge volumes (used to flood Larracos)",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Gate_of_the_Feral_Gods"
+  },
+  {
+   "name": "Pawna's Tears",
+   "type": "potion",
+   "who": "Carl (saved, later given to Donut)",
+   "rarity": "?",
+   "looks": "A potion bottle",
+   "does": "+5 to any one skill or spell",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Pawna's_Tears"
+  },
+  {
+   "name": "Robot Donut",
+   "type": "other",
+   "who": "Donut (Veriluxx benefactor box)",
+   "rarity": "?",
+   "looks": "A talking robot toy made to look like Donut",
+   "does": "Merchandise that explodes when damaged; one killed Loita",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Robot_Donut"
+  },
+  {
+   "name": "Enchanted Roll of Never-ending Duct Tape",
+   "type": "other",
+   "who": "Carl (Silver Fan Box)",
+   "rarity": "?",
+   "looks": "A roll of silver duct tape that never runs out",
+   "does": "Endless tape for crafting and traps",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Roll_of_Never-ending_Duct_Tape"
+  },
+  {
+   "name": "Toraline Root Vegetable",
+   "type": "other",
+   "who": "Carl (OIPAN Silver Benefactor Box)",
+   "rarity": "?",
+   "looks": "A root vegetable",
+   "does": "A rare off-world plant item from his pacifist sponsor",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Toraline"
+  },
+  {
+   "name": "Enchanted Xistera Extension Slot",
+   "type": "other",
+   "who": "Carl (Emergency Platinum Benefactor Box)",
+   "rarity": "?",
+   "looks": "An attachment that clips onto his xistera",
+   "does": "Upgrade slot for the xistera; maybe the priciest box ever sent",
+   "wiki": ""
+  }
+ ],
+ "boxes": [
+  {
+   "name": "Spicy Box",
+   "tier": "Platinum",
+   "how": "Carl: Smushed for Daddy (stepped on by Grull, earned Floor 4)",
+   "contents": "Enchanted Toe Ring of the Leprous Bandit"
+  },
+  {
+   "name": "Asshole's Box",
+   "tier": "Platinum",
+   "how": "Carl: Extinction Event (killed every Wall Monitor on Floor 4)",
+   "contents": "Extinction Sigil Tattoo (Wall Monitor Race); also 25 Surefires and Pawna's Tears in this batch ?"
+  },
+  {
+   "name": "Deity's Box",
+   "tier": "Legendary",
+   "how": "Indomitable: physically attacked by a god (Floor 4)",
+   "contents": "?"
+  },
+  {
+   "name": "Sniper's Box",
+   "tier": "Gold",
+   "how": "Hail Mary: an attack that kills 100+ from 100 km away (bomb train)",
+   "contents": "?"
+  },
+  {
+   "name": "Benefactor Box",
+   "tier": "Silver",
+   "how": "Carl, from the Open Intellect Pacifist Action Network",
+   "contents": "Toraline Root Vegetable"
+  },
+  {
+   "name": "Benefactor Box",
+   "tier": "?",
+   "how": "Donut, from Veriluxx RealPet Companions",
+   "contents": "Robot Donut (talking, exploding robot toy); more followed"
+  },
+  {
+   "name": "Fan Box",
+   "tier": "Silver",
+   "how": "Carl: most switchovers during a battle",
+   "contents": "Enchanted Roll of Never-ending Duct Tape"
+  },
+  {
+   "name": "Fan Box",
+   "tier": "Platinum",
+   "how": "Carl: Janet Jackson's Nipple (shown during a live special)",
+   "contents": "A stand-up Frogger arcade cabinet"
+  },
+  {
+   "name": "Venison Box",
+   "tier": "Gold",
+   "how": "Quarry Sees Another Spring: taking the stairs while in the top 10",
+   "contents": "?"
+  },
+  {
+   "name": "Skydiver's Box",
+   "tier": "Silver",
+   "how": "Cannonball!: surviving a long fall",
+   "contents": "?"
+  },
+  {
+   "name": "Makeup Sex is the Best Sex Box",
+   "tier": "Gold",
+   "how": "You're the Reason Why Daddy Drinks!: angering then appeasing the AI",
+   "contents": "?"
+  },
+  {
+   "name": "Pacifist's Box",
+   "tier": "Silver",
+   "how": "Milquetoast: winning a big boss fight without killing the boss",
+   "contents": "?"
+  },
+  {
+   "name": "I'm Wet Box",
+   "tier": "Bronze",
+   "how": "I was in the Pool!: 60+ seconds fully underwater",
+   "contents": "?"
+  },
+  {
+   "name": "I'm Wet Box",
+   "tier": "Gold",
+   "how": "Rock Bottom: diving deeper than 1,000 m",
+   "contents": "?"
+  },
+  {
+   "name": "Spicy Box",
+   "tier": "Platinum",
+   "how": "Soft Vore: swallowed by a huge monster and escaping unchewed",
+   "contents": "?"
+  },
+  {
+   "name": "Savage Box",
+   "tier": "Silver",
+   "how": "Disarming Personality: tearing off another crawler's arm (Quan Ch)",
+   "contents": "?"
+  },
+  {
+   "name": "Summary Judgement Box",
+   "tier": "Silver (x7)",
+   "how": "Carl: Fight the Power! (co-defendant with the AI in lawsuits, and winning)",
+   "contents": "Stock certificates and photos of the plaintiffs' mothers ?"
+  },
+  {
+   "name": "Benefactor Box (Emergency)",
+   "tier": "Platinum",
+   "how": "Carl, from OIPAN at the floor's climax",
+   "contents": "Enchanted Xistera Extension Slot"
   }
  ]
 }

@@ -9,22 +9,26 @@ It's a static site (plain HTML, CSS and JavaScript, no build step), so it runs a
 - **Spoiler locks:** every book starts locked. You can't see or open anything in a book until you tick "I agree to see spoilers" for that book. Unlocks are saved only in your browser, and you can lock books again.
 - **Per book:**
   - a summary and a timeline of key moments
-  - every featured character with an original 64×64 pixel badge, their role, status at the end of the book, and the chapters they appear in (with a chapter strip)
+  - every featured character with an original 128×128 pixel badge drawn for that book (race changes and described colouring are applied book by book), their role, status at the end of the book, and the chapters they appear in (with a chapter strip)
+  - for the main party: level, stats (where the wiki gives them), spells, skills and gear at the end of each book; other characters show gear seen with them
   - all achievements the wiki lists for that book's floors, with what each is for and its reward
   - a reading-progress slider that can hide characters you haven't reached yet
+  - **Loot Boxes:** the boxes opened in that book, each an original animated chest styled by tier (tap to open), with how it was earned and what was inside, plus a guide to the tiers
+  - **Gear:** notable items from that book with original pixel pictures drawn from each item's type and described colours, what they do and who owns them
+  - long descriptions fold to a few lines with a Show more / Show less toggle
 - **3D floor maps:** a full-screen, interactive model of every floor (rotate, pinch to zoom, pan). Tap a glowing beacon to fly to a featured room and step through rooms with Prev/Next.
 - **3D room maps:** every featured room also has its own, more detailed full-screen map (brick walls, flickering torches, shadows, furniture and props chosen from the room's kind and description). Tapping a room in any list opens it.
 
-| Book | Title | Floors | Characters | Achievements | Rooms |
-|---|---|---|---|---|---|
-| 1 | Dungeon Crawler Carl | 1, 2 | 37 | 57 | 17 |
-| 2 | Carl's Doomsday Scenario | 3 | 49 | 12 | 12 |
-| 3 | The Dungeon Anarchist's Cookbook | 4 | 50 | 16 | 12 |
-| 4 | The Gate of the Feral Gods | 5 | 52 | 15 | 10 |
-| 5 | The Butcher's Masquerade | 6, 7 | 59 | 19 | 15 |
-| 6 | The Eye of the Bedlam Bride | 8 | 70 | 33 | 10 |
-| 7 | This Inevitable Ruin | 9 | 64 | 2 | 10 |
-| 8 | A Parade of Horribles | 10, 11 | 70 | 6 | 15 |
+| Book | Title | Floors | Characters | Achievements | Rooms | Boxes | Gear |
+|---|---|---|---|---|---|---|---|
+| 1 | Dungeon Crawler Carl | 1, 2 | 39 | 57 | 17 | 10 | 16 |
+| 2 | Carl's Doomsday Scenario | 3 | 52 | 13 | 12 | 9 | 10 |
+| 3 | The Dungeon Anarchist's Cookbook | 4 | 54 | 17 | 12 | 11 | 12 |
+| 4 | The Gate of the Feral Gods | 5 | 63 | 21 | 10 | 18 | 16 |
+| 5 | The Butcher's Masquerade | 6, 7 | 66 | 19 | 15 | 16 | 12 |
+| 6 | The Eye of the Bedlam Bride | 8 | 79 | 34 | 10 | 15 | 12 |
+| 7 | This Inevitable Ruin | 9 | 96 | 11 | 10 | 10 | 11 |
+| 8 | A Parade of Horribles | 10, 11 | 104 | 9 | 15 | 6 | 11 |
 
 ## Run it locally
 
@@ -49,13 +53,15 @@ Then open http://localhost:8000. (Opening `index.html` straight from disk won't 
 
 - Summaries, character notes, achievement explanations and room descriptions are written in our own words. Achievement titles are given as the wiki lists them.
 - No cover art, wiki images or book text are copied or linked. The book "covers" are original cover-style tiles (title, number, colours and a simple emblem), not the publishers' covers.
-- Character badges are original pixel art built from each character's species, kind and role with a name-seeded generator. They are not drawings of the characters and aren't meant to look like any specific one.
+- Character badges are original pixel art built from generic parts picked by each character's species, kind and role. Where the books describe a character's skin, hair or eye colour, the badge uses it; where they don't, humans get one neutral skin tone (skin tone is never guessed from where someone comes from). Signature outfits and props are left out on purpose. The badges aren't meant to be drawings of the characters.
+- Gear pictures and loot boxes are original pixel art and SVG drawings of generic objects; item and box names are given as the wiki lists them.
 - The 3D maps are stylized models based on the wiki's descriptions of each floor's layout, not copies of any map.
 - Anything uncertain is marked with "?" in the data.
 
 ### Known gaps
 
-- The wiki has no achievement table for the ninth floor, so Book 7 only lists two unnamed achievements its chapter summaries mention. Several achievements earned on the eighth floor and opened in Book 7 are listed under Book 6.
+- The wiki's ninth-floor achievement table is empty, so Book 7's 11 achievements come from the wiki's individual achievement pages. Achievements earned on one floor but announced in the next book are listed under the book that announces them.
+- Stats are only partly known: the wiki gives full stat lines for some books and characters and none for others.
 - Chapter lists come from the wiki's chapter summaries, so minor characters may appear in more chapters than listed. A few characters have no chapters listed.
 - "Earned by" for most achievements is a best guess from the plot, because the wiki's tables don't say who earned them.
 - Species, class and first-appearance details for some minor characters are marked "?".

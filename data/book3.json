@@ -74,7 +74,58 @@
     "Epilogue"
    ],
    "firstChapter": 1,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Carl"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Carl",
+   "look": {
+    "hair": "#5a3a22",
+    "skinNote": "not described",
+    "hairNote": "brown",
+    "species": "Primal (human-like)",
+    "race": "Primal"
+   },
+   "prog": {
+    "level": "41 (main page; the Floor 4 stat table only runs to level 35)",
+    "stats": "(totals including gear, last values the wiki gives, at level 35) STR 54 (57 with gauntlet in fist mode), INT 15, CON 37, DEX 26, CHA 25. Stats after level 35 not given.",
+    "spells": [
+     "Bang Bro (5 mana; adds fire and electric damage to an equipped item)",
+     "Fear",
+     "Heal (1)",
+     "Protective Shell (15, from BigBoi Boxers)",
+     "Wisp Armor"
+    ],
+    "skills": [
+     "Powerful Strike (13 with toe ring and gauntlet, 7 base)",
+     "Talon Strike (5, from necklace; kick becomes a slash with a small instakill chance)",
+     "Iron Punch (10 with gauntlet)",
+     "Pugilism (10?)",
+     "Backfire (5)",
+     "Escape Plan (5)",
+     "Find Trap (5)",
+     "Cesta Punta (3?)",
+     "Marked for Death (gained then lost when he took off the Night Wyrm's ring)"
+    ],
+    "gear": [
+     "Enchanted Nightgaunt Cloak of Stoutness",
+     "Enchanted Necklace of Haute Bourgeoisie (+5 DEX and Talon Strike)",
+     "Unenchanted leather jacket (missing right arm)",
+     "Enchanted Trollskin Shirt of Pummeling (upgraded, +3 DEX)",
+     "Enchanted War Gauntlet of the Exalted Grull",
+     "Carl's Xistera",
+     "Enchanted Auto Buckler of the Peach Pit (left-wrist bracer that pops out a small shield; gift from Katia)",
+     "Silver Ring of +1 CON",
+     "Silver Ring of +2 CON",
+     "Two rings of +2 STR",
+     "Enchanted BigBoi Boxers (upgraded once)",
+     "Enchanted Spiked Kneepads of the Shade Gnoll Riot Forces",
+     "Enchanted Toe Ring of the Splatter Skunk (upgraded to +10 STR, +5 Powerful Strike)",
+     "Desperado Pass Tattoo",
+     "Goblin Pass Tattoo",
+     "Enchanted Pedicure Kit of the Sylph",
+     "The Dungeon Anarchist's Cookbook (24th edition; recipe and journal book)",
+     "Enchanted Night Wyrm's Ring of Divine Suffering (owned but not worn)",
+     "Royal Palace of Princess Donut (shared personal space)",
+     "Valtay Neural Enhancer (lets him analyze subspace portals)"
+    ]
+   }
   },
   {
    "id": "princess-donut",
@@ -123,7 +174,47 @@
     "Epilogue"
    ],
    "firstChapter": 1,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Donut"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Donut",
+   "prog": {
+    "level": "33 (last level the Floor 4 page records)",
+    "stats": "STR 40, INT 43 (47 with talisman and tiara), CON 8 (21 with brush, anklet and the floor-only Football Hooligan +10), DEX 12 (17 with crupper, bracelet, anklet), CHA 108 (passed 100 mid-floor). Fourth Floor specialty: Football Hooligan.",
+    "spells": [
+     "Clockwork Triplicate (5)",
+     "Hole (1; opens a temporary hole in a surface)",
+     "Magic Missile (9+; through her goggles it becomes a multi-bolt laser)",
+     "Minion Army (1; finally readable; can turn enemies on their allies)",
+     "Puddle Jumper (3)",
+     "Second Chance (7)",
+     "Heal (1, max)",
+     "Heal Critter (?)",
+     "Torch (10)"
+    ],
+    "skills": [
+     "Dodge (7)",
+     "Guinness (floor specialty; double STR while drunk)",
+     "Love Vampire (an enemy takes damage meant for her; chosen at CHA 100)",
+     "Mascot (party DEX and CON bonus when Mongo deals damage)",
+     "Negotiation (4)",
+     "Cockroach (5)",
+     "Character Actor (?)",
+     "Acute Ears (3?)",
+     "Night Vision",
+     "Slash Attack",
+     "Cat-like Reflexes"
+    ],
+    "gear": [
+     "Enchanted Tiara of Mana Genita (white-jeweled crystal tiara, +3 INT, better map detection)",
+     "Prism Industries Capacitating and Focusing Goggles (big round armless signed goggles from her sponsor D'nadia; focus eye-beam spells, special vision modes)",
+     "Talisman of the Slate Butterfly",
+     "Enchanted Fae Scale Quadruped Crupper of the Fleet",
+     "Bracelet of +2 DEX",
+     "Enchanted Anklet of the Fallen Oak",
+     "Desperado Pass Tattoo",
+     "Enchanted Mongoliensis Saddle (on Mongo; spell-damage boost while riding)",
+     "Enchanted Fur Brush of the Ecclesiastic",
+     "A pile of train engineer's hats (tributes from rescued crawlers)"
+    ]
+   }
   },
   {
    "id": "mongo",
@@ -140,7 +231,22 @@
     "10"
    ],
    "firstChapter": 3,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Mongo"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Mongo",
+   "prog": {
+    "level": "26",
+    "stats": "not given (saddle: +20% CON and +20% melee damage while ridden)",
+    "spells": [],
+    "skills": [
+     "Earthquake (special leap attack that can knock nearby enemies down; gained at level 15)",
+     "Jump Attack"
+    ],
+    "gear": [
+     "Enchanted Mongoliensis Saddle (blue and red tassel-covered saddle Donut rides)",
+     "Location collar",
+     "Fang Caps of the Expectorating Tizheruk",
+     "Pet carrier. Appearance: fully grown at level 15, pony-sized, just below Carl's shoulders, about 13 feet beak to tail tip, ridged feathered back"
+    ]
+   }
   },
   {
    "id": "katia-grim",
@@ -168,7 +274,39 @@
     "30"
    ],
    "firstChapter": 2,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Katia_Grim"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Katia_Grim",
+   "look": {
+    "skin": "#f0d2bc",
+    "hair": "#8a3fc8",
+    "eyes": "#cfd8e0",
+    "skinNote": "pale",
+    "hairNote": "purple from Book 3 on",
+    "species": "Doppelganger"
+   },
+   "prog": {
+    "level": "37 (jumped from 24 after killing Hekla)",
+    "stats": "CON 102 with her class momentum bonus (applies while riding a moving train); others not given",
+    "spells": [],
+    "skills": [
+     "Catcher",
+     "Walk in Their Shoes",
+     "Find Crawler",
+     "Rooted in Place",
+     "Rush upgraded to Crowd Blast",
+     "Second Fuel Tank",
+     "Pathfinder",
+     "Gear Head"
+    ],
+    "gear": [
+     "Ugly Ass Backpack With a Completely Useless Design that Only an Idiot Would Wear (Carl-built backpack that lets her absorb over a ton of metal into her mass)",
+     "Enchanted Repeating Crossbow of the Scavenger Mother of Mothers (taken from Hekla)",
+     "Crowd Control Baton and Shield (?)",
+     "Ring of CON+15",
+     "Desperado Club dagger tattoo (neck)",
+     "Golden player-killer skull. Gave away: Enchanted Auto Buckler of the Peach Pit (to Carl)"
+    ],
+    "other": "Sponsor Princess Formidable; top ten #8, 100,000 bounty"
+   }
   },
   {
    "id": "mordecai",
@@ -187,7 +325,10 @@
     "30"
    ],
    "firstChapter": 1,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Mordecai"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Mordecai",
+   "look": {
+    "skinNote": "his look changes with each floor's form"
+   }
   },
   {
    "id": "zev",
@@ -221,7 +362,10 @@
     "Epilogue"
    ],
    "firstChapter": 25,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Loita"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Loita",
+   "look": {
+    "species": "Kua-Tin (fish-like)"
+   }
   },
   {
    "id": "chaco",
@@ -251,7 +395,12 @@
     "Epilogue"
    ],
    "firstChapter": null,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Odette"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Odette",
+   "look": {
+    "skin": "#6b4128",
+    "skinNote": "dark brown (her on-air look)",
+    "species": "Human (talk-show host)"
+   }
   },
   {
    "id": "elle-mcgibbons",
@@ -273,7 +422,29 @@
     "28"
    ],
    "firstChapter": 3,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Elle_McGibbons"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Elle_McGibbons",
+   "look": {
+    "hair": "#f2f2f2",
+    "hairNote": "white with a brown streak",
+    "skinNote": "light blue",
+    "species": "Frost Maiden",
+    "skin": "#a9cfe8",
+    "streak": "#7a4a2a"
+   },
+   "prog": {
+    "level": "17 (last stated, early floor)",
+    "stats": "not given",
+    "spells": [],
+    "skills": [
+     "Manager Benefit (Frost Maiden race; Mistress Tiatha manages the team)"
+    ],
+    "gear": [
+     "Anti-slip socks",
+     "Desperado Pass Tattoo",
+     "A flight scroll (used against Grull)",
+     "One player-killer skull"
+    ]
+   }
   },
   {
    "id": "imani",
@@ -293,7 +464,28 @@
     "24"
    ],
    "firstChapter": 8,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Imani"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Imani",
+   "look": {
+    "skinNote": "not described",
+    "species": "Obsidian Butterfly",
+    "wings": "#e8902a"
+   },
+   "prog": {
+    "level": "24",
+    "stats": "not given",
+    "spells": [
+     "Unnamed spell that negates acid damage"
+    ],
+    "skills": [
+     "Wing buffs on anyone her wings touch: Juiced (+10% STR), Shrouded (+10% damage reduction), Trolled (+25% healing speed)",
+     "Ten-minute CON buff per wing brush",
+     "Cannot fly yet"
+    ],
+    "gear": [
+     "Several more Yog's Special Chain scrolls",
+     "Longsword (?)"
+    ]
+   }
   },
   {
    "id": "daniel-bautista",
@@ -315,7 +507,12 @@
     "29"
    ],
    "firstChapter": 6,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Daniel_Bautista"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Daniel_Bautista",
+   "look": {
+    "species": "Tigran (tiger-like)",
+    "fur": "#e08a2a",
+    "skinNote": "orange, white and black striped fur"
+   }
   },
   {
    "id": "hekla",
@@ -334,7 +531,15 @@
     "24"
    ],
    "firstChapter": 3,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Hekla"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Hekla",
+   "look": {
+    "hair": "#e6c870",
+    "eyes": "#2f5fd0",
+    "hairNote": "blonde",
+    "eyeNote": "sapphire blue",
+    "skinNote": "not described",
+    "species": "Amazonian (human)"
+   }
   },
   {
    "id": "eva-sigrid",
@@ -417,7 +622,17 @@
     "32"
    ],
    "firstChapter": 3,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Prepotente"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Prepotente",
+   "prog": {
+    "level": "34",
+    "stats": "not given",
+    "spells": [],
+    "skills": [],
+    "gear": [
+     "Full armor and double-headed axe (?)"
+    ],
+    "other": "Leaderboard #2, bounty 500,000"
+   }
   },
   {
    "id": "miriam-dom",
@@ -433,7 +648,13 @@
     "32"
    ],
    "firstChapter": 3,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Miriam_Dom"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Miriam_Dom",
+   "look": {
+    "hair": "#2a1d17",
+    "hairNote": "dark",
+    "skinNote": "not described",
+    "species": "Human"
+   }
   },
   {
    "id": "florin",
@@ -448,7 +669,11 @@
     "3"
    ],
    "firstChapter": 3,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Florin"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Florin",
+   "look": {
+    "species": "Crocodilian",
+    "skinNote": "scales, colour not described"
+   }
   },
   {
    "id": "lucia-mar",
@@ -463,7 +688,14 @@
     "3"
    ],
    "firstChapter": 3,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Lucia_Mar"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Lucia_Mar",
+   "look": {
+    "skin": "#c48c5e",
+    "hair": "#15100e",
+    "skinNote": "light-to-medium brown (from how Carl describes her)",
+    "hairNote": "black",
+    "species": "Lajabless (adult form)"
+   }
   },
   {
    "id": "ifechi",
@@ -494,7 +726,14 @@
     "Epilogue"
    ],
    "firstChapter": 20,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Chris_Andrews"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Chris_Andrews",
+   "look": {
+    "skin": "#4a3a34",
+    "skinNote": "rock body",
+    "species": "Igneous (rock body)",
+    "eyes": "#ff7a2a",
+    "eyeNote": "glow like coals"
+   }
   },
   {
    "id": "brandon-andrews",
@@ -509,7 +748,12 @@
     "3"
    ],
    "firstChapter": 3,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Brandon_Andrews"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Brandon_Andrews",
+   "look": {
+    "skin": "#6b4128",
+    "skinNote": "dark brown (looks a lot like his brother Chris)",
+    "species": "Human"
+   }
   },
   {
    "id": "frank-q",
@@ -525,7 +769,14 @@
     "20"
    ],
    "firstChapter": 19,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Frank_Q"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Frank_Q",
+   "look": {
+    "skin": null,
+    "skinNote": "not described as a night elf",
+    "hair": "#15121a",
+    "hairNote": "long and black",
+    "species": "Night Elf"
+   }
   },
   {
    "id": "maggie-my",
@@ -540,7 +791,14 @@
     "19"
    ],
    "firstChapter": 19,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Maggie_My"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Maggie_My",
+   "look": {
+    "skin": "#f0d2bc",
+    "hair": "#6a4326",
+    "skinNote": "light",
+    "hairNote": "brown, cropped close",
+    "species": "Human"
+   }
   },
   {
    "id": "ji-hoon",
@@ -570,7 +828,12 @@
     "31"
    ],
    "firstChapter": 31,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Tserendolgor"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Tserendolgor",
+   "look": {
+    "skinNote": "tan and black coat",
+    "species": "Dog Soldier (shepherd-like)",
+    "fur": "#b07a3a"
+   }
   },
   {
    "id": "fire-brandy",
@@ -679,7 +942,10 @@
     "26"
    ],
    "firstChapter": 26,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Growler_Gary"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Growler_Gary",
+   "look": {
+    "species": "Shade Gnoll (hyena-like)"
+   }
   },
   {
    "id": "limp-richard",
@@ -722,7 +988,13 @@
     "9"
    ],
    "firstChapter": 9,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Astrid"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Astrid",
+   "look": {
+    "hair": "#141018",
+    "hairNote": "raven black",
+    "skinNote": "not described",
+    "species": "Bloodlust Sprite (fairy)"
+   }
   },
   {
    "id": "bomo",
@@ -865,7 +1137,13 @@
     "33"
    ],
    "firstChapter": 33,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Maestro"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Maestro",
+   "look": {
+    "skin": "#4e3a30",
+    "hair": "#16120f",
+    "skinNote": "dark, with black bristles",
+    "species": "Orc (boar-like)"
+   }
   },
   {
    "id": "princess-d-nadia",
@@ -880,7 +1158,12 @@
     "12"
    ],
    "firstChapter": 12,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/D'nadia"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/D'nadia",
+   "look": {
+    "skin": "#8c8e96",
+    "skinNote": "grey",
+    "species": "Saccathian (squid-faced)"
+   }
   },
   {
    "id": "princess-formidable",
@@ -913,6 +1196,70 @@
    ],
    "firstChapter": 11,
    "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Valtay_Corporation"
+  },
+  {
+   "id": "beatrice-bea",
+   "name": "Beatrice (Bea)",
+   "kind": "other",
+   "species": "Human",
+   "role": "mentioned only (memory)",
+   "note": "Seeing the PVP coupons makes Carl remember Bea wanting to sell Donut",
+   "status": "unknown",
+   "firstBook": 1,
+   "chapters": [
+    "18"
+   ],
+   "firstChapter": 18,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Beatrice",
+   "added": true
+  },
+  {
+   "id": "yvette",
+   "name": "Yvette",
+   "kind": "crawler",
+   "species": "Human",
+   "role": "mentioned only",
+   "note": "Frank Q's parting words make Carl understand what really happened to Yvette, Maggie My's daughter",
+   "status": "dead",
+   "firstBook": 1,
+   "chapters": [
+    "19"
+   ],
+   "firstChapter": 19,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Yvette",
+   "added": true
+  },
+  {
+   "id": "mexx-6000",
+   "name": "Mexx-6000",
+   "kind": "npc",
+   "species": "? (likely a robot or AI system)",
+   "role": "production contact",
+   "note": "Tells Carl the Planet Beautiful trailer on the ocean floor sits inside the main AI zone, which lets him loot it",
+   "status": "unknown",
+   "firstBook": 3,
+   "chapters": [
+    "20"
+   ],
+   "firstChapter": 20,
+   "wiki": "",
+   "added": true
+  },
+  {
+   "id": "the-apothecary",
+   "name": "The Apothecary",
+   "kind": "other",
+   "species": "?",
+   "role": "mentioned only",
+   "note": "Comes up in the safe room talk about the wider universe and the Ring of Divine Suffering",
+   "status": "unknown",
+   "firstBook": 3,
+   "chapters": [
+    "30"
+   ],
+   "firstChapter": 30,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Apothecary",
+   "added": true
   }
  ],
  "achievements": [
@@ -1059,6 +1406,15 @@
    "earnedBy": "Carl; he gets an Extinction Sigil Tattoo (Wall Monitor Race) in Book 4 ch2",
    "floor": 4,
    "note": ""
+  },
+  {
+   "name": "Early Bird Gets to Squirm",
+   "unnamed": false,
+   "for": "Taking the stairs down with more than six hours left on the floor timer",
+   "reward": "None; the AI calls it rude, like leaving a party too early",
+   "earnedBy": "Carl (Book 3, ch. 2)",
+   "floor": 3,
+   "note": "added from the wiki's achievement pages"
   }
  ],
  "floorMaps": [
@@ -1133,6 +1489,184 @@
      "desc": "The stairwell station where Krakaren spawn flood in on the last day and survivors finally descend"
     }
    ]
+  }
+ ],
+ "gear": [
+  {
+   "name": "Train Conductor's Souvenir Hat",
+   "type": "headwear",
+   "who": "whole party",
+   "rarity": "? (achievement reward)",
+   "looks": "A train conductor's cap",
+   "does": "Lets crawlers pass through staff portals at line ends into the trainyards",
+   "wiki": ""
+  },
+  {
+   "name": "Enchanted Necklace of Haute Bourgeoisie",
+   "type": "amulet",
+   "who": "Carl",
+   "rarity": "? (Platinum Tyrant's Box)",
+   "looks": "A fancy necklace (later set with an amethyst)",
+   "does": "+5 dexterity and the Talon Strike skill (slashing bare-foot kicks with a small instakill chance)",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Necklace_of_Haute_Bourgeoisie"
+  },
+  {
+   "name": "Dungeon Anarchist's Cookbook (24th edition)",
+   "type": "book",
+   "who": "Carl",
+   "rarity": "unique",
+   "looks": "A battered, ordinary-looking recipe book with notes from past owners",
+   "does": "A guide to bombs and rebellion passed between crawlers; he adds his own pages",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Anarchist's_Cookbook_(Item)"
+  },
+  {
+   "name": "Enchanted Night Wyrm's Ring of Divine Suffering",
+   "type": "ring",
+   "who": "Carl (from Frank Q)",
+   "rarity": "?",
+   "looks": "A ring",
+   "does": "+5% to all stats and Marked for Death; he cannot heal while a mark is active; he takes it off late in the book",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Night_Wyrm's_Ring_of_Divine_Suffering"
+  },
+  {
+   "name": "Enchanted Auto Buckler of the Peach Pit",
+   "type": "armour",
+   "who": "Carl (from Katia), left wrist",
+   "rarity": "?",
+   "looks": "A wrist bracer that pops out into a small round shield",
+   "does": "Blocks hits with a small chance to shatter or steal the attacker's weapon",
+   "wiki": ""
+  },
+  {
+   "name": "Neural Enhancer",
+   "type": "other",
+   "who": "Carl",
+   "rarity": "? (Valtay Bronze Benefactor Box)",
+   "looks": "An off-world implant or device ?",
+   "does": "Lets him spot and analyse subspace portals",
+   "wiki": ""
+  },
+  {
+   "name": "Royal Palace of Princess Donut",
+   "type": "other",
+   "who": "Carl, Donut, Katia (shared)",
+   "rarity": "?",
+   "looks": "A personal space with beds, a shower, crafting rooms",
+   "does": "Rest bed gives XP and training bonus; shower boosts stats and hides you",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Royal_Palace_of_Princess_Donut"
+  },
+  {
+   "name": "Prism Industries Capacitating and Focusing Goggles",
+   "type": "headwear",
+   "who": "Donut",
+   "rarity": "? (D'nadia benefactor box)",
+   "looks": "Custom cat-sized goggles",
+   "does": "Focuses and boosts her ranged spells ?",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Prism_Industries_Capacitating_and_Focusing_Goggles"
+  },
+  {
+   "name": "Enchanted Mongoliensis Saddle",
+   "type": "pet item",
+   "who": "Mongo (Donut's Platinum Fan Box)",
+   "rarity": "?",
+   "looks": "A saddle made to fit a velociraptor",
+   "does": "Lets Donut ride Mongo",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Mongoliensis_Saddle"
+  },
+  {
+   "name": "Enchanted Shade Gnoll Riot Forces Crowd Control Shield",
+   "type": "armour",
+   "who": "Katia (Platinum Fan Box)",
+   "rarity": "?",
+   "looks": "A large riot-police shield",
+   "does": "Heavy defensive shield",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Shade_Gnoll_Riot_Forces_Crowd_Control_Shield"
+  },
+  {
+   "name": "Enchanted Shade Gnoll Riot Forces Telescoping Crowd Control Baton",
+   "type": "weapon",
+   "who": "Katia (Platinum Fan Box)",
+   "rarity": "?",
+   "looks": "An extending riot baton",
+   "does": "Melee weapon that telescopes out",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Shade_Gnoll_Riot_Forces_Telescoping_Crowd_Control_Baton"
+  },
+  {
+   "name": "Bang Bro Spell tome",
+   "type": "book",
+   "who": "Carl",
+   "rarity": "? (Bronze Boss Box)",
+   "looks": "A spellbook",
+   "does": "Lets him charge an equipped item with fire and electric damage",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Bang_Bro_Spell"
+  }
+ ],
+ "boxes": [
+  {
+   "name": "It's Not My Fault You Fish-Headed Assholes Don't Properly Program Your Quests Box",
+   "tier": "Platinum",
+   "how": "The AI's consolation after Borant's veto (Cuck Aquaman)",
+   "contents": "Coupons for a free level-3 personal space, environment upgrades, crafting tables"
+  },
+  {
+   "name": "Fan Box",
+   "tier": "Platinum",
+   "how": "Carl: They Like Me! They Really Like Me!",
+   "contents": "Prize Carousel pick: the Dungeon Anarchist's Cookbook"
+  },
+  {
+   "name": "Fan Box",
+   "tier": "Platinum",
+   "how": "Donut: They Like Me! They Really Like Me!",
+   "contents": "Enchanted Mongoliensis Saddle for Mongo"
+  },
+  {
+   "name": "Fan Box",
+   "tier": "Platinum",
+   "how": "Katia: most new followers in 30 hours",
+   "contents": "Riot forces crowd-control shield and telescoping baton"
+  },
+  {
+   "name": "Boss Box",
+   "tier": "Bronze",
+   "how": "Carl",
+   "contents": "Bang Bro spell tome"
+  },
+  {
+   "name": "Crafter's Box",
+   "tier": "Bronze",
+   "how": "Carl: Martha Stewart (first time using a crafting table)",
+   "contents": "?"
+  },
+  {
+   "name": "Engineering Box",
+   "tier": "Gold",
+   "how": "Carl: Locomotive Breath (derailing a train)",
+   "contents": "?"
+  },
+  {
+   "name": "Big Daddy Box",
+   "tier": "Platinum",
+   "how": "Three Cheers for Slaughter: killing three bosses with one attack",
+   "contents": "?"
+  },
+  {
+   "name": "Benefactor Box",
+   "tier": "Bronze",
+   "how": "Carl, from the Valtay Corporation",
+   "contents": "Neural Enhancer (spot subspace portals)"
+  },
+  {
+   "name": "Benefactor Box",
+   "tier": "?",
+   "how": "Donut, from Princess D'nadia",
+   "contents": "Custom Prism Industries Capacitating and Focusing Goggles"
+  },
+  {
+   "name": "Bounty Box",
+   "tier": "Legendary",
+   "how": "Katia: first crawler to collect a bounty",
+   "contents": "500,000 gold"
   }
  ]
 }

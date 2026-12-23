@@ -64,7 +64,53 @@
     "Epilogue"
    ],
    "firstChapter": 1,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Carl"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Carl",
+   "look": {
+    "hair": "#5a3a22",
+    "skinNote": "not described",
+    "hairNote": "brown",
+    "species": "Primal (human-like)",
+    "race": "Primal"
+   },
+   "prog": {
+    "level": "27 (24 stat points left unallocated at end of floor)",
+    "stats": "STR 23 (30 with toe ring and two +2 STR rings, 33 with gauntlet in fist mode), INT 5 (10 with boxers), CON 12 (24 with cloak, rings and boxers), DEX 10 (15 with boxers, 16 with gauntlet), CHA 25. Race Primal (-1 to all base stats), class Compensated Anarchist",
+    "spells": [
+     "Fear (class spell, 3 mana)",
+     "Heal (1)",
+     "Protective Shell (15, from BigBoi Boxers)",
+     "Wisp Armor (5 mana, temporary mind-control immunity)"
+    ],
+    "skills": [
+     "Iron Punch (10 with gauntlet, adds Breadbasket stun)",
+     "Unarmed Combat (7)",
+     "Backfire (5)",
+     "Escape Plan (5)",
+     "Find Trap (5)",
+     "Hide in Shadows (2)",
+     "Bomb Surgeon (1)",
+     "Trap Engineer (1)",
+     "Cesta Punta (3)",
+     "Alchemy (3)",
+     "Carried over from Book 1: Pugilism (10), Smush (6), Foot Soldier (6), explosives skills (7?), Regeneration (7, from shirt)"
+    ],
+    "gear": [
+     "Enchanted Nightgaunt Cloak of Stoutness (cloak over jacket)",
+     "Unenchanted leather jacket (missing right arm)",
+     "Enchanted Trollskin Shirt of Pummeling (undershirt)",
+     "Enchanted War Gauntlet of the Exalted Grull (right wrist)",
+     "Carl's Xistera (jai alai scoop on right wrist that hurls items from inventory; replaced the slingshot)",
+     "Silver Ring of +1 CON",
+     "Silver Ring of +2 CON",
+     "Two rings of +2 STR (looted from a dead crawler)",
+     "Enchanted BigBoi Boxers (upgraded once: +5 DEX, +5 INT, +3 CON and the Freeballing Benefit)",
+     "Enchanted Spiked Kneepads of the Shade Gnoll Riot Forces",
+     "Enchanted Toe Ring of the Splatter Skunk",
+     "Desperado Pass Tattoo (neck)",
+     "Goblin Pass Tattoo (left inner forearm)",
+     "Enchanted Pedicure Kit of the Sylph"
+    ]
+   }
   },
   {
    "id": "princess-donut",
@@ -101,7 +147,46 @@
     "Epilogue"
    ],
    "firstChapter": 1,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Donut"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Donut",
+   "prog": {
+    "level": "26",
+    "stats": "STR 33, INT 36 (37 with talisman), CON 4 (7 with brush buff and anklet), DEX 12 (22 with crupper, bracelet, anklet and the floor's Artist Alley Mogul bonus), CHA 96. (Wiki: stated values plus Enhanced Growth Buff calculation.) Race Cat; class Former Child Actor; Third Floor specialty Artist Alley Mogul.",
+    "spells": [
+     "Clockwork Triplicate (3; two clockwork copies of a pet or minion)",
+     "Heal (1, max)",
+     "Heal Critter (1?)",
+     "Magic Missile (9)",
+     "Puddle Jumper (3)",
+     "Second Chance (5)",
+     "Torch (10)",
+     "Minion Army tome still unread?"
+    ],
+    "skills": [
+     "Acute Ears (3)",
+     "Cat-like Reflexes",
+     "Character Actor (3; new specialty class every floor)",
+     "Cockroach (5; survives one fatal hit per fight)",
+     "Dodge (5, can train to 20)",
+     "Double Tap (+3 from anklet)",
+     "Night Vision",
+     "Scutelliphily (3; from an Earth Hobby Potion)",
+     "Slash Attack",
+     "Back Claw (4?)",
+     "Slice Attack (4?)",
+     "Light on Your Feet (7 with talisman?)",
+     "Nine Lives Benefit (halves damage from first nine physical hits each day)"
+    ],
+    "gear": [
+     "Talisman of the Slate Butterfly (on collar)",
+     "Enchanted Fae Scale Quadruped Crupper of the Fleet",
+     "Bracelet of +2 DEX (front leg)",
+     "Enchanted Anklet of the Fallen Oak (rear left ankle, hidden in fur; looted from a dead crawler)",
+     "Desperado Pass Tattoo",
+     "Enchanted Fur Brush of the Ecclesiastic",
+     "Earth Box items (Sea Breeze candle, cat tree with hammock). Lost: Enchanted Crown of the Sepsis Whore (crumbled to dust in the floor's final event). Gave Mongo the Enchanted Fang Caps of the Expectorating Tizheruk"
+    ],
+    "other": "Immune to poison and disease (class); Mordecai bound to the party as manager"
+   }
   },
   {
    "id": "mongo",
@@ -121,7 +206,20 @@
     "20"
    ],
    "firstChapter": 8,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Mongo"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Mongo",
+   "prog": {
+    "level": "12",
+    "stats": "not given",
+    "spells": [],
+    "skills": [
+     "Jump Attack (?)"
+    ],
+    "gear": [
+     "Black magical location collar (keeps his dot on the map)",
+     "Enchanted Fang Caps of the Expectorating Tizheruk (two golden fangs that spark with electricity; +50% bite damage, chance of Poisoned or Paralyzed)",
+     "Magical pet carrier (bought for 15,000 gold so he can rest at night). Appearance: about waist-high to Carl by level 10 (mastiff-sized), longer pink feathers on the arms with a line of deep red, bluish skin around the eyes"
+    ]
+   }
   },
   {
    "id": "mordecai",
@@ -143,7 +241,10 @@
     "16"
    ],
    "firstChapter": 1,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Mordecai"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Mordecai",
+   "look": {
+    "skinNote": "his look changes with each floor's form"
+   }
   },
   {
    "id": "zev",
@@ -175,7 +276,12 @@
     "Epilogue"
    ],
    "firstChapter": 1,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Odette"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Odette",
+   "look": {
+    "skin": "#6b4128",
+    "skinNote": "dark brown (her on-air look)",
+    "species": "Human (talk-show host)"
+   }
   },
   {
    "id": "tsarina-signet",
@@ -194,7 +300,12 @@
     "11"
    ],
    "firstChapter": 6,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Tsarina_Signet"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Tsarina_Signet",
+   "look": {
+    "skin": "#e4ecf6",
+    "skinNote": "white with a faint blue shimmer",
+    "species": "Half-Naiad, half-High Elf"
+   }
   },
   {
    "id": "heather-the-bear",
@@ -303,7 +414,12 @@
     "23"
    ],
    "firstChapter": 18,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Daniel_Bautista"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Daniel_Bautista",
+   "look": {
+    "species": "Tigran (tiger-like)",
+    "fur": "#e08a2a",
+    "skinNote": "orange, white and black striped fur"
+   }
   },
   {
    "id": "brandon-andrews",
@@ -318,7 +434,12 @@
     "8"
    ],
    "firstChapter": 8,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Brandon_Andrews"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Brandon_Andrews",
+   "look": {
+    "skin": "#6b4128",
+    "skinNote": "dark brown (looks a lot like his brother Chris)",
+    "species": "Human"
+   }
   },
   {
    "id": "gumgum",
@@ -512,7 +633,32 @@
     "Epilogue"
    ],
    "firstChapter": 19,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Katia_Grim"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Katia_Grim",
+   "look": {
+    "skin": "#f0d2bc",
+    "hair": "#e3c56a",
+    "eyes": "#cfd8e0",
+    "skinNote": "pale",
+    "hairNote": "blond in her first shifted form",
+    "species": "Doppelganger"
+   },
+   "prog": {
+    "level": "21 (joined at 9)",
+    "stats": "at level 9: STR 11, INT 8, CON 51 (includes a ring adding 15), DEX 30, CHA 8. End-of-book stats not given.",
+    "spells": [],
+    "skills": [
+     "Second Fuel Tank",
+     "Rush",
+     "Pathfinder",
+     "Gear Head (from an Earth Hobby Potion)"
+    ],
+    "gear": [
+     "Ring of CON+15 (Silver Ring)",
+     "Magical leather jerkin (?)",
+     "Enchanted Shade Gnoll Riot Forces Telescoping Crowd Control Baton and Crowd Control Shield (? when acquired not given)",
+     "Enchanted Auto Buckler of the Peach Pit (? owned before giving it to Carl in Book 3)"
+    ]
+   }
   },
   {
    "id": "hekla",
@@ -529,7 +675,15 @@
     "Epilogue"
    ],
    "firstChapter": 7,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Hekla"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Hekla",
+   "look": {
+    "hair": "#e6c870",
+    "eyes": "#2f5fd0",
+    "hairNote": "blonde",
+    "eyeNote": "sapphire blue",
+    "skinNote": "not described",
+    "species": "Amazonian (human)"
+   }
   },
   {
    "id": "lucia-mar",
@@ -546,7 +700,14 @@
     "21"
    ],
    "firstChapter": 7,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Lucia_Mar"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Lucia_Mar",
+   "look": {
+    "skin": "#c48c5e",
+    "hair": "#15100e",
+    "skinNote": "light-to-medium brown (from how Carl describes her)",
+    "hairNote": "black",
+    "species": "Lajabless (adult form)"
+   }
   },
   {
    "id": "florin",
@@ -562,7 +723,11 @@
     "21"
    ],
    "firstChapter": 14,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Florin"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Florin",
+   "look": {
+    "species": "Crocodilian",
+    "skinNote": "scales, colour not described"
+   }
   },
   {
    "id": "ifechi",
@@ -592,7 +757,13 @@
     "14"
    ],
    "firstChapter": 14,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Miriam_Dom"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Miriam_Dom",
+   "look": {
+    "hair": "#2a1d17",
+    "hairNote": "dark",
+    "skinNote": "not described",
+    "species": "Human"
+   }
   },
   {
    "id": "prepotente",
@@ -607,7 +778,18 @@
     "14"
    ],
    "firstChapter": 14,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Prepotente"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Prepotente",
+   "prog": {
+    "level": "27",
+    "stats": "not given",
+    "spells": [],
+    "skills": [],
+    "gear": [
+     "Full armor",
+     "Double-headed axe"
+    ],
+    "other": "Leaderboard #3, bounty 400,000"
+   }
   },
   {
    "id": "bianca",
@@ -667,7 +849,12 @@
     "19"
    ],
    "firstChapter": 19,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/D%27nadia"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/D%27nadia",
+   "look": {
+    "skin": "#8c8e96",
+    "skinNote": "grey",
+    "species": "Saccathian (squid-faced)"
+   }
   },
   {
    "id": "manasa",
@@ -742,7 +929,13 @@
     "19"
    ],
    "firstChapter": 19,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Maestro"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Maestro",
+   "look": {
+    "skin": "#4e3a30",
+    "hair": "#16120f",
+    "skinNote": "dark, with black bristles",
+    "species": "Orc (boar-like)"
+   }
   },
   {
    "id": "conrad-e",
@@ -847,6 +1040,54 @@
    "chapters": [],
    "firstChapter": null,
    "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/System_AI"
+  },
+  {
+   "id": "bea-s-mother",
+   "name": "Bea's Mother",
+   "kind": "other",
+   "species": "Human",
+   "role": "mentioned only (memory)",
+   "note": "Carl thinks back on Bea and her mother while waiting for Donut to wake up",
+   "status": "unknown",
+   "firstBook": 2,
+   "chapters": [
+    "12"
+   ],
+   "firstChapter": 12,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Bea's_Mother",
+   "added": true
+  },
+  {
+   "id": "scolopendra",
+   "name": "Scolopendra",
+   "kind": "boss",
+   "species": "?",
+   "role": "mentioned only",
+   "note": "Mordecai names her as the monster behind the multi-floor volcano storyline that the Over City is part of",
+   "status": "alive",
+   "firstBook": 2,
+   "chapters": [
+    "3"
+   ],
+   "firstChapter": 3,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Scolopendra",
+   "added": true
+  },
+  {
+   "id": "kimaris",
+   "name": "Kimaris",
+   "kind": "other",
+   "species": "?",
+   "role": "mentioned only (as a figure)",
+   "note": "Carl salvages a Kimaris figurine in a glass case from the wrecked building; the being itself does not appear",
+   "status": "unknown",
+   "firstBook": 2,
+   "chapters": [
+    "23"
+   ],
+   "firstChapter": 23,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Kimaris",
+   "added": true
   }
  ],
  "achievements": [
@@ -957,6 +1198,15 @@
    "earnedBy": "surviving Fools Who Broke the Glass participants (83 boxes); Borant vetoed them after Quan Ch opened his",
    "floor": 3,
    "note": ""
+  },
+  {
+   "name": "Cut!",
+   "unnamed": false,
+   "for": "Pulling off a convincing acting job (Donut fooling the goblin shamankas)",
+   "reward": "Not stated; it later unlocks the Former Child Actor class",
+   "earnedBy": "Donut (Book 2, ch. 1)",
+   "floor": 2,
+   "note": "added from the wiki's achievement pages"
   }
  ],
  "floorMaps": [
@@ -1031,6 +1281,154 @@
      "desc": "The stairs to Floor 4 appear where the circus stood once its quest is resolved"
     }
    ]
+  }
+ ],
+ "gear": [
+  {
+   "name": "Carl's Xistera",
+   "type": "weapon",
+   "who": "Carl (right wrist and forearm)",
+   "rarity": "? (Gold Fan Box)",
+   "looks": "A curved wicker-style jai alai scoop strapped along the forearm that folds into a bracer",
+   "does": "Hurls items, including bombs, straight out of his inventory at speed",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Xistera"
+  },
+  {
+   "name": "Earth Hobby Potion",
+   "type": "potion",
+   "who": "Carl",
+   "rarity": "? (Silver Earth Box)",
+   "looks": "A potion bottle",
+   "does": "Gives the Cesta Punta (jai alai) skill",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Earth_Hobby_Potion"
+  },
+  {
+   "name": "Scroll of Upgrade",
+   "type": "scroll",
+   "who": "Carl",
+   "rarity": "? (Platinum Quest Box)",
+   "looks": "A magic scroll",
+   "does": "Upgraded his BigBoi Boxers (+5 DEX, +5 INT, +3 CON and the Freeballing benefit)",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Scroll_of_Upgrade"
+  },
+  {
+   "name": "Two rings of +2 STR",
+   "type": "ring",
+   "who": "Carl",
+   "rarity": "common ?",
+   "looks": "Plain rings looted from a dead crawler named Nica",
+   "does": "+2 strength each",
+   "wiki": ""
+  },
+  {
+   "name": "Tome of Wisp Armor",
+   "type": "book",
+   "who": "Carl",
+   "rarity": "?",
+   "looks": "A spellbook (from the Hoarder fight, read on Floor 3)",
+   "does": "Teaches Wisp Armor, a shield that blocks mind control",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Wisp_Armor_Spell"
+  },
+  {
+   "name": "Sheol Glass Reaper Case",
+   "type": "other",
+   "who": "Carl",
+   "rarity": "?",
+   "looks": "A glass display case",
+   "does": "Used to seal the overloaded soul crystal from Remex before the blast",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Sheol_Glass_Reaper_Case"
+  },
+  {
+   "name": "Hobgoblin explosives / dynamite",
+   "type": "bomb",
+   "who": "Carl",
+   "rarity": "?",
+   "looks": "Sticks of dynamite and hobgoblin bombs",
+   "does": "Used to blow up Miss Quill and the guard depot",
+   "wiki": ""
+  },
+  {
+   "name": "Enchanted Anklet of the Fallen Oak",
+   "type": "trinket",
+   "who": "Donut",
+   "rarity": "?",
+   "looks": "A leg anklet",
+   "does": "Looted from a dead crawler; its look sends elves into a frenzy",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Anklet_of_the_Fallen_Oak"
+  },
+  {
+   "name": "Meat Hooks scroll",
+   "type": "scroll",
+   "who": "Donut",
+   "rarity": "?",
+   "looks": "A magic scroll",
+   "does": "Makes a creature follow the reader; saved and used on Floor 5",
+   "wiki": ""
+  },
+  {
+   "name": "Enchanted Crown of the Sepsis Whore (destroyed)",
+   "type": "headwear",
+   "who": "Donut",
+   "rarity": "?",
+   "looks": "The crown crumbles to dust",
+   "does": "Destroyed by the magical shockwaves at the end of the floor",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Crown_of_the_Sepsis_Whore"
+  }
+ ],
+ "boxes": [
+  {
+   "name": "Earth Box",
+   "tier": "Silver",
+   "how": "Carl: choosing an Earth class (Compensated Anarchist)",
+   "contents": "Earth Hobby Potion (Cesta Punta skill)"
+  },
+  {
+   "name": "Lucky Bastard Box",
+   "tier": "Platinum",
+   "how": "Lazarus: hit by a spell above level 15",
+   "contents": "?"
+  },
+  {
+   "name": "Fan Box",
+   "tier": "Gold",
+   "how": "Carl and Donut: One Quadrillion! (first ten to a quadrillion views)",
+   "contents": "Carl: xistera; Donut: framed picture of Beatrice and Brad"
+  },
+  {
+   "name": "Quest Box",
+   "tier": "Gold",
+   "how": "Johnny Quest: finishing a quest",
+   "contents": "?"
+  },
+  {
+   "name": "Quest Box",
+   "tier": "Gold upgraded to Platinum",
+   "how": "Hadji: finishing a quest in an unusual way",
+   "contents": "Scroll of Upgrade (used on Carl's BigBoi Boxers)"
+  },
+  {
+   "name": "Quest Box",
+   "tier": "Silver",
+   "how": "CockBlock: stopping another crawler's quest",
+   "contents": "?"
+  },
+  {
+   "name": "Assassin's Box",
+   "tier": "Bronze",
+   "how": "Assassin!: killing a ranking NPC (Miss Quill)",
+   "contents": "?"
+  },
+  {
+   "name": "Tyrant Box",
+   "tier": "Platinum",
+   "how": "Ultimate Extreme Power: becoming a town magistrate",
+   "contents": "10,000 gold and the Enchanted Necklace of Haute Bourgeoisie (opened on Floor 4, Book 3)"
+  },
+  {
+   "name": "Quest Box",
+   "tier": "Platinum upgraded twice to Celestial",
+   "how": "Bandit: finishing the Remex quest in a unique way (83 boxes)",
+   "contents": "Vetoed by Borant; only Quan Ch, who had already opened his, kept the prize"
   }
  ]
 }

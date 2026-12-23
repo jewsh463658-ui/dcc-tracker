@@ -13,9 +13,11 @@
     "The Second Floor (Tutorial)"
    ],
    "counts": {
-    "characters": 37,
+    "characters": 39,
     "achievements": 57,
-    "rooms": 17
+    "rooms": 17,
+    "gear": 16,
+    "boxes": 10
    }
   },
   {
@@ -29,9 +31,11 @@
     "The Over City"
    ],
    "counts": {
-    "characters": 49,
-    "achievements": 12,
-    "rooms": 12
+    "characters": 52,
+    "achievements": 13,
+    "rooms": 12,
+    "gear": 10,
+    "boxes": 9
    }
   },
   {
@@ -45,9 +49,11 @@
     "The Iron Tangle"
    ],
    "counts": {
-    "characters": 50,
-    "achievements": 16,
-    "rooms": 12
+    "characters": 54,
+    "achievements": 17,
+    "rooms": 12,
+    "gear": 12,
+    "boxes": 11
    }
   },
   {
@@ -61,9 +67,11 @@
     "The Bubbles"
    ],
    "counts": {
-    "characters": 52,
-    "achievements": 15,
-    "rooms": 10
+    "characters": 63,
+    "achievements": 21,
+    "rooms": 10,
+    "gear": 16,
+    "boxes": 18
    }
   },
   {
@@ -79,9 +87,11 @@
     "The Great Race"
    ],
    "counts": {
-    "characters": 59,
+    "characters": 66,
     "achievements": 19,
-    "rooms": 15
+    "rooms": 15,
+    "gear": 12,
+    "boxes": 16
    }
   },
   {
@@ -95,9 +105,11 @@
     "Ghosts of Earth"
    ],
    "counts": {
-    "characters": 70,
-    "achievements": 33,
-    "rooms": 10
+    "characters": 79,
+    "achievements": 34,
+    "rooms": 10,
+    "gear": 12,
+    "boxes": 15
    }
   },
   {
@@ -111,9 +123,11 @@
     "Faction Wars"
    ],
    "counts": {
-    "characters": 64,
-    "achievements": 2,
-    "rooms": 10
+    "characters": 96,
+    "achievements": 11,
+    "rooms": 10,
+    "gear": 11,
+    "boxes": 10
    }
   },
   {
@@ -129,9 +143,11 @@
     "A Parade of Horribles"
    ],
    "counts": {
-    "characters": 70,
-    "achievements": 6,
-    "rooms": 15
+    "characters": 104,
+    "achievements": 9,
+    "rooms": 15,
+    "gear": 11,
+    "boxes": 6
    }
   }
  ]

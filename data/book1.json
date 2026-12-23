@@ -87,7 +87,52 @@
     "Epilogue"
    ],
    "firstChapter": 1,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Carl"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Carl",
+   "look": {
+    "hair": "#5a3a22",
+    "skinNote": "not described",
+    "hairNote": "brown"
+   },
+   "prog": {
+    "level": "13",
+    "stats": "STR 6 (9 with toe ring, 12 with gauntlet in fist mode), INT 3, CON 5 (14 with cloak, two silver rings and BigBoi Boxers), DEX 5 (6 with gauntlet), CHA 4",
+    "spells": [
+     "Heal (1)",
+     "Protective Shell (15, item spell from the BigBoi Boxers, 30-hour cooldown)"
+    ],
+    "skills": [
+     "Pugilism (10)",
+     "Smush (6, 9 with pedicure kit)",
+     "Unarmed Combat (6)",
+     "Foot Soldier (6)",
+     "Iron Punch (5, 7 with gauntlet)",
+     "Powerful Strike (?)",
+     "Aiming (4)",
+     "Slingshot (3)",
+     "Regeneration (7, from shirt)",
+     "Dangerous Explosives Handling (7)",
+     "Explosives Handling (7)",
+     "Goblin Explosives (7)",
+     "IED (7)",
+     "Incendiary Device Handling (5)",
+     "Determine Value (3)"
+    ],
+    "gear": [
+     "Enchanted Nightgaunt Cloak of Stoutness (cloak worn over his jacket; anti-piercing, ice and poison resistance)",
+     "Unenchanted leather jacket (missing its right arm)",
+     "Enchanted Trollskin Shirt of Pummeling (undershirt; blocks melee debuffs, regeneration)",
+     "Enchanted War Gauntlet of the Exalted Grull (right-wrist gauntlet, stun chance)",
+     "Silver Ring of +1 CON",
+     "Silver Ring of +2 CON",
+     "Enchanted BigBoi Boxers (boss-box boxers, +2 CON and Protective Shell; replaced his worn-out boxers on Floor 2)",
+     "Enchanted Spiked Kneepads of the Shade Gnoll Riot Forces (damage-reflect kneepads)",
+     "Enchanted Toe Ring of the Splatter Skunk (right index toe, STR and Powerful Strike)",
+     "Desperado Pass Tattoo (neck, club access)",
+     "Goblin Pass Tattoo (left inner forearm, goblin passage)",
+     "Slingshot (weak ranged weapon)",
+     "Enchanted Pedicure Kit of the Sylph (nightly foot buffs for barefoot fighting). Lost: Goblin Copper Chopper (vehicle, destroyed on Floor 2)"
+    ]
+   }
   },
   {
    "id": "princess-donut",
@@ -149,7 +194,33 @@
     "Epilogue"
    ],
    "firstChapter": 1,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Donut"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Donut",
+   "prog": {
+    "level": "13",
+    "stats": "STR 23, INT 23 (29 with crown and talisman), CON 2 (4 with nightly fur-brush buff), DEX 8 (12 with crupper and bracelet), CHA 49. (Wiki: bold values stated in text, others calculated from the Enhanced Growth Buff, +1 STR, +1 INT, +2 CHA per level.)",
+    "spells": [
+     "Magic Missile (8)",
+     "Puddle Jumper (1?)",
+     "Second Chance (5; raises a dead monster to fight for the party)",
+     "Torch (1?)",
+     "Also holds the unread Minion Army tome and an unread Heal Critter spellbook"
+    ],
+    "skills": [
+     "Back Claw (4)",
+     "Dodge (4)",
+     "Slice Attack (4)",
+     "Light on Your Feet (3, 7 with talisman)",
+     "Good First Impression (+5 from crown)"
+    ],
+    "gear": [
+     "Enchanted Crown of the Sepsis Whore (crown; Sepsis chance on attacks, puts her in the Blood Sultanate line of succession)",
+     "Talisman of the Slate Butterfly (charm on her collar; INT bonus, fairies not hostile)",
+     "Enchanted Fae Scale Quadruped Crupper of the Fleet (scale crupper over her hindquarters, +DEX)",
+     "Bracelet of +2 DEX (front leg)",
+     "Desperado Pass Tattoo (glows gold through the fur on her right shoulder blade)",
+     "Enchanted Fur Brush of the Ecclesiastic (nightly brushing gives +2 CON). Pet: Mongo (her \"Royal Steed\")"
+    ]
+   }
   },
   {
    "id": "mordecai",
@@ -171,7 +242,10 @@
     "36"
    ],
    "firstChapter": 2,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Mordecai"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Mordecai",
+   "look": {
+    "skinNote": "his look changes with each floor's form"
+   }
   },
   {
    "id": "mongo",
@@ -188,7 +262,14 @@
     "Epilogue"
    ],
    "firstChapter": 46,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Mongo"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Mongo",
+   "prog": {
+    "level": "1 (gains no XP until he bonds with Donut at the end of the Second Floor)",
+    "stats": "not given",
+    "spells": [],
+    "skills": [],
+    "gear": []
+   }
   },
   {
    "id": "zev",
@@ -221,7 +302,13 @@
     "28"
    ],
    "firstChapter": 27,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Lexis"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Lexis",
+   "look": {
+    "hair": "#e3c56a",
+    "hairNote": "blonde, worn in a bun",
+    "skinNote": "not described",
+    "species": "Human (staff)"
+   }
   },
   {
    "id": "odette",
@@ -238,7 +325,12 @@
     "Epilogue"
    ],
    "firstChapter": 28,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Odette"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Odette",
+   "look": {
+    "skin": "#6b4128",
+    "skinNote": "dark brown (her on-air look)",
+    "species": "Human (talk-show host)"
+   }
   },
   {
    "id": "tally",
@@ -285,7 +377,13 @@
     "20"
    ],
    "firstChapter": 13,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Frank_Q"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Frank_Q",
+   "look": {
+    "skin": "#f0d2bc",
+    "skinNote": "light",
+    "hair": null,
+    "hairNote": "looks bald under a beanie"
+   }
   },
   {
    "id": "maggie-my",
@@ -301,7 +399,14 @@
     "43"
    ],
    "firstChapter": 20,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Maggie_My"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Maggie_My",
+   "look": {
+    "skin": "#f0d2bc",
+    "hair": "#6a4326",
+    "skinNote": "light",
+    "hairNote": "brown, cropped close",
+    "species": "Human"
+   }
   },
   {
    "id": "yvette",
@@ -378,7 +483,13 @@
     "14"
    ],
    "firstChapter": 14,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Lucia_Mar"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Lucia_Mar",
+   "look": {
+    "skin": "#c48c5e",
+    "hair": "#15100e",
+    "skinNote": "light-to-medium brown (from how Carl describes her)",
+    "hairNote": "black"
+   }
   },
   {
    "id": "hekla",
@@ -393,7 +504,14 @@
     "20"
    ],
    "firstChapter": 20,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Hekla"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Hekla",
+   "look": {
+    "hair": "#e6c870",
+    "eyes": "#2f5fd0",
+    "hairNote": "blonde",
+    "eyeNote": "sapphire blue",
+    "skinNote": "not described"
+   }
   },
   {
    "id": "brandon-andrews",
@@ -412,7 +530,12 @@
     "38"
    ],
    "firstChapter": 21,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Brandon_Andrews"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Brandon_Andrews",
+   "look": {
+    "skin": "#6b4128",
+    "skinNote": "dark brown (looks a lot like his brother Chris)",
+    "species": "Human"
+   }
   },
   {
    "id": "chris-andrews",
@@ -430,7 +553,11 @@
     "38"
    ],
    "firstChapter": 21,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Chris_Andrews"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Chris_Andrews",
+   "look": {
+    "skin": "#6b4128",
+    "skinNote": "dark brown (a Black man while human)"
+   }
   },
   {
    "id": "imani",
@@ -448,7 +575,24 @@
     "38"
    ],
    "firstChapter": 22,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Imani"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Imani",
+   "look": {
+    "skinNote": "not described"
+   },
+   "prog": {
+    "level": "11",
+    "stats": "not given",
+    "spells": [],
+    "skills": [],
+    "gear": [
+     "Longsword",
+     "Enchanted cloak",
+     "Medical scrubs",
+     "Unspecified strength-boosting gear",
+     "Pig harness (Floor 2)",
+     "Scroll of Yog's Special Chain (used to chain wheelchair carts into a train, later a bola). Tags: 12 player-killer skulls, Bronze Star, Silver Star"
+    ]
+   }
   },
   {
    "id": "yolanda-martinez",
@@ -499,7 +643,22 @@
     "38"
    ],
    "firstChapter": 31,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Elle_McGibbons"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Elle_McGibbons",
+   "look": {
+    "hair": "#f2f2f2",
+    "hairNote": "white",
+    "skinNote": "not described"
+   },
+   "prog": {
+    "level": "1? (began as a level-one Human; no later level given)",
+    "stats": "not given",
+    "spells": [],
+    "skills": [],
+    "gear": [
+     "Wheelchair",
+     "Meadow Lark anti-slip socks (? first noted in Book 3)"
+    ]
+   }
   },
   {
    "id": "jack",
@@ -561,7 +720,13 @@
     "43"
    ],
    "firstChapter": 42,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Maestro"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Maestro",
+   "look": {
+    "skin": "#4e3a30",
+    "hair": "#16120f",
+    "skinNote": "dark, with black bristles",
+    "species": "Orc (boar-like)"
+   }
   },
   {
    "id": "li-jun",
@@ -591,7 +756,12 @@
     "42"
    ],
    "firstChapter": 42,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Li_Na"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Li_Na",
+   "look": {
+    "hair": "#141018",
+    "hairNote": "black",
+    "skinNote": "not described"
+   }
   },
   {
    "id": "zhang",
@@ -606,7 +776,12 @@
     "42"
    ],
    "firstChapter": 42,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Zhang"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Zhang",
+   "look": {
+    "hair": null,
+    "hairNote": "bald",
+    "skinNote": "not described"
+   }
   },
   {
    "id": "hoarder",
@@ -719,6 +894,38 @@
    ],
    "firstChapter": 1,
    "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/System_AI"
+  },
+  {
+   "id": "ferdinand",
+   "name": "Ferdinand",
+   "kind": "pet",
+   "species": "? (animal Bea owned; later books suggest a cat)",
+   "role": "mentioned only",
+   "note": "Donut says she loves Carl almost as much as Bea and Ferdinand, so he is someone from her life before the dungeon",
+   "status": "unknown",
+   "firstBook": 1,
+   "chapters": [
+    "34"
+   ],
+   "firstChapter": 34,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Ferdinand",
+   "added": true
+  },
+  {
+   "id": "angel",
+   "name": "Angel",
+   "kind": "pet",
+   "species": "Dog (cocker spaniel)",
+   "role": "mentioned only",
+   "note": "The wiki ties Carl and Donut's grumbling about cocker spaniels to this dog; who owns it is unclear from the summary",
+   "status": "unknown",
+   "firstBook": 1,
+   "chapters": [
+    "13"
+   ],
+   "firstChapter": 13,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Angel",
+   "added": true
   }
  ],
  "achievements": [
@@ -1345,6 +1552,214 @@
      "desc": "Beyond Ralph's arena, ten caged creatures; Donut picks the egg that hatches into Mongo"
     }
    ]
+  }
+ ],
+ "gear": [
+  {
+   "name": "Enhanced Pet Biscuit",
+   "type": "pet item",
+   "who": "Donut (from Carl's Legendary Pet Box)",
+   "rarity": "legendary box ?",
+   "looks": "A small dog-biscuit-style treat",
+   "does": "Turned Donut into a talking, thinking crawler with a growth buff",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Enhanced_Pet_Biscuit"
+  },
+  {
+   "name": "Enchanted Crown of the Sepsis Whore",
+   "type": "headwear",
+   "who": "Donut",
+   "rarity": "? (from a Legendary Quadruped Box)",
+   "looks": "An ominous royal crown sized for a cat ?",
+   "does": "Puts her in the Blood Sultanate's line of succession; carries a hidden curse",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Crown_of_the_Sepsis_Whore"
+  },
+  {
+   "name": "Enchanted Trollskin Shirt of Pummeling",
+   "type": "armour",
+   "who": "Carl",
+   "rarity": "?",
+   "looks": "A tough undershirt made of greenish-grey troll hide ?, worn under his leather jacket",
+   "does": "Gives Regeneration 7 and blocks melee debuffs such as stun, knockback and disarm",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Trollskin_Shirt_of_Pummeling"
+  },
+  {
+   "name": "Enchanted Nightgaunt Cloak of Stoutness",
+   "type": "armour",
+   "who": "Carl",
+   "rarity": "?",
+   "looks": "A dark cloak worn over the jacket",
+   "does": "+4 constitution, resists ice and poison, adds piercing resistance to all his armour",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Nightgaunt_Cloak_of_Stoutness"
+  },
+  {
+   "name": "Enchanted Toe Ring of the Splatter Skunk",
+   "type": "ring",
+   "who": "Carl (right index toe)",
+   "rarity": "?",
+   "looks": "A small ring on a bare toe",
+   "does": "+3 strength and a boost to bare-handed power strikes",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Toe_Ring_of_the_Splatter_Skunk"
+  },
+  {
+   "name": "Enchanted Spiked Kneepads of the Shade Gnoll Riot Forces",
+   "type": "armour",
+   "who": "Carl",
+   "rarity": "? (Hoarder boss reward)",
+   "looks": "Black riot-police style kneepads studded with spikes",
+   "does": "Reflects 10% of damage and shrugs off momentum attacks",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Spiked_Kneepads_of_the_Shade_Gnoll_Riot_Forces"
+  },
+  {
+   "name": "Enchanted War Gauntlet of the Exalted Grull",
+   "type": "gauntlets",
+   "who": "Carl (right wrist)",
+   "rarity": "? (Juicer reward)",
+   "looks": "A plain wrist bracer that snaps out into a spiked metal fist when he clenches",
+   "does": "Adds strength and dexterity to punches with a small stun chance",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_War_Gauntlet_of_the_Exalted_Grull"
+  },
+  {
+   "name": "Goblin Pass Tattoo",
+   "type": "trinket",
+   "who": "Carl (left inner forearm); Donut too ?",
+   "rarity": "?",
+   "looks": "An inked tattoo on the inside of the forearm",
+   "does": "Goblins leave him alone and let him through their land; fairy-type foes hit harder",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Goblin_Pass_Tattoo"
+  },
+  {
+   "name": "Desperado Pass Tattoo",
+   "type": "trinket",
+   "who": "Carl (neck), Donut (gold splotch on right shoulder blade)",
+   "rarity": "?",
+   "looks": "A tattoo; on Donut a gold-coloured patch glowing through her fur",
+   "does": "Grants entry to the Desperado Club",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Desperado_Pass_Tattoo"
+  },
+  {
+   "name": "Goblin Copper Chopper",
+   "type": "vehicle",
+   "who": "Carl",
+   "rarity": "?",
+   "looks": "A scrappy copper goblin-built motorbike",
+   "does": "Rideable chopper, traded from goblins Rory and Lorelai for llama meth",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Goblin_Copper_Chopper"
+  },
+  {
+   "name": "Enchanted Shuriken of Bloodlust",
+   "type": "weapon",
+   "who": "Carl (x100)",
+   "rarity": "?",
+   "looks": "A stack of throwing stars",
+   "does": "Thrown weapons from the Juicer reward",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Shuriken_of_Bloodlust"
+  },
+  {
+   "name": "Enchanted Pedicure Kit of the Sylph",
+   "type": "trinket",
+   "who": "Carl",
+   "rarity": "?",
+   "looks": "A manicure-style kit; leaves his bare feet shiny and glittery",
+   "does": "Stronger, unbreakable bare feet and a 5-second warning before stepped-on traps fire",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Pedicure_Kit_of_the_Sylph"
+  },
+  {
+   "name": "Enchanted BigBoi Boxers",
+   "type": "armour",
+   "who": "Carl",
+   "rarity": "?",
+   "looks": "White boxer shorts covered in small red hearts ?",
+   "does": "Grants the Protective Shell spell (level 15, 30-hour cooldown); later upgraded with stat bonuses",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_BigBoi_Boxers"
+  },
+  {
+   "name": "Carl's Jug O'Boom",
+   "type": "bomb",
+   "who": "Carl",
+   "rarity": "crafted",
+   "looks": "A jug packed with explosive and a fuse",
+   "does": "His signature homemade bomb, first built on Floor 2",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Carl's_Jug_O'Boom"
+  },
+  {
+   "name": "Slingshot",
+   "type": "weapon",
+   "who": "Carl",
+   "rarity": "common ?",
+   "looks": "A simple slingshot",
+   "does": "Lets him fling bombs and junk at range on Floor 2",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Slingshot"
+  },
+  {
+   "name": "Silver Ring (+1 CON, +2 CON)",
+   "type": "ring",
+   "who": "Carl",
+   "rarity": "common ?",
+   "looks": "Plain silver bands",
+   "does": "Small constitution boosts",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Silver_Ring"
+  }
+ ],
+ "boxes": [
+  {
+   "name": "Pet Box",
+   "tier": "Legendary",
+   "how": "Carl: Trailblazing Crazy Cat Lady (first crawler to enter with a cat)",
+   "contents": "Enhanced Pet Biscuit (Donut ate it)"
+  },
+  {
+   "name": "Pet Box",
+   "tier": "Bronze",
+   "how": "Carl, opened in the tutorial guild ?",
+   "contents": "? (the wiki uses it as the size example)"
+  },
+  {
+   "name": "Quadruped Box",
+   "tier": "Legendary",
+   "how": "Donut: first cat to enter the dungeon",
+   "contents": "Enchanted Crown of the Sepsis Whore"
+  },
+  {
+   "name": "Goblin Box",
+   "tier": "Silver",
+   "how": "? (Floor 1, goblins)",
+   "contents": "?"
+  },
+  {
+   "name": "Adventurer Box",
+   "tier": "Bronze?",
+   "how": "First-floor achievements ?",
+   "contents": "Starter gear such as fingerless gloves, Toad Cudgel, fireplace poker ?"
+  },
+  {
+   "name": "Beguiler Box",
+   "tier": "Silver",
+   "how": "Donut: charming goblin NPCs",
+   "contents": "Minion Army spell tome"
+  },
+  {
+   "name": "Asshole's Box",
+   "tier": "Bronze",
+   "how": "Carl and Donut: killing an infant (goblin workshop blast)",
+   "contents": "?"
+  },
+  {
+   "name": "Asshole's Box",
+   "tier": "Gold",
+   "how": "Carl and Donut: killing more than 20 non-combatants in one attack",
+   "contents": "?"
+  },
+  {
+   "name": "Boss Box",
+   "tier": "Bronze?",
+   "how": "Hoarder (neighbourhood boss)",
+   "contents": "Enchanted Spiked Kneepads of the Shade Gnoll Riot Forces, Tome of Wisp Armor ?"
+  },
+  {
+   "name": "Boss Box",
+   "tier": "?",
+   "how": "Juicer",
+   "contents": "Enchanted War Gauntlet of the Exalted Grull, Enchanted Shuriken of Bloodlust (x100) ?"
   }
  ]
 }

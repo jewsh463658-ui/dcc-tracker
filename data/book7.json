@@ -108,7 +108,71 @@
     "Epilogue"
    ],
    "firstChapter": 0,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Carl"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Carl",
+   "look": {
+    "hair": "#5a3a22",
+    "skinNote": "not described",
+    "hairNote": "brown",
+    "species": "Primal (human-like)",
+    "race": "Primal"
+   },
+   "prog": {
+    "level": "81",
+    "stats": "not given (Book 7 states no stat totals). Gear changes: Reaper Spider Minion Patch +5% DEX; Hairbrush of the Beefmaster +25% CON for 30 hours after brushing.",
+    "spells": [
+     "Entourage (10, from the hairbrush; illusory copies of party members)",
+     "Run, Little Günter, Run (5, Special Edition spellbook; a summoned helper that carries a stored attack to a target)",
+     "Plus earlier: Black Nimbus",
+     "Self-Immolation (10)",
+     "Bang Bro",
+     "Fear",
+     "Heal (1)",
+     "Ping",
+     "Protective Shell (15)",
+     "Tripper (15)",
+     "Wisp Armor"
+    ],
+    "skills": [
+     "Gloom Wraith Phase (13; ghostly lunge through weapons and obstacles)",
+     "Physical Balance (5, from toe ring)",
+     "Extra Steady Balance",
+     "Walk on Air (from Li Jun's eye)",
+     "Profane Iron (13, via Li Na's blood tattoo; chains burst from his body once a day)",
+     "Earlier skills carry over"
+    ],
+    "gear": [
+     "Drakea's Enchanted Kerchief of Disorder",
+     "Enchanted Nightgaunt Cloak of Stoutness",
+     "Enchanted Necklace of Haute Bourgeoisie",
+     "Enchanted Anarchist's Battle Rattle with Earth, Skyfowl, Bomb, Midnight Epicure, Peace, Book Burner and Reaper Spider Minion patches plus The Scavenger's Daughter back patch",
+     "Enchanted Nipple Ring of the Defiler",
+     "Enchanted Trollskin Shirt of Pummeling",
+     "Enchanted War Gauntlet of the Exalted Grull",
+     "Carl's Xistera",
+     "Enchanted Right Back Atcha Personal Shield",
+     "Silver Rings (+1 CON, +2 CON)",
+     "Two rings of +2 STR",
+     "Rockard's Ring of Sniping",
+     "Night Wyrm's Ring of Divine Suffering",
+     "Pauper's Ring of the Steadfast Emberus",
+     "Enchanted BigBoi Boxers",
+     "Enchanted Spiked Kneepads",
+     "Enchanted Toe Rings of the Splatter Skunk, the Leprous Bandit and the Well-Balanced (new; stores an auto-trigger healing potion, mind-control protection)",
+     "Tattoos: previous seven plus Dragon Chain Tattoo (right forearm, Katia's work, carries Profane Iron)",
+     "Enchanted Hairbrush of the Beefmaster (celestial hairbrush; needs long hair)",
+     "1965 Harley-Davidson Panhead",
+     "Father's 9mm Glock",
+     "Centipede cabinet",
+     "Enchanted Prison Tattoo Kit",
+     "Doctor Ratchet's Automaton Build-It Kit",
+     "Book of Lore -- Commonwealth of the Bahamas",
+     "Enchanted Pedicure Kit",
+     "Dungeon Anarchist's Cookbook",
+     "Enchanted Handcuffs",
+     "Ring of Water Breathing",
+     "Personal-space workshops. (Loita's rebreather no longer listed.)"
+    ]
+   }
   },
   {
    "id": "donut",
@@ -164,7 +228,62 @@
     "Epilogue"
    ],
    "firstChapter": 1,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Donut"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Donut",
+   "prog": {
+    "level": "135",
+    "stats": "STR 100+, INT 100+, CHA 200+ base (\"way above 300\" boosted), CON 193 (the Cloak of the Benevolent Champion raised her lowest base stat, CON, to match a faked CHA of 193), DEX 22 base (41+ with gear, plus an unstated Deathbed Hellcat bonus). Ninth Floor specialty: Deathbed Hellcat (sniper; quadrupled spell range, invisibility at will). New class: Oak Fell; title Champion of Nekhebit. Stat benefits: Brain Trust (INT over 100: spells act one level higher), Wholesale Discount (CHA over 200), Muscle Mommy (STR over 100: 25% of her STR added to Mongo's).",
+    "spells": [
+     "War Crime (10; once-per-floor Atrocity spell that merges two spells)",
+     "Bijanbi (deity spell inked into her flank tattoo; drags enemies to her)",
+     "Astral Paw (8+)",
+     "Flak (anti-projectile)",
+     "Shield",
+     "Sentry (war protection)",
+     "You're Not Done Yet (corpse-raising cousin of Second Chance)",
+     "Rolling Battle Formation (Atrocity spell)",
+     "Magic Missile (15)",
+     "Bad Attitude (15)",
+     "Heal Critter (15)",
+     "Puddle Jumper (15)",
+     "Wall of Fire (15)",
+     "Laundry Day (15, max)",
+     "Torch (14?)",
+     "Diva songs and Psychic spells mostly kept"
+    ],
+    "skills": [
+     "Dodge (15)",
+     "Claw (nearly 15; possibly Back Claw or Slice Attack)",
+     "Find Weakened (5, from cloak; main page lists 10)",
+     "Hover (10, now held by the new tiara)",
+     "Love Vampire (6+; Mordecai rates it stronger than most gods')",
+     "Monologue (more XP the more scared her enemies are)",
+     "Perfect Night Vision (from tiara)",
+     "Litterbox Navigation (6)",
+     "Character Actor (?)"
+    ],
+    "gear": [
+     "Tiara of a Thousand Lights (star-bright tiara from sponsor Long Haul; +10 CHA, stores up to 99 permanent buffs drained from enchanted hats)",
+     "Prism Industries goggles",
+     "Talisman of the Slate Butterfly",
+     "Collar Charm of the Effete Bourgeoisie",
+     "Bull Rush shield pin",
+     "Cloak of the Benevolent Champion (Celestial cloak with cerulean lining, worn like a shawl; raises her lowest stat and trains skills)",
+     "Deathbed Hellcat ghillie suit (camouflage suit over crupper and cloak; she calls it a \"ghoulie suit\")",
+     "\"the scorpion's bite\" quadruped weapon mount on her back carrying Katia's Enchanted Repeating Crossbow of the Scavenger Mother of Mothers (bigger than she is)",
+     "Constitution nipple ring",
+     "Fire Demon's Hand Maiden nipple ring",
+     "Fae Scale Crupper",
+     "Enchanted Spiked Knee Pads of the Munificent Goddess Kina (Katia's celestial kneepads; main page says later given to Penelope)",
+     "Raggle Rouser and Ab-solar bracelets",
+     "+2 DEX bracelet",
+     "Anklet of the Fallen Oak",
+     "Desperado Pass Tattoo",
+     "Toraline-ink spell tattoo on her shaved right flank",
+     "Mongoliensis Saddle (on Mongo)",
+     "Inventory: A Banquet Fit for a Princess (book of spells and kind words painted by departing crawlers), drained Dragonfly Tiara, Tiara of Mana Genita, red and purple charge pillows, drained hat collection, unenchanted tartan kilt, Bard's Golden Throat mic, white sailor hat, upgraded Fur Brush, train engineer's hats, Town Upgrade coupon"
+    ],
+    "other": "Party leader again after the third Atrocity; Co-Warlord then Champion of the Princess Posse"
+   }
   },
   {
    "id": "katia-grim",
@@ -196,7 +315,36 @@
     "86"
    ],
    "firstChapter": 4,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Katia_Grim"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Katia_Grim",
+   "look": {
+    "skin": "#f0d2bc",
+    "hair": "#8a3fc8",
+    "eyes": "#cfd8e0",
+    "skinNote": "pale",
+    "hairNote": "purple from Book 3 on",
+    "species": "Doppelganger"
+   },
+   "prog": {
+    "level": "? (not given)",
+    "stats": "gained 20 INT by eating magical items with the knee pads",
+    "spells": [
+     "Hanzo",
+     "I Need My Personal Space"
+    ],
+    "skills": [
+     "Swim, Iron Stomach, Eater of the Dead (from the Kina knee pads while worn)"
+    ],
+    "gear": [
+     "Enchanted Spiked Knee Pads of the Munificent Goddess Kina (celestial knee pads; later given to Donut)",
+     "Wrestling Belt of the Great Gorgo (? when acquired)",
+     "Helmet, shoulder pads and greaves looted from an assassin (? when)",
+     "Knit beanie (given to Carl, ? when)",
+     "Adjustable mass-storage backpack (?)",
+     "Bolt of Ophiotaurus",
+     "Left Fang. Gave her crossbow and knee pads to Donut. Ate the Orchid of Eileithyia and chose the pregnancy boon"
+    ],
+    "other": "General of the Princess Posse; pregnant (Louis is the father); declared ineligible and removed from the dungeon at the end of the book"
+   }
   },
   {
    "id": "mordecai",
@@ -215,7 +363,11 @@
     "84"
    ],
    "firstChapter": 2,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Mordecai"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Mordecai",
+   "look": {
+    "skinNote": "golden feathers in his Skyfowl form",
+    "fur": "#d9a63a"
+   }
   },
   {
    "id": "mongo",
@@ -232,7 +384,21 @@
     "72"
    ],
    "firstChapter": 13,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Mongo"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Mongo",
+   "prog": {
+    "level": "? (not given)",
+    "stats": "not given; Donut's Muscle Mommy benefit adds 25% of her STR to his",
+    "spells": [],
+    "skills": [
+     "Earthquake",
+     "Jump Attack"
+    ],
+    "gear": [
+     "Enchanted Mongoliensis Saddle",
+     "Teeth caps",
+     "Location collar. Burns healed and wing regrown at the start of the book (some scarring may remain). New companion: Rend (Carl's baby Tummy Acher pet) often rides on his back. Became father of two Ursensus with Kiwi"
+    ]
+   }
   },
   {
    "id": "rend-sir-rendlegore",
@@ -281,7 +447,31 @@
     "84"
    ],
    "firstChapter": 4,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Louis"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Louis",
+   "look": {
+    "hair": null,
+    "hairNote": "balding",
+    "skinNote": "not described",
+    "species": "Human"
+   },
+   "prog": {
+    "level": "? (not given)",
+    "stats": "",
+    "spells": [
+     "Cloud of Exhaust"
+    ],
+    "skills": [
+     "Tent the House",
+     "Protect Aircraft shield (kept from flying the Twister)"
+    ],
+    "gear": [
+     "Leather jacket",
+     "Enchanted \"Donut Holes\" fan-club T-shirt showing Donut's backside (boosts his cloud's range)",
+     "Party Planner (tilt-rotor stealth light bomber from his Celestial box; destroyed by the drake Calliope)",
+     "Airship Portal (guild upgrade: dimensional hangar for an airship)"
+    ],
+    "other": "Army Air General of the Princess Posse; father of Katia's baby"
+   }
   },
   {
    "id": "juice-box",
@@ -309,7 +499,14 @@
     "87"
    ],
    "firstChapter": 7,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Juice_Box"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Juice_Box",
+   "look": {
+    "skin": "#f0d2bc",
+    "hair": "#e3c56a",
+    "skinNote": "pale in her default form",
+    "hairNote": "blonde in her default form",
+    "species": "Changeling"
+   }
   },
   {
    "id": "ferdinand",
@@ -348,7 +545,11 @@
     "29"
    ],
    "firstChapter": 10,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Florin"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Florin",
+   "look": {
+    "species": "Crocodilian",
+    "skinNote": "scales, colour not described"
+   }
   },
   {
    "id": "elle-mcgibbons",
@@ -371,7 +572,30 @@
     "63"
    ],
    "firstChapter": 18,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Elle_McGibbons"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Elle_McGibbons",
+   "look": {
+    "hair": "#f2f2f2",
+    "hairNote": "white with a brown streak",
+    "skinNote": "light blue",
+    "species": "Frost Maiden",
+    "skin": "#a9cfe8",
+    "streak": "#7a4a2a"
+   },
+   "prog": {
+    "level": "? (not given)",
+    "stats": "",
+    "spells": [
+     "Subterfuge (hides a group)",
+     "Graupel"
+    ],
+    "skills": [],
+    "gear": [
+     "Briefly held the Gate of the Feral Gods again (taken by Akuma)",
+     "Used Carl's missile launcher",
+     "Ice staff"
+    ],
+    "other": "General of the Princess Posse"
+   }
   },
   {
    "id": "imani",
@@ -388,7 +612,30 @@
     "63"
    ],
    "firstChapter": 47,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Imani"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Imani",
+   "look": {
+    "skinNote": "not described",
+    "species": "Obsidian Butterfly",
+    "wings": "#e8902a"
+   },
+   "prog": {
+    "level": "? (not given)",
+    "stats": "",
+    "spells": [
+     "Total Ear Protection (soundproof bubble around a head)",
+     "Tripper (borrowed from Carl via an ankle tattoo, fades over about four days)",
+     "Counterspell",
+     "Smart Juice",
+     "Dread"
+    ],
+    "skills": [
+     "Persistent wing auras plus toggleable Blessings (healing and protection auras that drain mana)"
+    ],
+    "gear": [
+     "Small barbed-wire tattoo around her ankle (holds Tripper)"
+    ],
+    "other": "General of the Princess Posse; ran the field hospital"
+   }
   },
   {
    "id": "prepotente",
@@ -414,7 +661,24 @@
     "82"
    ],
    "firstChapter": 18,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Prepotente"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Prepotente",
+   "prog": {
+    "level": "100",
+    "stats": "",
+    "spells": [],
+    "skills": [
+     "Iron Stomach (eats magical items to permanently raise INT)"
+    ],
+    "gear": [
+     "Memorial Crystal of Apito (protects everyone in the same building or on the same mount)",
+     "Divine saddle (on Bianca, from a Celestial box)",
+     "Opposite Day Ring",
+     "Boots of Kiznet's Final Flight",
+     "Dark robe",
+     "Wand"
+    ],
+    "other": "Colonel in Carl's army; worships the Midnight Epicure; leaderboard #3"
+   }
   },
   {
    "id": "li-na",
@@ -439,7 +703,12 @@
     "82"
    ],
    "firstChapter": 40,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Li_Na"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Li_Na",
+   "look": {
+    "hair": "#141018",
+    "hairNote": "black",
+    "skinNote": "not described"
+   }
   },
   {
    "id": "li-jun",
@@ -473,7 +742,12 @@
     "57"
    ],
    "firstChapter": 50,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Zhang"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Zhang",
+   "look": {
+    "hair": null,
+    "hairNote": "bald",
+    "skinNote": "not described"
+   }
   },
   {
    "id": "bautista",
@@ -488,7 +762,12 @@
     "50"
    ],
    "firstChapter": 50,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Bautista"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Bautista",
+   "look": {
+    "species": "Tigran (tiger-like)",
+    "fur": "#e08a2a",
+    "skinNote": "orange, white and black striped fur"
+   }
   },
   {
    "id": "britney",
@@ -505,7 +784,13 @@
     "76"
    ],
    "firstChapter": 7,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Britney"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Britney",
+   "look": {
+    "hair": "#2a1d17",
+    "hairNote": "dark",
+    "skinNote": "not described",
+    "species": "Human"
+   }
   },
   {
    "id": "samantha",
@@ -751,7 +1036,12 @@
     "86"
    ],
    "firstChapter": 13,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Victory"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Victory",
+   "look": {
+    "skin": "#4e3a30",
+    "skinNote": "dark, like her kin",
+    "species": "Orc (boar-like)"
+   }
   },
   {
    "id": "king-rust",
@@ -824,7 +1114,12 @@
     "26"
    ],
    "firstChapter": 25,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/D'nadia"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/D'nadia",
+   "look": {
+    "skin": "#8c8e96",
+    "skinNote": "grey",
+    "species": "Saccathian (squid-faced)"
+   }
   },
   {
    "id": "vinata",
@@ -986,7 +1281,14 @@
     "75"
    ],
    "firstChapter": 18,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Lucia_Mar"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Lucia_Mar",
+   "look": {
+    "skin": "#c48c5e",
+    "hair": "#15100e",
+    "skinNote": "light-to-medium brown (from how Carl describes her)",
+    "hairNote": "black",
+    "species": "Lajabless (adult form)"
+   }
   },
   {
    "id": "gustavo-3",
@@ -1020,7 +1322,12 @@
     "39"
    ],
    "firstChapter": 0,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Orren"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Orren",
+   "look": {
+    "skin": "#2a1830",
+    "skinNote": "very dark purple, almost black",
+    "species": "Gondii (hooded figure)"
+   }
   },
   {
    "id": "glory",
@@ -1053,7 +1360,12 @@
     "Epilogue"
    ],
    "firstChapter": 1,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Quasar"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Quasar",
+   "look": {
+    "skin": "#9aa0a8",
+    "skinNote": "grey",
+    "species": "Nullian (grey alien)"
+   }
   },
   {
    "id": "zev",
@@ -1103,7 +1415,12 @@
     "44"
    ],
    "firstChapter": 43,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Odette"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Odette",
+   "look": {
+    "skin": "#6b4128",
+    "skinNote": "dark brown (her on-air look)",
+    "species": "Human (talk-show host)"
+   }
   },
   {
    "id": "chaco",
@@ -1135,7 +1452,10 @@
     "37"
    ],
    "firstChapter": 36,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Growler_Gary"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Growler_Gary",
+   "look": {
+    "species": "Shade Gnoll (hyena-like)"
+   }
   },
   {
    "id": "system-ai",
@@ -1224,7 +1544,13 @@
     "86"
    ],
    "firstChapter": 54,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Emberus"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Emberus",
+   "look": {
+    "skin": "#3f7ab8",
+    "skinNote": "blue rock that turns to orange fire when he's angry",
+    "species": "God of fire",
+    "eyes": "#ff7a2a"
+   }
   },
   {
    "id": "hellik",
@@ -1325,26 +1651,645 @@
    ],
    "firstChapter": null,
    "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Chandra"
+  },
+  {
+   "id": "paulie-goff",
+   "name": "Paulie (Goff)",
+   "kind": "other",
+   "species": "Human Residual",
+   "role": "flashback mentor",
+   "note": "Flashbacks show his coffee giving Carl a neural implant tied to the failsafe, which Carl later uses to disconnect containment",
+   "status": "unknown",
+   "firstBook": 6,
+   "chapters": [
+    "Prologue",
+    "Christmas Morning",
+    "36"
+   ],
+   "firstChapter": 0,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Paulie",
+   "added": true
+  },
+  {
+   "id": "tish",
+   "name": "Tish",
+   "kind": "other",
+   "species": "?",
+   "role": "mentioned target",
+   "note": "Ghazi's ex-girlfriend, whom Katia and Louis stop Samantha from hunting",
+   "status": "unknown",
+   "firstBook": 7,
+   "chapters": [
+    "4"
+   ],
+   "firstChapter": 4,
+   "wiki": "",
+   "added": true
+  },
+  {
+   "id": "ghazi",
+   "name": "Ghazi",
+   "kind": "boss",
+   "species": "?",
+   "role": "mentioned",
+   "note": "Samantha's late lover; named only as Tish's ex",
+   "status": "dead",
+   "firstBook": 4,
+   "chapters": [
+    "4"
+   ],
+   "firstChapter": 4,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Ghazi",
+   "added": true
+  },
+  {
+   "id": "dante",
+   "name": "Dante",
+   "kind": "other",
+   "species": "?",
+   "role": "interlude subject",
+   "note": "A former crawler forced into guard duty on Floor 8 during his indenture; refused to fight crawlers and was executed by admin action",
+   "status": "dead",
+   "firstBook": 7,
+   "chapters": [
+    "Dante interlude"
+   ],
+   "firstChapter": null,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Dante",
+   "added": true
+  },
+  {
+   "id": "arief",
+   "name": "Arief",
+   "kind": "npc",
+   "species": "?",
+   "role": "NPC war leader",
+   "note": "Gives the party a tour of drained Larracos and brings Juice Box's marriage offer for Louis",
+   "status": "unknown",
+   "firstBook": 7,
+   "chapters": [
+    "7",
+    "8"
+   ],
+   "firstChapter": 7,
+   "wiki": "",
+   "added": true
+  },
+  {
+   "id": "hamed-the-night-wyrm",
+   "name": "Hamed (the Night Wyrm)",
+   "kind": "npc",
+   "species": "Night Wyrm",
+   "role": "Desperado Club manager",
+   "note": "Now runs the Desperado Club and bars crawlers during its reopening",
+   "status": "alive",
+   "firstBook": 6,
+   "chapters": [
+    "10"
+   ],
+   "firstChapter": 10,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Hamed",
+   "added": true
+  },
+  {
+   "id": "drick",
+   "name": "Drick",
+   "kind": "alien",
+   "species": "?",
+   "role": "Team Retribution adjutant",
+   "note": "Adjutant for Team Retribution; present when Carl bargains for Shanty Town",
+   "status": "alive?",
+   "firstBook": 5,
+   "chapters": [
+    "9",
+    "10"
+   ],
+   "firstChapter": 9,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Drick",
+   "added": true
+  },
+  {
+   "id": "herman-the-fleet",
+   "name": "Herman the Fleet",
+   "kind": "npc",
+   "species": "? (elite)",
+   "role": "suicide bomber",
+   "note": "An elite sent by Sensation Entertainment who tries to blow up the FUPA; Victory kills him",
+   "status": "dead",
+   "firstBook": 7,
+   "chapters": [
+    "13"
+   ],
+   "firstChapter": 13,
+   "wiki": "",
+   "added": true
+  },
+  {
+   "id": "everly",
+   "name": "Everly",
+   "kind": "other",
+   "species": "?",
+   "role": "interlude subject",
+   "note": "Flashback to her death on Floor 8, giving in to the Inevitable Ruin after being used as a sponsor advert",
+   "status": "dead",
+   "firstBook": 7,
+   "chapters": [
+    "Everly interlude"
+   ],
+   "firstChapter": null,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Everly",
+   "added": true
+  },
+  {
+   "id": "hapanzi",
+   "name": "Hapanzi",
+   "kind": "other",
+   "species": "?",
+   "role": "figure in the Glory Bound dream",
+   "note": "Appears in Carl's and Katia's shared dream, confirming Shi Maria is sealed inside Carl",
+   "status": "unknown",
+   "firstBook": 7,
+   "chapters": [
+    "17",
+    "18"
+   ],
+   "firstChapter": 17,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Hapanzi",
+   "added": true
+  },
+  {
+   "id": "annie",
+   "name": "Annie",
+   "kind": "other",
+   "species": "Human ?",
+   "role": "child in Katia's memory",
+   "note": "The child Katia planned to adopt before Fannar reported her drug history",
+   "status": "unknown",
+   "firstBook": 7,
+   "chapters": [
+    "18",
+    "Several Days Earlier"
+   ],
+   "firstChapter": 18,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Annie",
+   "added": true
+  },
+  {
+   "id": "fannar",
+   "name": "Fannar",
+   "kind": "other",
+   "species": "Human ?",
+   "role": "figure in Katia's memory",
+   "note": "The person who reported Katia's addiction and wrecked the adoption",
+   "status": "unknown",
+   "firstBook": 7,
+   "chapters": [
+    "18"
+   ],
+   "firstChapter": 18,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Fannar",
+   "added": true
+  },
+  {
+   "id": "panford",
+   "name": "Panford",
+   "kind": "alien",
+   "species": "?",
+   "role": "Lemig Sortion adjutant",
+   "note": "Explains how the tug-of-war between Stockade and Mordecai let Shi Maria loose in the Lemig base",
+   "status": "unknown",
+   "firstBook": 7,
+   "chapters": [
+    "19"
+   ],
+   "firstChapter": 19,
+   "wiki": "",
+   "added": true
+  },
+  {
+   "id": "deng-bao",
+   "name": "Deng Bao",
+   "kind": "alien",
+   "species": "Grixist",
+   "role": "King Rust's adjutant",
+   "note": "Attends Rust's parlay with Carl",
+   "status": "unknown",
+   "firstBook": 7,
+   "chapters": [
+    "33"
+   ],
+   "firstChapter": 33,
+   "wiki": "",
+   "added": true
+  },
+  {
+   "id": "warlord-hortense-leadership-unit",
+   "name": "Warlord Hortense Leadership Unit",
+   "kind": "other",
+   "species": "? (machine ?)",
+   "role": "Operatic Collective warlord",
+   "note": "Killed when Volteeg detonates his Weeper, knocking the Operatic Collective out of Faction Wars",
+   "status": "dead",
+   "firstBook": 7,
+   "chapters": [
+    "Volteeg interlude"
+   ],
+   "firstChapter": null,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Voting_Admin_Mass_Number_Three",
+   "added": true
+  },
+  {
+   "id": "eulogist",
+   "name": "Eulogist",
+   "kind": "other",
+   "species": "? (ancient primal entity ?)",
+   "role": "background power",
+   "note": "The AI's \"boyfriend in prison\" metaphor; Lucia hints Gustavo was its ally and Fopsy thinks Agatha now serves it",
+   "status": "unknown",
+   "firstBook": 6,
+   "chapters": [
+    "38",
+    "69",
+    "72"
+   ],
+   "firstChapter": 38,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Eulogist",
+   "added": true
+  },
+  {
+   "id": "scolopendra",
+   "name": "Scolopendra",
+   "kind": "boss",
+   "species": "?",
+   "role": "looming threat",
+   "note": "A system message says she stirs; Justice Light's trap drains the Nothing into her lair and she wakes",
+   "status": "alive",
+   "firstBook": 2,
+   "chapters": [
+    "42",
+    "87"
+   ],
+   "firstChapter": 42,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Scolopendra",
+   "added": true
+  },
+  {
+   "id": "theia",
+   "name": "Theia",
+   "kind": "god",
+   "species": "?",
+   "role": "Samantha's mother",
+   "note": "Normally the Pacifist Network's target; Samantha learns the Theia in play is an impostor",
+   "status": "alive?",
+   "firstBook": 7,
+   "chapters": [
+    "49",
+    "55"
+   ],
+   "firstChapter": 49,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Theia",
+   "added": true
+  },
+  {
+   "id": "khepri",
+   "name": "Khepri",
+   "kind": "god",
+   "species": "?",
+   "role": "trap in the temple",
+   "note": "Vinata's patron god whose temple is a trap; survives Carl's bomb but is banished by Hellik",
+   "status": "alive",
+   "firstBook": 7,
+   "chapters": [
+    "49",
+    "52",
+    "54"
+   ],
+   "firstChapter": 49,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Khepri",
+   "added": true
+  },
+  {
+   "id": "nekhebit",
+   "name": "Nekhebit",
+   "kind": "god",
+   "species": "?",
+   "role": "hidden schemer",
+   "note": "Hellik names her as behind everything; Donut later becomes her Champion",
+   "status": "alive",
+   "firstBook": 6,
+   "chapters": [
+    "54",
+    "76"
+   ],
+   "firstChapter": 54,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Nekhebit",
+   "added": true
+  },
+  {
+   "id": "apito",
+   "name": "Apito",
+   "kind": "god",
+   "species": "?",
+   "role": "mentioned",
+   "note": "Hellik claims Apito is corrupted; Apito's memorial crystal resurfaces with Osvaldo",
+   "status": "unknown",
+   "firstBook": 5,
+   "chapters": [
+    "54",
+    "64",
+    "78"
+   ],
+   "firstChapter": 54,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Apito",
+   "added": true
+  },
+  {
+   "id": "toyotomi",
+   "name": "Toyotomi",
+   "kind": "other",
+   "species": "?",
+   "role": "Posse builder",
+   "note": "Leads construction of the giant synergy tower (the Nest)",
+   "status": "unknown",
+   "firstBook": 7,
+   "chapters": [
+    "56"
+   ],
+   "firstChapter": 56,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Toyotomi",
+   "added": true
+  },
+  {
+   "id": "meatus",
+   "name": "Meatus",
+   "kind": "god",
+   "species": "?",
+   "role": "summoned feral god",
+   "note": "Summoned by Elle with the Gate; fights Harpocrates and drags Eris into the ball of witnesses",
+   "status": "unknown",
+   "firstBook": 7,
+   "chapters": [
+    "59",
+    "60",
+    "66"
+   ],
+   "firstChapter": 59,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Meatus",
+   "added": true
+  },
+  {
+   "id": "bigs",
+   "name": "Bigs",
+   "kind": "npc",
+   "species": "Sluggalo (sluggalette)",
+   "role": "sluggalo ally",
+   "note": "Joins Carl's strike team at the Madness HQ",
+   "status": "alive",
+   "firstBook": 7,
+   "chapters": [
+    "63"
+   ],
+   "firstChapter": 63,
+   "wiki": "",
+   "added": true
+  },
+  {
+   "id": "yarilo",
+   "name": "Yarilo",
+   "kind": "god",
+   "species": "?",
+   "role": "feral god",
+   "note": "Enters the realm chasing Samantha; later conscripted by the War Mages",
+   "status": "unknown",
+   "firstBook": 4,
+   "chapters": [
+    "63",
+    "69"
+   ],
+   "firstChapter": 63,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Yarilo",
+   "added": true
+  },
+  {
+   "id": "osvaldo",
+   "name": "Osvaldo",
+   "kind": "crawler",
+   "species": "?",
+   "role": "wildcard crawler",
+   "note": "Carries Apito's memorial crystal as a rainbow in Madness land, then gives it to Prepotente",
+   "status": "alive",
+   "firstBook": 5,
+   "chapters": [
+    "64",
+    "78"
+   ],
+   "firstChapter": 64,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Osvaldo",
+   "added": true
+  },
+  {
+   "id": "fopsy",
+   "name": "Fopsy",
+   "kind": "alien",
+   "species": "?",
+   "role": "Dream adjutant",
+   "note": "Guesses that Agatha is trying to end the game to protect the Eulogist",
+   "status": "unknown",
+   "firstBook": 7,
+   "chapters": [
+    "69"
+   ],
+   "firstChapter": 69,
+   "wiki": "",
+   "added": true
+  },
+  {
+   "id": "scavenger-s-daughter",
+   "name": "Scavenger's Daughter",
+   "kind": "god",
+   "species": "?",
+   "role": "sought-after entity",
+   "note": "The War Mages leave the floor claiming to have found her and taken her along",
+   "status": "unknown",
+   "firstBook": 7,
+   "chapters": [
+    "78"
+   ],
+   "firstChapter": 78,
+   "wiki": "",
+   "added": true
+  },
+  {
+   "id": "miriam-dom",
+   "name": "Miriam Dom",
+   "kind": "crawler",
+   "species": "Human (vampire before death)",
+   "role": "remembered",
+   "note": "Seen alive in Milk's flashback; Prepotente's Naga massacre is revenge for her death",
+   "status": "dead",
+   "firstBook": 2,
+   "chapters": [
+    "Milk interlude",
+    "45"
+   ],
+   "firstChapter": 45,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Miriam_Dom",
+   "added": true,
+   "look": {
+    "hair": "#2a1d17",
+    "hairNote": "dark",
+    "skinNote": "not described",
+    "species": "Vampire"
+   }
+  },
+  {
+   "id": "geyrun",
+   "name": "Geyrun",
+   "kind": "god",
+   "species": "?",
+   "role": "mentioned",
+   "note": "Emberus's dead son; Samantha admits she had a hand in his death",
+   "status": "dead",
+   "firstBook": 4,
+   "chapters": [
+    "83"
+   ],
+   "firstChapter": 83,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Geyrun",
+   "added": true
+  },
+  {
+   "id": "lunette-flesh-golem",
+   "name": "Lunette (flesh golem)",
+   "kind": "other",
+   "species": "Naiad flesh golem",
+   "role": "spare body",
+   "note": "The stored golem body Samantha offers up to save Louis",
+   "status": "unknown",
+   "firstBook": 5,
+   "chapters": [
+    "83"
+   ],
+   "firstChapter": 83,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Lunette",
+   "added": true
+  },
+  {
+   "id": "york",
+   "name": "York",
+   "kind": "other",
+   "species": "?",
+   "role": "epilogue narrator",
+   "note": "A former crawler reflecting on his part in Porthus's plan as the crawlers return to the Homecoming Queen",
+   "status": "alive",
+   "firstBook": 7,
+   "chapters": [
+    "Epilogue"
+   ],
+   "firstChapter": null,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/York",
+   "added": true
   }
  ],
  "achievements": [
   {
-   "name": "Unnamed achievement",
-   "unnamed": true,
-   "for": "Warns Carl that he just walked into a trap (on entering Khepri's temple in Club Vanquisher)",
-   "reward": "?",
-   "earnedBy": "Carl",
+   "name": "Sushi Smoothie",
+   "unnamed": false,
+   "for": "Using Soul Reaper on a Concierge Shark (to clear soul poisoning)",
+   "reward": "A sushi-making kit",
+   "earnedBy": "Carl (Book 7, ch. 1)",
    "floor": 9,
-   "note": ""
+   "note": "added from the wiki's achievement pages"
   },
   {
-   "name": "Unnamed achievement",
-   "unnamed": true,
-   "for": "Using a borrowed skill through an ability tattoo",
-   "reward": "? (a box whose name taunts Carl about the Voodoo Book)",
-   "earnedBy": "Carl",
+   "name": "Gavrilo Princip",
+   "unnamed": false,
+   "for": "Killing Empress D'nadia during Faction Wars",
+   "reward": "Legendary 1914 Box",
+   "earnedBy": "Carl and Donut",
    "floor": 9,
-   "note": ""
+   "note": "added from the wiki's achievement pages"
+  },
+  {
+   "name": "Charge of the Light Brigade",
+   "unnamed": false,
+   "for": "Storming uninvited into Khepri's trapped temple",
+   "reward": "None for now; the AI promises one only if you survive without cheating your way out",
+   "earnedBy": "Carl, probably Katia and Prepotente (Book 7, ch. 52)",
+   "floor": 9,
+   "note": "added from the wiki's achievement pages"
+  },
+  {
+   "name": "Varg Vikernes",
+   "unnamed": false,
+   "for": "Defiling Club Vanquisher, the hub of all religion",
+   "reward": "Banned from Club Vanquisher and from every temple except your own god's and those that named you a friend",
+   "earnedBy": "Carl, probably Katia, Prepotente, Li Jun, Zhang and Li Na (Book 7, ch. 57)",
+   "floor": 9,
+   "note": "added from the wiki's achievement pages"
+  },
+  {
+   "name": "Liquified",
+   "unnamed": false,
+   "for": "Blowing yourself up with your own bomb while immortal",
+   "reward": "Legendary Lucky Bitch Box",
+   "earnedBy": "Carl (Book 7, ch. 57)",
+   "floor": 9,
+   "note": "added from the wiki's achievement pages"
+  },
+  {
+   "name": "You in my house now boy",
+   "unnamed": false,
+   "for": "Facing a god in battle inside that god's own temple",
+   "reward": "None, because another god (Hellik) saved you",
+   "earnedBy": "Carl, Katia and Prepotente (Book 7, ch. 57)",
+   "floor": 9,
+   "note": "added from the wiki's achievement pages"
+  },
+  {
+   "name": "Celestial Orgy of Chaos",
+   "unnamed": false,
+   "for": "Surviving the presence of more than ten gods at once",
+   "reward": "Celestial Who Let the Gods Out This Time? Box (Legendary for Bautista, who left early)",
+   "earnedBy": "Carl, Katia, Prepotente, Li Jun, Zhang (Book 7, ch. 57)",
+   "floor": 9,
+   "note": "added from the wiki's achievement pages"
+  },
+  {
+   "name": "Hey Larry, can I borrow your chainsaw?",
+   "unnamed": false,
+   "for": "Killing an opponent with a borrowed skill or spell from an ability tattoo",
+   "reward": "A Platinum box with a very long joke name about the voodoo book",
+   "earnedBy": "Carl (Book 7, ch. 57)",
+   "floor": 9,
+   "note": "added from the wiki's achievement pages"
+  },
+  {
+   "name": "Holistic",
+   "unnamed": false,
+   "for": "Getting more than 95% of one star system's viewers watching your feed",
+   "reward": "Legendary Fan Box, voted on only by Naga-system viewers",
+   "earnedBy": "Carl (Book 7, ch. 58)",
+   "floor": 9,
+   "note": "added from the wiki's achievement pages"
+  },
+  {
+   "name": "You now tread in the realm of gods",
+   "unnamed": false,
+   "for": "Training a skill past 15 in real fighting rather than with potions",
+   "reward": "The skill itself (Mind Balance at level 16)",
+   "earnedBy": "Carl (Book 7, ch. 65)",
+   "floor": 9,
+   "note": "added from the wiki's achievement pages"
+  },
+  {
+   "name": "Executive Order 11905",
+   "unnamed": false,
+   "for": "Surviving a Syndicate leader's attempt to kill you by tricking the AI",
+   "reward": "Nothing, but the AI angrily bans any more meddling",
+   "earnedBy": "Carl (Book 7, ch. 81)",
+   "floor": 9,
+   "note": "added from the wiki's achievement pages"
   }
  ],
  "floorMaps": [
@@ -1409,6 +2354,169 @@
      "desc": "The cyborg team's castle where Louis is held for surgery; Carl blows it up with No Disassembles, killing Fang and his dragon pet (ch. 79-80)"
     }
    ]
+  }
+ ],
+ "gear": [
+  {
+   "name": "Reaper Spider Minion Patch",
+   "type": "trinket",
+   "who": "Carl (jacket)",
+   "rarity": "?",
+   "looks": "A sew-on patch",
+   "does": "+5% dexterity, access to the Midnight Market and merchant alerts",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Reaper_Spider_Minion_Patch"
+  },
+  {
+   "name": "Enchanted Toe Ring of the Well-Balanced",
+   "type": "ring",
+   "who": "Carl (left pinky toe)",
+   "rarity": "legendary",
+   "looks": "A toe ring",
+   "does": "Stores one healing potion that fires at 2% health; balance skills including Walk on Air; resists enslavement",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Toe_Ring_of_the_Well-Balanced"
+  },
+  {
+   "name": "Celestial skill potion (Gloom Wraith Phase)",
+   "type": "potion",
+   "who": "Carl",
+   "rarity": "celestial",
+   "looks": "A potion bottle",
+   "does": "Grants a ghostly lunge through flesh, weapons and obstacles",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Gloom_Wraith_Phase_Skill"
+  },
+  {
+   "name": "Run, Little Guenter, Run spellbook",
+   "type": "book",
+   "who": "Carl",
+   "rarity": "special edition",
+   "looks": "A spellbook",
+   "does": "Summons Little Günter, who absorbs an attack and carries it to a target",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Run,_Little_Guenter,_Run_Spell"
+  },
+  {
+   "name": "Dragon Chain Tattoo",
+   "type": "trinket",
+   "who": "Carl (right forearm)",
+   "rarity": "? (expert quality)",
+   "looks": "A chain shaped like a dragon, inked by Katia with Li Na's blood",
+   "does": "Once a day, dozens of grasping chains burst from his skin (Profane Iron)",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Dragon_Chain_Tattoo"
+  },
+  {
+   "name": "Enchanted Hairbrush of the Beefmaster",
+   "type": "trinket",
+   "who": "Carl",
+   "rarity": "celestial",
+   "looks": "A hairbrush; only works on a man with long hair",
+   "does": "+25% constitution for 30 hours, party charisma share, speed bursts, illusion copies (Entourage)",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Hairbrush_of_the_Beefmaster"
+  },
+  {
+   "name": "Rev-Up hair tonic",
+   "type": "potion",
+   "who": "Carl (applied by Katia)",
+   "rarity": "?",
+   "looks": "A bottle of tonic",
+   "does": "Regrew his burned-off hair down to his waist",
+   "wiki": ""
+  },
+  {
+   "name": "Glory Bound potions",
+   "type": "potion",
+   "who": "Mordecai for Katia and Carl",
+   "rarity": "?",
+   "looks": "Potions brewed by Mordecai",
+   "does": "Ease Katia's addiction and lock Shi Maria inside Carl",
+   "wiki": ""
+  },
+  {
+   "name": "War Crime spellbook",
+   "type": "book",
+   "who": "Donut",
+   "rarity": "?",
+   "looks": "A spellbook",
+   "does": "The Atrocity spell she casts over Larracos to become Oak Fell",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/War_Crimes_Spell"
+  },
+  {
+   "name": "Airship",
+   "type": "vehicle",
+   "who": "Louis",
+   "rarity": "?",
+   "looks": "A flying airship",
+   "does": "Louis's ride during Faction Wars",
+   "wiki": ""
+  },
+  {
+   "name": "Fortress of Unyielding Power and Authority (FUPA)",
+   "type": "other",
+   "who": "Princess Posse",
+   "rarity": "?",
+   "looks": "A built fortress",
+   "does": "The Posse's Faction Wars base",
+   "wiki": ""
+  }
+ ],
+ "boxes": [
+  {
+   "name": "I Have the Conch Box",
+   "tier": "Gold",
+   "how": "Lord of the Flies: a trap of yours set off by another crawler (Floor 8)",
+   "contents": "?"
+  },
+  {
+   "name": "Tserendolgor Box",
+   "tier": "Platinum",
+   "how": "Carl: Chickenshit Exploit (card loophole used to kill Quan Ch)",
+   "contents": "?"
+  },
+  {
+   "name": "Pet Box",
+   "tier": "Gold",
+   "how": "Carl: Used Pet (took in Tserendolgor's pet)",
+   "contents": "?"
+  },
+  {
+   "name": "Heavy Metal Box",
+   "tier": "Celestial",
+   "how": "Carl: Touched by a Demon (touched by a Sheol demon lord)",
+   "contents": "? (came with a Holy Diver cassette)"
+  },
+  {
+   "name": "Spicy Box",
+   "tier": "Legendary",
+   "how": "Carl: Unbirthing (teleporting inside Samantha's neck)",
+   "contents": "?"
+  },
+  {
+   "name": "(opening batch, Floor 9 start)",
+   "tier": "?",
+   "how": "Carl",
+   "contents": "Reaper Spider Minion Patch, Enchanted Toe Ring of the Well-Balanced (legendary), celestial Gloom Wraith Phase skill potion"
+  },
+  {
+   "name": "Have You Goddamned Figured Out How To Use This In Conjunction With the Fucking Voodoo Book Yet? Jesus Christ I Can Only Help You So Much box",
+   "tier": "Platinum",
+   "how": "Carl: killing an opponent with a borrowed skill or spell (ch. 57)",
+   "contents": "?"
+  },
+  {
+   "name": "Celestial boxes from the Club Vanquisher raid",
+   "tier": "Celestial (x7)",
+   "how": "The raid team",
+   "contents": "? (Carl's Enchanted Hairbrush of the Beefmaster is his third celestial item ?)"
+  },
+  {
+   "name": "Fan Box",
+   "tier": "Gold",
+   "how": "Carl: viewership at an Earth homeless shelter (Floor 8)",
+   "contents": "About 2,000 rounds of ammo and a plain leather shoulder holster"
+  },
+  {
+   "name": "Fan Box",
+   "tier": "Legendary",
+   "how": "Carl: Holistic! (voted only by Naga viewers)",
+   "contents": "Opened in Book 8"
   }
  ]
 }

@@ -1,4 +1,5 @@
 import { spriteFor } from "./sprites.js";
+import { itemSprite, boxSVG, tierKey, rarityColour } from "./items.js";
 
 const $ = (s, el = document) => el.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -173,7 +174,7 @@ async function renderBook(n, tab = "overview") {
   if (!unlocked(n)) { location.replace("#/"); setTimeout(() => unlockDialog(b, () => { location.hash = `#/book/${n}`; }), 50); return; }
   scrollHandler = null; depthEl.textContent = `Book ${n}`;
   document.title = `${b.title} · Crawler's Codex`;
-  const tabs = [["overview", "Summary"], ["characters", `Characters <small>${b.characters.length}</small>`], ["achievements", `Achievements <small>${b.achievements.length}</small>`], ["floors", `Floors <small>${b.floorMaps.length}</small>`]];
+  const tabs = [["overview", "Summary"], ["characters", `Characters <small>${b.characters.length}</small>`], ["achievements", `Achievements <small>${b.achievements.length}</small>`], ["floors", `Floors <small>${b.floorMaps.length}</small>`], ["boxes", `Loot Boxes <small>${b.boxes.length}</small>`], ["gear", `Gear <small>${b.gear.length}</small>`]];
   app.innerHTML = `
     <section class="book-head" style="--h:${HUES[n]}">
       <a href="#/" class="back">‹ All books</a>
@@ -193,6 +194,9 @@ async function renderBook(n, tab = "overview") {
   else if (tab === "characters") characters(panel, b);
   else if (tab === "achievements") achievements(panel, b);
   else if (tab === "floors") floors(panel, b);
+  else if (tab === "boxes") lootBoxes(panel, b);
+  else if (tab === "gear") gearTab(panel, b);
+  fitMore(panel);
   window.scrollTo({ top: 0 });
 }
 
@@ -217,12 +221,31 @@ function overview(panel, b) {
 }
 
 function charCard(c) {
-  return `<button class="ch" data-id="${esc(c.id)}">
-    <img src="${spriteFor(c)}" alt="" width="64" height="64">
+  const desc = c.role && c.role !== "?" ? c.role : c.note;
+  return `<div class="ch" role="button" tabindex="0" data-id="${esc(c.id)}" aria-label="${esc(c.name)}">
+    <img src="${spriteFor(c)}" alt="" width="128" height="128">
     <span class="ch-name">${esc(c.name)}</span>
-    <span class="ch-sub">${esc(KIND_LABEL[c.kind] || "Other")}${c.status.startsWith("dead") ? " · <b class='dead'>Dead</b>" : ""}</span>
-  </button>`;
+    <span class="ch-sub">${esc(KIND_LABEL[c.kind] || "Other")}${c.status.startsWith("dead") ? " · <b class='dead'>Dead</b>" : ""}${c.prog ? ` · Lv ${esc(String(c.prog.level).split(" ")[0])}` : ""}</span>
+    ${desc ? more(desc, "ch-desc") : ""}
+  </div>`;
 }
+
+// text that can be cut to a few lines, with a Show more / Show less toggle when it overflows
+function more(text, cls = "") { return `<div class="more ${cls}"><p class="clamp">${esc(text)}</p><button type="button" class="more-btn" hidden>Show more</button></div>`; }
+function fitMore(root) {
+  requestAnimationFrame(() => root.querySelectorAll(".more").forEach(m => {
+    const p = m.querySelector(".clamp"), btn = m.querySelector(".more-btn");
+    if (!p || !btn || m.dataset.fit) return;
+    m.dataset.fit = "1";
+    btn.hidden = p.scrollHeight <= p.clientHeight + 2;
+  }));
+}
+document.addEventListener("click", e => {
+  const btn = e.target.closest(".more-btn"); if (!btn) return;
+  e.stopPropagation(); e.preventDefault();
+  const p = btn.parentElement.querySelector(".clamp"), open = p.classList.toggle("open");
+  btn.textContent = open ? "Show less" : "Show more";
+}, true);
 
 function characters(panel, b) {
   const n = b.number, total = b.chapterCount || 0, reached = Math.round(progress(n) / 100 * total);
@@ -234,7 +257,7 @@ function characters(panel, b) {
       <select id="status" aria-label="Status"><option value="">Any status</option><option value="alive">Alive at the end</option><option value="dead">Dead by the end</option><option value="unknown">Unknown</option></select>
       <label class="check small"><input type="checkbox" id="ahead" ${store.get("hideAhead", false) ? "checked" : ""}> <span>Hide characters past my chapter (${reached >= total ? "finished" : reached ? "ch. " + reached : "not started"})</span></label>
     </div>
-    <p class="muted note">Badges are original pixel art made from each character's species and role. Chapters come from the wiki's chapter summaries, so minor characters may appear in more chapters than listed.</p>
+    <p class="muted note">Badges are original 128-pixel art made from each character's species, role and the colouring the books describe in this book, so a character can look different from book to book. Where the books don't describe someone's skin tone, the badge uses one neutral tone. Chapters come from the wiki's chapter summaries, so minor characters may appear in more chapters than listed.</p>
     <div class="grid" id="grid"></div>`;
   const grid = $("#grid", panel);
   const draw = () => {
@@ -242,7 +265,12 @@ function characters(panel, b) {
     store.set("hideAhead", ahead);
     const list = b.characters.filter(c => (!q || (c.name + " " + c.species + " " + c.role).toLowerCase().includes(q)) && (!k || c.kind === k) && (!s || c.status.startsWith(s)) && (!ahead || reached >= total || (c.firstChapter != null && c.firstChapter <= reached)));
     grid.innerHTML = list.length ? list.map(charCard).join("") : `<p class="muted">No characters match${ahead ? ", or you haven't reached any yet" : ""}.</p>`;
-    grid.querySelectorAll(".ch").forEach(el => el.addEventListener("click", () => charModal(b, b.characters.find(c => c.id === el.dataset.id))));
+    grid.querySelectorAll(".ch").forEach(el => {
+      const open = () => charModal(b, b.characters.find(c => c.id === el.dataset.id));
+      el.addEventListener("click", open);
+      el.addEventListener("keydown", e => (e.key === "Enter" || e.key === " ") && e.target === el && (e.preventDefault(), open()));
+    });
+    fitMore(grid);
   };
   panel.querySelectorAll("input,select").forEach(el => el.addEventListener("input", draw)); draw();
 }
@@ -258,12 +286,14 @@ async function charModal(b, c) {
   const m = openModal(`
     <div class="char-modal" style="--h:${HUES[b.number]}">
       <div class="cm-top">
-        <img class="big" src="${spriteFor(c)}" alt="" width="64" height="64">
+        <img class="big" src="${spriteFor(c)}" alt="" width="128" height="128">
         <div><div class="kicker">${esc(KIND_LABEL[c.kind] || "Other")} · Book ${b.number}</div><h2>${esc(c.name)}</h2>
         <div class="chips"><span class="chip">${esc(c.species && c.species !== "?" ? c.species : "Species unknown")}</span><span class="chip status-${esc(c.status.replace("?", ""))}">${esc(status)}</span>${c.firstBook ? `<span class="chip">First seen in Book ${c.firstBook}</span>` : ""}</div></div>
       </div>
       ${c.role && c.role !== "?" ? `<p><b>Role in this book:</b> ${esc(c.role)}</p>` : ""}
-      <p>${esc(c.note)}</p>
+      ${c.note ? more(c.note, "cm-note") : ""}
+      ${lookHTML(c)}
+      ${progHTML(b, c)}
       <h3>Chapters in Book ${b.number}</h3>
       <p class="muted">${esc(chapterLabel(c.chapters))}</p>
       ${total ? `<div class="chap-strip">${cells.map(([l, on]) => `<i class="${on ? "on" : ""}" title="${typeof l === "number" ? "Chapter " + l : l === "P" ? "Prologue" : "Epilogue"}">${l}</i>`).join("")}</div>` : ""}
@@ -279,9 +309,99 @@ async function charModal(b, c) {
     const hit = data.characters.find(x => (c.wiki && x.wiki === c.wiki) || x.name === c.name);
     if (hit) (unlocked(bk.number) ? found : lockedHits).push(bk.number);
   }
+  fitMore(m.el);
+  m.el.querySelectorAll(".prog-tabs button").forEach(btn => btn.addEventListener("click", () => {
+    m.el.querySelectorAll(".prog-tabs button").forEach(x => x.classList.toggle("on", x === btn));
+    m.el.querySelectorAll(".prog-pane").forEach(p => p.hidden = p.dataset.p !== btn.dataset.p);
+  }));
   const also = $("#also", m.el); if (!also) return;
   if (found.length || lockedHits.length) also.innerHTML = `<h3>Other books</h3><p>${found.map(x => `<a href="#/book/${x}/characters" class="chip link">Book ${x}</a>`).join(" ")}${lockedHits.length ? ` <span class="muted">${found.length ? "and " : ""}${lockedHits.length} locked book${lockedHits.length > 1 ? "s" : ""}</span>` : ""}</p>`;
   also.querySelectorAll("a").forEach(a => a.addEventListener("click", () => m.close()));
+}
+
+function lookHTML(c) {
+  const L = c.look; if (!L) return "";
+  const bits = [];
+  if (L.skinNote) bits.push(`<b>Colouring:</b> ${esc(L.skinNote)}`);
+  if (L.hairNote) bits.push(`<b>Hair:</b> ${esc(L.hairNote)}`);
+  if (L.eyeNote) bits.push(`<b>Eyes:</b> ${esc(L.eyeNote)}`);
+  if (L.species && L.species !== c.species) bits.push(`<b>Drawn as:</b> ${esc(L.species)}`);
+  return bits.length ? `<p class="look muted small">${bits.join(" · ")}</p>` : "";
+}
+
+const STAT_RE = /\b(STR|INT|CON|DEX|CHA)\s+(\d+)/g;
+function progHTML(b, c) {
+  const P = c.prog;
+  const owned = b.gear.filter(g => g.who && c.name && new RegExp("\\b" + c.name.split(" ")[0].replace(/[^\w]/g, "") + "\\b", "i").test(g.who));
+  if (!P && !owned.length) return "";
+  const stats = []; let m; STAT_RE.lastIndex = 0;
+  if (P && P.stats) while ((m = STAT_RE.exec(P.stats))) if (!stats.find(s => s[0] === m[1])) stats.push([m[1], m[2]]);
+  const list = (arr, empty) => arr && arr.length ? `<ul class="plist">${arr.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : `<p class="muted small">${empty}</p>`;
+  const gearList = P ? P.gear : owned.map(g => g.name + (g.does ? ` (${g.does})` : ""));
+  const panes = [["stats", "Stats"], ["spells", `Spells${P && P.spells.length ? ` <small>${P.spells.length}</small>` : ""}`], ["gear", `Gear <small>${gearList.length}</small>`]];
+  if (P && P.skills.length) panes.splice(2, 0, ["skills", `Skills <small>${P.skills.length}</small>`]);
+  return `<h3>At the end of Book ${b.number}</h3>
+    <div class="prog">
+      ${P ? `<div class="prog-level"><span>Level</span><b>${esc(String(P.level).split(" (")[0])}</b></div>` : ""}
+      <div class="seg prog-tabs">${panes.map(([k, l], i) => `<button type="button" class="${i ? "" : "on"}" data-p="${k}">${l}</button>`).join("")}</div>
+      <div class="prog-pane" data-p="stats">${stats.length ? `<div class="stats">${stats.map(([k, v]) => `<div class="stat"><span>${k}</span><b>${v}</b><i style="--w:${Math.min(100, v / 1.5)}%"></i></div>`).join("")}</div>` : ""}
+        ${P && P.stats ? more(P.stats, "stat-note") : `<p class="muted small">The wiki doesn't give stats for this character in this book.</p>`}</div>
+      <div class="prog-pane" data-p="spells" hidden>${list(P && P.spells, "No known spells in this book.")}</div>
+      ${P && P.skills.length ? `<div class="prog-pane" data-p="skills" hidden>${list(P.skills)}</div>` : ""}
+      <div class="prog-pane" data-p="gear" hidden>${list(gearList, "No gear recorded in this book.")}</div>
+      ${P && P.other ? `<p class="muted small">${esc(P.other)}</p>` : ""}
+    </div>`;
+}
+
+function lootBoxes(panel, b) {
+  panel.innerHTML = `
+    <p class="muted note">Each box is an original drawing styled by its tier. Tap a box to open it. Box names are as the wiki lists them; how each was earned and what was inside are in our own words, with "?" where the wiki doesn't say.</p>
+    <div class="card"><h2>How boxes work</h2><div id="howbox"></div><div class="tier-row" id="tiers"></div></div>
+    <div class="box-grid">${b.boxes.map((x, i) => `
+      <article class="lbox" data-i="${i}" style="--t:${rarityColour(x.tier)}">
+        <button type="button" class="box-btn" aria-label="Open ${esc(x.name)}">${boxSVG(x)}</button>
+        <div class="lb-body"><div class="kicker">${esc(x.tier || "?")}</div><h3>${esc(x.name)}</h3>
+          ${more("Earned: " + x.how, "lb-how")}
+          <p class="lb-contents"><b>Inside:</b> ${esc(x.contents || "?")}</p></div>
+      </article>`).join("")}</div>`;
+  fetch("data/boxes.json").then(r => r.json()).then(d => {
+    $("#howbox", panel).innerHTML = more(d.how, "how");
+    $("#tiers", panel).innerHTML = d.tiers.map(t => `<details class="tier tier-${tierKey(t.name)}"><summary>${boxSVG({ name: t.name, tier: t.name, how: "" }, 44)}<b>${esc(t.name)}</b></summary><p><b>Looks:</b> ${esc(t.looks)}</p><p><b>Usually holds:</b> ${esc(t.holds)}</p></details>`).join("");
+    fitMore(panel);
+  });
+  panel.querySelectorAll(".lbox").forEach(el => {
+    const btn = el.querySelector(".box-btn");
+    btn.addEventListener("click", () => {
+      if (el.classList.contains("opening")) return;
+      el.classList.remove("opened"); void el.offsetWidth;
+      el.classList.add("opening");
+      setTimeout(() => { el.classList.remove("opening"); el.classList.add("opened"); }, 900);
+    });
+  });
+}
+
+function gearTab(panel, b) {
+  const types = [...new Set(b.gear.map(g => g.type))].sort();
+  panel.innerHTML = `
+    <div class="filters"><input type="search" id="gq" placeholder="Search gear" aria-label="Search gear">
+      <select id="gt" aria-label="Type"><option value="">All types</option>${types.map(t => `<option>${esc(t)}</option>`).join("")}</select></div>
+    <p class="muted note">Pictures are original pixel art drawn from each item's type and the colours in its description. Item names are as the wiki lists them; looks and effects are in our own words, with "?" where the wiki doesn't say.</p>
+    <div class="gear-list" id="glist"></div>`;
+  const draw = () => {
+    const q = $("#gq", panel).value.trim().toLowerCase(), t = $("#gt", panel).value;
+    const list = b.gear.filter(g => (!t || g.type === t) && (!q || (g.name + " " + g.who + " " + g.does + " " + g.looks).toLowerCase().includes(q)));
+    $("#glist", panel).innerHTML = list.length ? list.map(g => { const sp = itemSprite(g); return `
+      <article class="gear" style="--r:${rarityColour(g.rarity)}">
+        <img src="${sp.url}" alt="" width="96" height="96">
+        <div class="g-body"><div class="kicker">${esc(g.type)}${g.rarity && g.rarity !== "?" ? " · " + esc(g.rarity) : ""}</div>
+          <h3>${esc(g.name)}</h3>
+          <p class="muted small"><b>Owner:</b> ${esc(g.who || "?")}</p>
+          ${more(`${g.does ? "Does: " + g.does + ". " : ""}${g.looks ? "Looks: " + g.looks + "." : ""}`.replace(/\.\./g, "."), "g-desc")}
+          ${g.wiki ? `<a class="src small" href="${esc(g.wiki)}" target="_blank" rel="noopener">Wiki page</a>` : ""}</div>
+      </article>`; }).join("") : `<p class="muted">No gear matches.</p>`;
+    fitMore(panel);
+  };
+  $("#gq", panel).addEventListener("input", draw); $("#gt", panel).addEventListener("input", draw); draw();
 }
 
 function achievements(panel, b) {
@@ -300,7 +420,7 @@ function achievements(panel, b) {
         <div class="ach-badge">${a.unnamed ? "?" : "★"}</div>
         <div class="ach-body">
           <h3>${esc(a.name)}</h3>
-          <p><b>Awarded for:</b> ${esc(a.for)}</p>
+          ${more("Awarded for: " + a.for, "a-for")}
           <p><b>Reward:</b> ${esc(a.reward)}</p>
           <p class="muted"><b>Earned by:</b> ${esc(a.earnedBy)}${a.floor ? ` · Floor ${a.floor}` : ""}${a.note ? ` · ${esc(a.note)}` : ""}</p>
         </div>
@@ -308,8 +428,8 @@ function achievements(panel, b) {
   };
   $("#aq", panel).addEventListener("input", draw);
   panel.querySelectorAll("#tier button").forEach(btn => btn.addEventListener("click", () => { tier = btn.dataset.t; panel.querySelectorAll("#tier button").forEach(x => x.classList.toggle("on", x === btn)); draw(); }));
-  draw();
-  if (b.number === 7) $("#alist", panel).insertAdjacentHTML("beforebegin", `<p class="muted note">The wiki has no achievement list for the ninth floor yet, so this book only has the two its chapter summaries mention. Several achievements earned on the eighth floor are opened in this book; they're listed under Book 6.</p>`);
+  draw(); fitMore(panel);
+  $("#aq", panel).addEventListener("input", () => fitMore(panel));
 }
 
 function floors(panel, b) {
@@ -317,10 +437,10 @@ function floors(panel, b) {
     <article class="card floor-card">
       <div class="fc-head"><div><div class="kicker">Floor ${f.number}</div><h2>${esc(f.name)}</h2></div>
       <a class="btn primary" href="#/book/${b.number}/floor/${f.number}">Open 3D map</a></div>
-      <p>${esc(f.layout)}</p>
+      ${more(f.layout, "f-layout")}
       <h3>Featured rooms</h3>
       <p class="muted">Tap a room to open its own 3D map.</p>
-      <ul class="rooms">${f.rooms.map((r, i) => `<li><a href="#/book/${b.number}/room/${f.number}/${i}"><span class="rk" data-k="${esc(r.kind)}">${esc(r.kind)}</span> <b>${esc(r.name)}</b></a><p>${esc(r.desc)}</p></li>`).join("")}</ul>
+      <ul class="rooms">${f.rooms.map((r, i) => `<li><a href="#/book/${b.number}/room/${f.number}/${i}"><span class="rk" data-k="${esc(r.kind)}">${esc(r.kind)}</span> <b>${esc(r.name)}</b></a>${more(r.desc, "r-desc")}</li>`).join("")}</ul>
     </article>`).join("");
 }
 
@@ -354,10 +474,10 @@ async function renderFloor(n, fnum, roomIdx) {
   $("#mapc").innerHTML = "";
   const sheetb = $("#sheetb"), enter = $("#enter");
   const show = (i, mode) => {
-    if (i < 0) { sheetb.innerHTML = `<p class="muted">Drag to rotate, pinch to zoom, tap a beacon to visit a room.</p><p class="clamp" title="Tap to read more">${esc(f.layout)}</p>`; sheetb.querySelector(".clamp").onclick = e => e.target.classList.toggle("open"); enter.textContent = "Open room map"; enter.disabled = true; return; }
+    if (i < 0) { sheetb.innerHTML = `<p class="muted">Drag to rotate, pinch to zoom, tap a beacon to visit a room.</p>${more(f.layout, "sheet-more")}`; fitMore(sheetb); enter.textContent = "Open room map"; enter.disabled = true; return; }
     const r = f.rooms[i]; enter.disabled = false;
     enter.textContent = "Open room map";
-    sheetb.innerHTML = `<div class="kicker"><span class="rk" data-k="${esc(r.kind)}">${esc(r.kind)}</span> Room ${i + 1} of ${f.rooms.length}${mode === "room" ? " · inside" : ""}</div><h3>${esc(r.name)}</h3><p>${esc(r.desc)}</p>`;
+    sheetb.innerHTML = `<div class="kicker"><span class="rk" data-k="${esc(r.kind)}">${esc(r.kind)}</span> Room ${i + 1} of ${f.rooms.length}${mode === "room" ? " · inside" : ""}</div><h3>${esc(r.name)}</h3>${more(r.desc, "sheet-more")}`; fitMore(sheetb);
     history.replaceState(null, "", `#/book/${n}/floor/${fnum}/${i}`);
   };
   try { viewer = mod.openFloor($("#mapc"), f, { onSelect: show }); }
@@ -395,12 +515,12 @@ async function renderRoom(n, fnum, idx) {
       </div>
       <div class="map-zoom"><button class="btn round" id="zin" aria-label="Zoom in">+</button><button class="btn round" id="zout" aria-label="Zoom out">−</button><button class="btn round" id="view" aria-label="Change view">👁</button><button class="btn round" id="home" aria-label="Reset view">⌂</button></div>
       <div class="map-sheet">
-        <div class="sheet-body"><div class="kicker"><span class="rk" data-k="${esc(r.kind)}">${esc(r.kind)}</span> ${esc(f.name)}</div><p class="clamp" id="rdesc">${esc(r.desc)}</p></div>
+        <div class="sheet-body"><div class="kicker"><span class="rk" data-k="${esc(r.kind)}">${esc(r.kind)}</span> ${esc(f.name)}</div>${more(r.desc, "sheet-more")}</div>
         <div class="sheet-nav"><a class="btn ghost" href="#/book/${n}/room/${prev.f.number}/${prev.i}" aria-label="Previous room">‹ Prev</a><a class="btn primary" href="#/book/${n}/floor/${fnum}/${idx}">On floor map</a><a class="btn ghost" href="#/book/${n}/room/${next.f.number}/${next.i}" aria-label="Next room">Next ›</a></div>
       </div>
     </section>`;
   document.body.classList.add("no-scroll");
-  $("#rdesc").onclick = e => e.target.classList.toggle("open");
+  fitMore(app);
   let mod;
   try { mod = await import("./room3d.js"); } catch (e) { $("#roomc").innerHTML = `<div class="map-loading">The 3D room couldn't load on this device.</div>`; return; }
   $("#roomc").innerHTML = "";

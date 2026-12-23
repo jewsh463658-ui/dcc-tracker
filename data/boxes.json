@@ -1,0 +1,91 @@
+{
+ "how": "Boxes can only be opened in a true safe room or guild hall. Opening is all-or-nothing: every waiting box floats out of the inventory in single file, cheapest tier first, and pops open one after another. Each box vanishes in a puff of smoke, the loot drops to the floor and then flies into the inventory. Boxes never hold cursed loot but can hold damaged or unstable items. Bigger tiers are bigger and fancier boxes.",
+ "tiers": [
+  {
+   "name": "Bronze",
+   "looks": "Smallest box; the wiki's example (Bronze Pet Box) is about half the size of a military footlocker, plain, with a stencilled picture on the lid; bronze/brown metal colour ?",
+   "holds": "Low-value stuff: basic gear, tomes, small potions"
+  },
+  {
+   "name": "Silver",
+   "looks": "A bit bigger; the Silver Goblin Box looks cobbled together from scraps of silver-coloured metal with an etched goblin skull; silver-grey sheen",
+   "holds": "Modest useful gear, single tomes, minor upgrades"
+  },
+  {
+   "name": "Gold",
+   "looks": "Larger, gold-coloured and more ornate ? (not described on the wiki)",
+   "holds": "Genuinely useful items; most sponsors send Silver or Gold"
+  },
+  {
+   "name": "Platinum",
+   "looks": "Larger still, pale shining platinum metal, more decoration ? (not described)",
+   "holds": "Strong items, scrolls of upgrade, rare tattoos; the AI may award up to Platinum on its own say-so"
+  },
+  {
+   "name": "Legendary",
+   "looks": "About three times the size of a Bronze box, carved with silver and gold patterns, clockwork gears that ratchet and click as it opens",
+   "holds": "Rare, often game-changing items (Pet Biscuit, Sepsis crown); Odette calls Legendary fairly common compared with Celestial"
+  },
+  {
+   "name": "Celestial",
+   "looks": "Rare and showy, often themed; the Celestial Predator Box is a glowing, spinning demon skull that bursts into a cloud of fireflies when it opens",
+   "holds": "An order of magnitude above Legendary: divine or one-of-a-kind items; only 2,145 ever awarded in show history before this season"
+  },
+  {
+   "name": "Fan Box",
+   "looks": "Any tier; looks like a normal box of its tier, but a Legendary one can be themed (Carl's arrived as an enormous cobra head)",
+   "holds": "Contents chosen by viewer vote over 30 hours; can be junk, a unique item, or an obligation; the Prize Carousel option shows nine prizes one at a time and the crawler has ten minutes to pick"
+  },
+  {
+   "name": "Benefactor Box",
+   "looks": "Any tier, sent by a sponsor; may carry a short coded note inside",
+   "holds": "The rarest items in the game, including off-world technology; even Bronze beats a normal Platinum; sponsors cannot choose the tier"
+  },
+  {
+   "name": "Emergency Benefactor Box",
+   "looks": "Platinum benefactor box sent mid-crisis",
+   "holds": "Carl's held the Enchanted Xistera Extension Slot; maybe the costliest box ever sent"
+  },
+  {
+   "name": "Boss Box",
+   "looks": "Tier matches the boss rank: Bronze for a neighbourhood boss, Silver for a borough boss, and so on",
+   "holds": "Gear and tomes for the boss kill"
+  },
+  {
+   "name": "Quest Box",
+   "looks": "Tier set by the quest; achievements like Hadji and Bandit can bump it up one or two tiers",
+   "holds": "Quest rewards"
+  },
+  {
+   "name": "Bounty Box",
+   "looks": "?",
+   "holds": "Gold bounty for killing a top-ten crawler (Katia got 500,000 gold in a Legendary one)"
+  }
+ ],
+ "unplaced": [
+  "1914 Box",
+  "Apparel Box",
+  "Brawler's Box",
+  "Crowd Control Box",
+  "De-Sleeving Box",
+  "Did You Really Just Cast Fireball in a Room this Small Box",
+  "Explosives Box",
+  "Good Shit Box",
+  "Grrl Power Box",
+  "Looter Box",
+  "Lucky Bitch Box",
+  "Magic Item Box",
+  "Mechanic's Box",
+  "Payload Box",
+  "Sapper's Box",
+  "Scab Box",
+  "Shoe Box",
+  "Slam Master Box",
+  "Survivor's Box",
+  "That Wasn't Too Smart, Was It? Box",
+  "That's the Spirit Box",
+  "Weapon Box",
+  "Who Let the Gods Out This Time? Box",
+  "You Know Everybody Can See You Right? Box"
+ ]
+}

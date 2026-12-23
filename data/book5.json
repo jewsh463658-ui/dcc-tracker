@@ -105,7 +105,63 @@
     "Epilogue"
    ],
    "firstChapter": 1,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Carl"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Carl",
+   "look": {
+    "hair": "#5a3a22",
+    "skinNote": "not described",
+    "hairNote": "brown",
+    "species": "Primal (human-like)",
+    "race": "Primal"
+   },
+   "prog": {
+    "level": "63 (end of Sixth Floor; Seventh Floor level not given on the wiki)",
+    "stats": "base STR 118+ (reached 100 base mid-floor, then 9 points doubled by Swole); INT 25 (over 30 with daily buffs, stated mid-floor); 254 total base stat points at level 59; CON, DEX, CHA not given. Class specialty: Agent Provocateur (+1 INT per level). Swole upgrade: each STR point from a level-up counts double.",
+    "spells": [
+     "Bang Bro",
+     "Fear",
+     "Heal (1)",
+     "Ping",
+     "Protective Shell (15, from BigBoi Boxers)",
+     "Tripper (15, from kerchief)",
+     "Wisp Armor"
+    ],
+    "skills": [
+     "Dangerous Explosives Handling (12)",
+     "Explosives Handling (+2 from class)",
+     "Find Traps (10)",
+     "Marked for Death (back, from the Night Wyrm's ring; two stat points per marked kill)",
+     "Sapper's Table (5)",
+     "Sewing (new)",
+     "Powerful Strike (?)",
+     "Talon Strike (?)",
+     "Iron Punch (10 with gauntlet?)",
+     "Biplane Pilot (4?)"
+    ],
+    "gear": [
+     "Drakea's Enchanted Kerchief of Disorder",
+     "Enchanted Nightgaunt Cloak of Stoutness",
+     "Enchanted Necklace of Haute Bourgeoisie (now set with an amethyst, +3 DEX)",
+     "Enchanted Anarchist's Battle Rattle with Earth, Skyfowl, Bomb and Midnight Epicure upgrade patches (patch jacket; explosive, ranged and anti-undead boosts)",
+     "Enchanted Trollskin Shirt of Pummeling",
+     "Enchanted War Gauntlet of the Exalted Grull",
+     "Carl's Xistera",
+     "Enchanted Auto Buckler of the Peach Pit",
+     "Silver Rings (+1 CON, +2 CON)",
+     "Three rings of +2 STR",
+     "Rockard's Ring of Sniping",
+     "Enchanted Night Wyrm's Ring of Divine Suffering (worn again; +5% all stats, Marked for Death)",
+     "Enchanted BigBoi Boxers",
+     "Enchanted Spiked Kneepads",
+     "Enchanted Toe Rings of the Splatter Skunk and of the Leprous Bandit",
+     "Tattoos: Desperado Pass, Goblin Pass, Extinction Sigil, Emberus Tattoos, Night Wyrm's Nasty Little Web of Suffering (left elbow; Guild of Suffering access), Enemy of the Church (left upper arm)",
+     "Enchanted Pedicure Kit of the Sylph",
+     "Dungeon Anarchist's Cookbook",
+     "Loita's rebreather",
+     "Enchanted Handcuffs",
+     "Ring of Water Breathing (not worn)",
+     "Sapper's Table and Advanced Bomber's Studio (bomb workshop rooms in the shared Royal Palace). Gave away: Pawna's Tears (to Donut)"
+    ]
+   }
   },
   {
    "id": "princess-donut",
@@ -166,7 +222,44 @@
     "Epilogue"
    ],
    "firstChapter": 1,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Donut"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Donut",
+   "prog": {
+    "level": "55 (end of Sixth Floor; on the Seventh Floor she takes the Viper Queen specialty, which gives Poison Spit per the main page)",
+    "stats": "STR 66, INT 65 (75 with gear), CON 8 (31+ with brush, anklet, Raggle Rouser bracelet, nipple ring and an unstated Diva CON buff), DEX 12 (31 with gear), CHA 148 (stated 138 at level 50; doubled to 276 for 30 hours by a one-use tiara at the Masquerade). Sixth Floor specialty: Legendary Diva (bard; songs cost no mana but must be sung in key).",
+    "spells": [
+     "Laundry Day (15, max; knocks armor off opponents)",
+     "Fireball (10, cast from the Raggle Rouser bracelet every twenty minutes)",
+     "Torch (13)",
+     "Magic Missile (11)",
+     "Diva songs while the specialty lasted: Encore (party heal and debuff removal), Entourage (illusory party copies), Standing Ovation (party DEX and spell boost), plus an unnamed ice song and psionic song",
+     "Earlier spells carry over (Wall of Fire, Hole, Puddle Jumper 6, Second Chance 10, Astral Paw, Clockwork Triplicate, Twinkle Toes, Minion Army, Heal, Heal Critter). (Floor 8 page confirms she kept her bard songs afterwards, minus a couple of unnamed ones.)"
+    ],
+    "skills": [
+     "Character Actor (6)",
+     "Dodge (11)",
+     "Snitch (10; from the collar charm, calls town guards to her)",
+     "Cockroach (5?)",
+     "Love Vampire (finally works with doubled CHA)",
+     "Poison Spit (Viper Queen, Seventh Floor, per main page)"
+    ],
+    "gear": [
+     "Enchanted Tiara of Mana Genita",
+     "Prism Industries goggles",
+     "Talisman of the Slate Butterfly",
+     "Enchanted Collar Charm of the Effete Bourgeoisie (collar charm holding town gems; stat boosts and tax income)",
+     "Constitution nipple ring (+10 CON, +5% CON; looted by Carl from the hunter Iota)",
+     "Enchanted Fae Scale Quadruped Crupper of the Fleet",
+     "Enchanted Obsidian Bracelet of the Raggle Rouser (right foreleg; +10 CON, +5 DEX, fire resistance, Fireball)",
+     "Enchanted Silver Bracelet of the Ab-solar (left foreleg; anti-undead damage, vampirism and lycanthropy protection)",
+     "Bracelet of +2 DEX (back leg)",
+     "Enchanted Anklet of the Fallen Oak (back leg)",
+     "Desperado Pass Tattoo",
+     "Enchanted Mongoliensis Saddle (on Mongo)",
+     "Enchanted Fur Brush of the Ecclesiastic",
+     "Train engineer's hats. Used up: Pawna's Tears (from Carl), Pawna's Cries, the charisma-doubling tiara"
+    ],
+    "other": "Minions Ferdinand (joined at the Masquerade) and, for the floor, Kiwi (level 60 Mongoliensis Pack Leader); third sponsor the Apothecary; Co-Warlord of the Princess Posse"
+   }
   },
   {
    "id": "mongo",
@@ -187,7 +280,21 @@
     "75"
    ],
    "firstChapter": 10,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Mongo"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Mongo",
+   "prog": {
+    "level": "34 (at the pet pageant; last stated)",
+    "stats": "not given",
+    "spells": [],
+    "skills": [
+     "Earthquake",
+     "Jump Attack"
+    ],
+    "gear": [
+     "Enchanted Mongoliensis Saddle",
+     "Teeth caps",
+     "Location collar (unchanged). Mated with Kiwi (level 60 Mongoliensis Pack Leader). Smaller than wild adults like Kiwi"
+    ]
+   }
   },
   {
    "id": "mordecai",
@@ -208,7 +315,11 @@
     "70"
    ],
    "firstChapter": 2,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Mordecai"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Mordecai",
+   "look": {
+    "skinNote": "golden feathers in his Skyfowl form",
+    "fur": "#d9a63a"
+   }
   },
   {
    "id": "katia-grim",
@@ -234,7 +345,43 @@
     "Epilogue"
    ],
    "firstChapter": 2,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Katia_Grim"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Katia_Grim",
+   "look": {
+    "skin": "#f0d2bc",
+    "hair": "#8a3fc8",
+    "eyes": "#cfd8e0",
+    "skinNote": "pale",
+    "hairNote": "purple from Book 3 on",
+    "species": "Doppelganger"
+   },
+   "prog": {
+    "level": "60",
+    "stats": "base CON passed 100 (earning Steely Skin); others not given",
+    "spells": [
+     "Hanzo",
+     "I Need My Personal Space"
+    ],
+    "skills": [
+     "Steely Skin",
+     "Catcher (11+)",
+     "Crowd Blast",
+     "Walk in Their Shoes",
+     "Rooted in Place",
+     "Find Crawler",
+     "Second Fuel Tank",
+     "Pathfinder",
+     "Gear Head"
+    ],
+    "gear": [
+     "Enchanted Crown of the Sepsis Whore (Eva put it on her as Eva died; binds her to the Blood Sultanate succession)",
+     "Left Fang of the Green Sultan (used to kill Eva)",
+     "Crossbow",
+     "Ugly Ass Backpack",
+     "Second golden skull",
+     "Baton, shield, rings (?)"
+    ],
+    "other": "Leads her own party (Team Katia); left the Royal Court; sponsor the Apothecary; secretly smoking blitz sticks"
+   }
   },
   {
    "id": "samantha",
@@ -286,7 +433,25 @@
     "Epilogue"
    ],
    "firstChapter": 5,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Prepotente"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Prepotente",
+   "prog": {
+    "level": "71 (end of Sixth Floor)",
+    "stats": "not given (Plenty boost about ten levels and fifty stat points)",
+    "spells": [],
+    "skills": [
+     "Trap spotting and disarming"
+    ],
+    "gear": [
+     "Opposite Day Ring",
+     "Wand that makes a 1x1 meter safe space for 3 minutes",
+     "Magical herbicide spray applicator",
+     "Boots of Kiznet's Final Flight (inherited from Miriam)",
+     "Dark robe",
+     "Enchanted Night Wyrm's Ring of Divine Suffering (worn, then swallowed)",
+     "Borrowed hammer and Donut's Enchanted Stick of Cascadia's Screams to shatter the Seventh Floor"
+    ],
+    "other": "Sponsors the Apothecary and the Plenty; leaderboard #1"
+   }
   },
   {
    "id": "miriam-dom",
@@ -310,7 +475,13 @@
     "49"
    ],
    "firstChapter": 5,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Miriam_Dom"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Miriam_Dom",
+   "look": {
+    "hair": "#2a1d17",
+    "hairNote": "dark",
+    "skinNote": "not described",
+    "species": "Vampire"
+   }
   },
   {
    "id": "imani",
@@ -325,7 +496,27 @@
     "20"
    ],
    "firstChapter": 20,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Imani"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Imani",
+   "look": {
+    "skinNote": "not described",
+    "species": "Obsidian Butterfly",
+    "wings": "#e8902a"
+   },
+   "prog": {
+    "level": "? (not given)",
+    "stats": "not given",
+    "spells": [
+     "Counterspell (breaks charms and glamors)",
+     "Smart Juice (aura that adds a spell level but adds cooldown)",
+     "Dread"
+    ],
+    "skills": [
+     "Can now fly",
+     "Heals and clears debuffs for those around her"
+    ],
+    "gear": [],
+    "other": "Guildmaster of Safehome Yolanda; sponsor the Apothecary"
+   }
   },
   {
    "id": "elle-mcgibbons",
@@ -338,7 +529,30 @@
    "firstBook": 1,
    "chapters": [],
    "firstChapter": null,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Elle_McGibbons"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Elle_McGibbons",
+   "look": {
+    "hair": "#f2f2f2",
+    "hairNote": "white with a brown streak",
+    "skinNote": "light blue",
+    "species": "Frost Maiden",
+    "skin": "#a9cfe8",
+    "streak": "#7a4a2a"
+   },
+   "prog": {
+    "level": "51 (last stated)",
+    "stats": "",
+    "spells": [
+     "Graupel"
+    ],
+    "skills": [
+     "Floating now allows sideways movement"
+    ],
+    "gear": [
+     "Gold wedding ring on a chain around her neck",
+     "Anti-slip socks"
+    ],
+    "other": "Sponsor the Apothecary; guild Safehome Yolanda"
+   }
   },
   {
    "id": "bautista",
@@ -354,7 +568,12 @@
     "57"
    ],
    "firstChapter": 36,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Bautista"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Bautista",
+   "look": {
+    "species": "Tigran (tiger-like)",
+    "fur": "#e08a2a",
+    "skinNote": "orange, white and black striped fur"
+   }
   },
   {
    "id": "tran",
@@ -384,7 +603,12 @@
     "77"
    ],
    "firstChapter": 77,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Firas"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Firas",
+   "look": {
+    "skin": "#c39a6c",
+    "skinNote": "olive",
+    "species": "Human"
+   }
   },
   {
    "id": "gwendolyn-duet",
@@ -399,7 +623,13 @@
     "76"
    ],
    "firstChapter": 76,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Gwendolyn_Duet"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Gwendolyn_Duet",
+   "look": {
+    "hair": "#2a1d17",
+    "hairNote": "dark and short",
+    "skinNote": "not described",
+    "species": "Human"
+   }
   },
   {
    "id": "cleiton",
@@ -447,7 +677,13 @@
     "77"
    ],
    "firstChapter": 64,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Britney"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Britney",
+   "look": {
+    "hair": "#2a1d17",
+    "hairNote": "dark",
+    "skinNote": "not described",
+    "species": "Human"
+   }
   },
   {
    "id": "florin",
@@ -463,7 +699,11 @@
     "71"
    ],
    "firstChapter": 67,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Florin"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Florin",
+   "look": {
+    "species": "Crocodilian",
+    "skinNote": "scales, colour not described"
+   }
   },
   {
    "id": "langley",
@@ -478,7 +718,15 @@
     "25"
    ],
    "firstChapter": 25,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Langley"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Langley",
+   "look": {
+    "hair": "#c8bc96",
+    "eyes": "#9fd4f0",
+    "hairNote": "greying blond",
+    "eyeNote": "ice blue",
+    "skinNote": "not described",
+    "species": "Human"
+   }
   },
   {
    "id": "louis",
@@ -491,7 +739,28 @@
    "firstBook": 4,
    "chapters": [],
    "firstChapter": null,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Louis"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Louis",
+   "look": {
+    "hair": null,
+    "hairNote": "balding",
+    "skinNote": "not described",
+    "species": "Human"
+   },
+   "prog": {
+    "level": "42",
+    "stats": "",
+    "spells": [
+     "Cloud of Exhaust"
+    ],
+    "skills": [
+     "Tent the House (spreads a potion over a wide area; six-hour cooldown)",
+     "0.5% instant-kill chance against mobs at or below his level (class)"
+    ],
+    "gear": [
+     "Glowing spiked baseball bat",
+     "The Twister (destroyed in the castle battle at the Butcher's Masquerade)"
+    ]
+   }
   },
   {
    "id": "lucia-mar",
@@ -512,7 +781,14 @@
     "71"
    ],
    "firstChapter": 29,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Lucia_Mar"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Lucia_Mar",
+   "look": {
+    "skin": "#c48c5e",
+    "hair": "#15100e",
+    "skinNote": "light-to-medium brown (from how Carl describes her)",
+    "hairNote": "black",
+    "species": "Lajabless (adult form)"
+   }
   },
   {
    "id": "alexandro",
@@ -591,7 +867,12 @@
     "75"
    ],
    "firstChapter": 13,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Tsarina_Signet"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Tsarina_Signet",
+   "look": {
+    "skin": "#e4ecf6",
+    "skinNote": "white with a faint blue shimmer",
+    "species": "Half-Naiad, half-High Elf"
+   }
   },
   {
    "id": "miss-nadine",
@@ -964,7 +1245,12 @@
     "59"
    ],
    "firstChapter": 3,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Quasar"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Quasar",
+   "look": {
+    "skin": "#9aa0a8",
+    "skinNote": "grey",
+    "species": "Nullian (grey alien)"
+   }
   },
   {
    "id": "zev",
@@ -1009,7 +1295,12 @@
     "41"
    ],
    "firstChapter": 12,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Odette"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Odette",
+   "look": {
+    "skin": "#6b4128",
+    "skinNote": "dark brown (her on-air look)",
+    "species": "Human (talk-show host)"
+   }
   },
   {
    "id": "lexis",
@@ -1024,7 +1315,13 @@
     "20"
    ],
    "firstChapter": 20,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Lexis"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Lexis",
+   "look": {
+    "hair": "#e3c56a",
+    "hairNote": "blonde, worn in a bun",
+    "skinNote": "not described",
+    "species": "Human (staff)"
+   }
   },
   {
    "id": "orren",
@@ -1040,7 +1337,12 @@
     "59"
    ],
    "firstChapter": 1,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Orren"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Orren",
+   "look": {
+    "skin": "#2a1830",
+    "skinNote": "very dark purple, almost black",
+    "species": "Gondii (hooded figure)"
+   }
   },
   {
    "id": "nihit-kumar",
@@ -1117,7 +1419,12 @@
     "77"
    ],
    "firstChapter": 66,
-   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/D%27nadia"
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/D%27nadia",
+   "look": {
+    "skin": "#8c8e96",
+    "skinNote": "grey",
+    "species": "Saccathian (squid-faced)"
+   }
   },
   {
    "id": "chaco",
@@ -1182,6 +1489,121 @@
    ],
    "firstChapter": 52,
    "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/System_AI"
+  },
+  {
+   "id": "scolopendra",
+   "name": "Scolopendra",
+   "kind": "boss",
+   "species": "? (great centipede-like final boss ?)",
+   "role": "offscreen menace",
+   "note": "Never on page, but her old attack on this floor is why the high elves hid behind a stolen protective item and why the ursine became dinosaurs",
+   "status": "alive",
+   "firstBook": 2,
+   "chapters": [
+    "16",
+    "28",
+    "44"
+   ],
+   "firstChapter": 16,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Scolopendra",
+   "added": true
+  },
+  {
+   "id": "areson",
+   "name": "Areson",
+   "kind": "other",
+   "species": "?",
+   "role": "source of naiad backstory",
+   "note": "While Carl and Donut wait on the shore, Areson explains that the high elves cursed Signet to repel water when they helped kill the naiad tsar",
+   "status": "unknown",
+   "firstBook": 5,
+   "chapters": [
+    "26"
+   ],
+   "firstChapter": 26,
+   "wiki": "",
+   "added": true
+  },
+  {
+   "id": "xindy",
+   "name": "Xindy",
+   "kind": "alien",
+   "species": "Mantis",
+   "role": "mentioned victim",
+   "note": "Circe Took's child whom Carl killed earlier; the reason Circe hates him at CrawlCon",
+   "status": "dead",
+   "firstBook": 5,
+   "chapters": [
+    "32"
+   ],
+   "firstChapter": 32,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Xindy",
+   "added": true
+  },
+  {
+   "id": "viscount-fog",
+   "name": "Viscount Fog",
+   "kind": "npc",
+   "species": "? (elite)",
+   "role": "elite behind Miriam's trap",
+   "note": "Owner of the vampire mount Sierra; his elite quest is what left Miriam and Prepotente stranded",
+   "status": "unknown",
+   "firstBook": 5,
+   "chapters": [
+    "46"
+   ],
+   "firstChapter": 46,
+   "wiki": "",
+   "added": true
+  },
+  {
+   "id": "ifechi",
+   "name": "Ifechi",
+   "kind": "crawler",
+   "species": "?",
+   "role": "mentioned",
+   "note": "Queen Imogen turns out to be her twin sister",
+   "status": "unknown",
+   "firstBook": 2,
+   "chapters": [
+    "65"
+   ],
+   "firstChapter": 65,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Ifechi",
+   "added": true
+  },
+  {
+   "id": "lunette",
+   "name": "Lunette",
+   "kind": "npc",
+   "species": "Naiad",
+   "role": "Signet's late mother",
+   "note": "Signet's murdered naiad mother; when Signet's tattoos come alive a half-finished flesh golem of her appears, which Carl stores to give Samantha a body later",
+   "status": "dead",
+   "firstBook": 5,
+   "chapters": [
+    "14",
+    "75"
+   ],
+   "firstChapter": 14,
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Lunette",
+   "added": true
+  },
+  {
+   "id": "maggie-head-tentacle",
+   "name": "Maggie (head tentacle)",
+   "kind": "other",
+   "species": "tentacle ?",
+   "role": "fan's companion",
+   "note": "A named head tentacle belonging to the Princess Posse chapter president Carl meets at his autograph signing",
+   "status": "unknown",
+   "firstBook": 5,
+   "chapters": [
+    "41"
+   ],
+   "firstChapter": 41,
+   "wiki": "",
+   "added": true
   }
  ],
  "achievements": [
@@ -1456,6 +1878,214 @@
      "desc": "The glass wall Prepotente soaks with a potion and strikes with the Apothecary's hammer and stick, collapsing the entire floor minutes after it opens (Epilogue)"
     }
    ]
+  }
+ ],
+ "gear": [
+  {
+   "name": "Night Wyrm's Ring of Divine Suffering (back on)",
+   "type": "ring",
+   "who": "Carl",
+   "rarity": "?",
+   "looks": "A ring",
+   "does": "Used to mark and kill hunters; each marked kill now gives two stat points",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Night_Wyrm's_Ring_of_Divine_Suffering"
+  },
+  {
+   "name": "Night Wyrm's Nasty Little Web of Suffering",
+   "type": "trinket",
+   "who": "Carl (left elbow)",
+   "rarity": "?",
+   "looks": "A faded spider-web tattoo",
+   "does": "Grants entry to the Guild of Suffering",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Night_Wyrm's_Nasty_Little_Web_of_Suffering_Tattoo"
+  },
+  {
+   "name": "Enemy of the Church Tattoo",
+   "type": "trinket",
+   "who": "Carl (left upper arm)",
+   "rarity": "?",
+   "looks": "A tattoo of a flaming ball of snakes",
+   "does": "More damage against Diwata's followers, who attack him on sight",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Enemy_of_the_Church_Tattoo"
+  },
+  {
+   "name": "Skyfowl Upgrade Patch",
+   "type": "trinket",
+   "who": "Carl (jacket)",
+   "rarity": "?",
+   "looks": "A small sew-on patch",
+   "does": "+5% ranged damage and +5% dexterity",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Skyfowl_Upgrade_Patch"
+  },
+  {
+   "name": "Bomb Upgrade Patch",
+   "type": "trinket",
+   "who": "Carl (jacket)",
+   "rarity": "?",
+   "looks": "A medium sew-on patch",
+   "does": "+6% explosive damage, more constitution, better explosive handling",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Bomb_Upgrade_Patch"
+  },
+  {
+   "name": "Midnight Epicure Upgrade Patch",
+   "type": "trinket",
+   "who": "Carl (jacket)",
+   "rarity": "? (Plenty Gold Benefactor Box)",
+   "looks": "A medium sew-on patch",
+   "does": "Extra magic damage to intelligent undead; guards against vampirism and lycanthropy",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Midnight_Epicure_Upgrade_Patch"
+  },
+  {
+   "name": "Amethyst (necklace upgrade)",
+   "type": "trinket",
+   "who": "Carl",
+   "rarity": "? (Tyrant's Box)",
+   "looks": "A purple gemstone set into his necklace",
+   "does": "+3 dexterity",
+   "wiki": ""
+  },
+  {
+   "name": "Pawna's Cries",
+   "type": "potion",
+   "who": "Carl, secretly for Donut (OIPAN box)",
+   "rarity": "?",
+   "looks": "A potion bottle",
+   "does": "A hidden gift meant for Donut ?",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Pawna's_Cries"
+  },
+  {
+   "name": "Special arrow (venereal)",
+   "type": "weapon",
+   "who": "Carl",
+   "rarity": "?",
+   "looks": "An arrow he stabs by hand",
+   "does": "Used to give the hunter Vrah a double venereal disease",
+   "wiki": ""
+  },
+  {
+   "name": "Advanced Bomber's Studio",
+   "type": "other",
+   "who": "Carl",
+   "rarity": "?",
+   "looks": "A personal-space room",
+   "does": "Lets him test bombs in a virtual simulation",
+   "wiki": ""
+  },
+  {
+   "name": "Laundry Day spell",
+   "type": "book",
+   "who": "Donut",
+   "rarity": "?",
+   "looks": "A spellbook from her club",
+   "does": "Knocks a piece of armour off a target; maxed with Pawna's Tears",
+   "wiki": "https://dungeon-crawler-carl.fandom.com/wiki/Laundry_Day_Spell"
+  },
+  {
+   "name": "New tiara (masquerade)",
+   "type": "headwear",
+   "who": "Donut",
+   "rarity": "?",
+   "looks": "A tiara",
+   "does": "Doubled her charisma for the Butcher's Masquerade",
+   "wiki": ""
+  }
+ ],
+ "boxes": [
+  {
+   "name": "Junkie's Box",
+   "tier": "Gold",
+   "how": "Carl: You Crossed a Line... (using an artifact of Divine Suffering)",
+   "contents": "?"
+  },
+  {
+   "name": "Hunter-Killer Box",
+   "tier": "Gold",
+   "how": "Carl: Hand that Claws the Master (first hunter killed for good)",
+   "contents": "?"
+  },
+  {
+   "name": "Asshole's Box",
+   "tier": "Platinum",
+   "how": "Carl: Mass Casualty Event (250+ non-mob deaths, Zockau)",
+   "contents": "?"
+  },
+  {
+   "name": "Trapmaster Box",
+   "tier": "Gold",
+   "how": "Carl: Insurgent (kill with an explosive trap)",
+   "contents": "?"
+  },
+  {
+   "name": "Fan Box",
+   "tier": "Platinum",
+   "how": "Carl: Double-Billed (booked on two shows at once)",
+   "contents": "Guest badge and fan booth at CrawlCon, with three scheduled appearances"
+  },
+  {
+   "name": "Lucky Bastard Box",
+   "tier": "Silver",
+   "how": "Bisected: teleporting into a solid object",
+   "contents": "?"
+  },
+  {
+   "name": "Apostate Box",
+   "tier": "Gold",
+   "how": "Carl: Temple Defiler (defiling a shrine of Diwata)",
+   "contents": "?"
+  },
+  {
+   "name": "Ranged Weapon Box",
+   "tier": "Gold",
+   "how": "Carl: stabbing someone by hand with an arrow",
+   "contents": "?"
+  },
+  {
+   "name": "Spicy Box",
+   "tier": "Gold",
+   "how": "Carl: This Little Piggy Made a Boom Boom! (bomb set off with a foot)",
+   "contents": "?"
+  },
+  {
+   "name": "Siege Master Box",
+   "tier": "Silver",
+   "how": "B'sieging: hitting a boss with siege equipment",
+   "contents": "?"
+  },
+  {
+   "name": "Tyrant's Box",
+   "tier": "?",
+   "how": "Carl, as a town ruler ?",
+   "contents": "An amethyst for his necklace (+3 DEX)"
+  },
+  {
+   "name": "Benefactor Box",
+   "tier": "Gold",
+   "how": "Carl, from the Plenty (new sponsor)",
+   "contents": "Midnight Epicure Upgrade Patch"
+  },
+  {
+   "name": "Benefactor Box",
+   "tier": "?",
+   "how": "Carl, from OIPAN",
+   "contents": "Pawna's Cries potion and a coded note (\"Save the toraline\") meaning give it to Donut"
+  },
+  {
+   "name": "Benefactor Box",
+   "tier": "Gold",
+   "how": "Carl and Donut, from the Plenty and the Apothecary",
+   "contents": "Items with identical effects (sponsors coordinating)"
+  },
+  {
+   "name": "Here's Some Good Shit Because You're Gonna Need It Box",
+   "tier": "Platinum",
+   "how": "Fuck This Floor: stairs within an hour of reaching Floor 7 (opened Floor 8)",
+   "contents": "?"
+  },
+  {
+   "name": "Pacifist's Box",
+   "tier": "Gold",
+   "how": "Pacifist: crossing Floor 7 without harming a mob (opened Floor 8)",
+   "contents": "?"
   }
  ]
 }

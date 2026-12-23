@@ -1,9 +1,10 @@
-// Original 64x64 pixel-art badges, generated from a character's kind, species, role and name.
+// Original 128x128 pixel-art badges, generated from a character's kind, species, role and name.
 // Every badge is built from generic parts (body type, palette, gear) picked by keywords and a
 // name-seeded random generator. Nothing here is traced from, or meant to depict, any specific
 // character's look from the books, covers or fan art.
 
-const S = 64;
+const S = 128, K = 2; // drawn in a 64-unit space, rasterised at 128x128 for finer curves, shading and detail
+const BAYER = [[0, 8, 2, 10], [12, 4, 14, 6], [3, 11, 1, 9], [15, 7, 13, 5]];
 
 function hash(str) {
   let h = 2166136261;
@@ -19,45 +20,73 @@ const pick = (r, arr) => arr[Math.floor(r() * arr.length)];
 function hex2rgb(h) { const n = parseInt(h.slice(1), 16); return [(n >> 16) & 255, (n >> 8) & 255, n & 255]; }
 function rgb2hex([r, g, b]) { return "#" + [r, g, b].map(v => Math.max(0, Math.min(255, Math.round(v))).toString(16).padStart(2, "0")).join(""); }
 function mix(a, b, t) { const A = hex2rgb(a), B = hex2rgb(b); return rgb2hex(A.map((v, i) => v + (B[i] - v) * t)); }
-function mat(base) { return { b: base, s: mix(base, "#1a1030", 0.38), d: mix(base, "#120a20", 0.62), h: mix(base, "#fff6d8", 0.35) }; }
+// five tones per material: highlight, light, base, shade, deep shade
+function mat(base, tex) { return { b: base, l: mix(base, "#fff6d8", 0.16), h: mix(base, "#fff6d8", 0.38), s: mix(base, "#1a1030", 0.3), d: mix(base, "#120a20", 0.58), tex }; }
+const tone = (m, l, X, Y) => {
+  const t = l + (BAYER[Y & 3][X & 3] / 16 - 0.5) * 0.22;
+  return t > 0.62 ? m.h : t > 0.3 ? (m.l || m.b) : t > -0.18 ? m.b : t > -0.55 ? m.s : m.d;
+};
 
 class Px {
-  constructor() { this.p = new Array(S * S).fill(null); }
-  set(x, y, c) { x = Math.round(x); y = Math.round(y); if (x >= 0 && y >= 0 && x < S && y < S && c) this.p[y * S + x] = c; }
+  constructor() { this.p = new Array(S * S).fill(null); this.t = new Array(S * S).fill(null); }
+  dot(X, Y, c, tex) { if (X >= 0 && Y >= 0 && X < S && Y < S && c) { const i = (Y | 0) * S + (X | 0); this.p[i] = c; this.t[i] = tex || null; } }
+  set(x, y, c, tex) { const X = Math.round(x * K), Y = Math.round(y * K); for (let j = 0; j < K; j++) for (let i = 0; i < K; i++) this.dot(X + i, Y + j, c, tex); }
   get(x, y) { return (x < 0 || y < 0 || x >= S || y >= S) ? null : this.p[y * S + x]; }
-  // shaded ellipse, light from the upper left
+  // shaded ellipse, light from the upper left, dithered between five tones
   ell(cx, cy, rx, ry, m, flat) {
-    for (let y = Math.floor(cy - ry); y <= Math.ceil(cy + ry); y++)
-      for (let x = Math.floor(cx - rx); x <= Math.ceil(cx + rx); x++) {
-        const nx = (x + 0.5 - cx) / rx, ny = (y + 0.5 - cy) / ry, d = nx * nx + ny * ny;
+    for (let Y = Math.floor((cy - ry) * K); Y <= Math.ceil((cy + ry) * K); Y++)
+      for (let X = Math.floor((cx - rx) * K); X <= Math.ceil((cx + rx) * K); X++) {
+        const nx = ((X + 0.5) / K - cx) / rx, ny = ((Y + 0.5) / K - cy) / ry, d = nx * nx + ny * ny;
         if (d > 1) continue;
-        if (flat) { this.set(x, y, m.b); continue; }
-        const l = -(nx * 0.55 + ny * 0.8);
-        this.set(x, y, l > 0.5 ? m.h : l < -0.55 ? m.d : l < -0.15 ? m.s : m.b);
+        if (flat) { this.dot(X, Y, m.b, m.tex); continue; }
+        const l = -(nx * 0.55 + ny * 0.8) - (d > 0.82 ? 0.25 : 0);
+        this.dot(X, Y, tone(m, l, X, Y), m.tex);
       }
   }
   rect(x, y, w, h, m, flat) {
-    for (let j = 0; j < h; j++) for (let i = 0; i < w; i++) {
+    const X0 = Math.round(x * K), Y0 = Math.round(y * K), W = Math.round(w * K), H = Math.round(h * K);
+    for (let j = 0; j < H; j++) for (let i = 0; i < W; i++) {
       let c = m.b;
-      if (!flat) { if (i === 0 || j === 0) c = m.h; if (i >= w - 2 || j === h - 1) c = m.s; if (i === w - 1 && j === h - 1) c = m.d; }
-      this.set(x + i, y + j, c);
+      if (!flat) {
+        const l = 0.35 - (i / W) * 0.75 - (j / H) * 0.25;
+        c = tone(m, l, X0 + i, Y0 + j);
+        if (i === 0 || j === 0) c = m.h; if (i >= W - 2 || j >= H - 1) c = m.s; if (i === W - 1 && j === H - 1) c = m.d;
+      }
+      this.dot(X0 + i, Y0 + j, c, m.tex);
     }
   }
-  tri(ax, ay, bx, by, cx, cy, c) {
+  tri(ax, ay, bx, by, cx, cy, c, tex) {
+    [ax, ay, bx, by, cx, cy] = [ax, ay, bx, by, cx, cy].map(v => v * K);
     const minx = Math.floor(Math.min(ax, bx, cx)), maxx = Math.ceil(Math.max(ax, bx, cx));
     const miny = Math.floor(Math.min(ay, by, cy)), maxy = Math.ceil(Math.max(ay, by, cy));
     const e = (x0, y0, x1, y1, x, y) => (x1 - x0) * (y - y0) - (y1 - y0) * (x - x0);
     for (let y = miny; y <= maxy; y++) for (let x = minx; x <= maxx; x++) {
       const px = x + 0.5, py = y + 0.5;
       const w0 = e(bx, by, cx, cy, px, py), w1 = e(cx, cy, ax, ay, px, py), w2 = e(ax, ay, bx, by, px, py);
-      if ((w0 >= 0 && w1 >= 0 && w2 >= 0) || (w0 <= 0 && w1 <= 0 && w2 <= 0)) this.set(x, y, c);
+      if ((w0 >= 0 && w1 >= 0 && w2 >= 0) || (w0 <= 0 && w1 <= 0 && w2 <= 0)) this.dot(x, y, c, tex);
     }
   }
   line(x0, y0, x1, y1, c, t = 1) {
-    const n = Math.max(Math.abs(x1 - x0), Math.abs(y1 - y0)) * 2 + 1;
+    const T = Math.max(1, Math.round(t * 1.6));
+    const X0 = x0 * K, Y0 = y0 * K, X1 = x1 * K, Y1 = y1 * K;
+    const n = Math.ceil(Math.max(Math.abs(X1 - X0), Math.abs(Y1 - Y0)) * 1.5) + 1;
     for (let i = 0; i <= n; i++) {
-      const x = x0 + (x1 - x0) * i / n, y = y0 + (y1 - y0) * i / n;
-      for (let a = 0; a < t; a++) for (let b = 0; b < t; b++) this.set(x + a - (t >> 1), y + b - (t >> 1), c);
+      const x = X0 + (X1 - X0) * i / n, y = Y0 + (Y1 - Y0) * i / n;
+      for (let a = 0; a < T; a++) for (let b = 0; b < T; b++) this.dot(Math.round(x + a - (T >> 1)), Math.round(y + b - (T >> 1)), c);
+    }
+  }
+  // fine surface detail at full resolution: fur strokes, scales, cloth weave
+  texture(r) {
+    for (let Y = 0; Y < S; Y++) for (let X = 0; X < S; X++) {
+      const i = Y * S + X, t = this.t[i], c = this.p[i];
+      if (!t || !c) continue;
+      const n = (hash(X + "," + Y) & 1023) / 1023;
+      if (t === "fur" && n < 0.16) this.p[i] = mix(c, n < 0.07 ? "#fff6e0" : "#160c18", 0.22);
+      if (t === "scale" && ((X + ((Y >> 2) & 1) * 2) % 4 === 0) && (Y % 4 === 0)) this.p[i] = mix(c, "#0c0814", 0.3);
+      if (t === "scale" && ((X + ((Y >> 2) & 1) * 2) % 4 === 1) && (Y % 4 === 1)) this.p[i] = mix(c, "#fffbe8", 0.18);
+      if (t === "cloth" && (X + Y) % 6 === 0 && n < 0.5) this.p[i] = mix(c, "#0c0814", 0.12);
+      if (t === "hair" && X % 3 === 0 && n < 0.6) this.p[i] = mix(c, "#0c0814", 0.18);
+      if (t === "rock" && n < 0.12) this.p[i] = mix(c, "#0c0814", 0.35);
     }
   }
   outline(col) {
@@ -66,12 +95,19 @@ class Px {
       if (this.get(x, y)) continue;
       if (this.get(x + 1, y) || this.get(x - 1, y) || this.get(x, y + 1) || this.get(x, y - 1)) add.push([x, y]);
     }
-    for (const [x, y] of add) this.set(x, y, col);
+    for (const [x, y] of add) this.dot(x, y, col);
+  }
+  // soft rim light on the right edge of the figure
+  rim(col) {
+    for (let y = 0; y < S; y++) for (let x = 1; x < S - 1; x++) {
+      const c = this.get(x, y);
+      if (c && !this.get(x + 1, y) && this.get(x - 1, y)) this.p[y * S + x] = mix(c, col, 0.35);
+    }
   }
 }
 
 // ---------- palettes ----------
-const SKIN = ["#f1c7a3", "#e0a77f", "#c98a62", "#a26a45", "#7a4b2f", "#5a3522", "#f6d9bf"];
+const SKIN_UNUSED = ["#f1c7a3", "#e0a77f", "#c98a62", "#a26a45", "#7a4b2f", "#5a3522", "#f6d9bf"];
 const HAIR = ["#2a1b14", "#4b2e1d", "#7a4a26", "#b07a3a", "#d9b25f", "#e8e0d0", "#8c2f22", "#3a3f52", "#5b2a6e"];
 const CLOTH = ["#3f6fb5", "#b5493f", "#4f8f4a", "#7d4fa8", "#c08a2f", "#2f8a8a", "#8a2f5b", "#5c5f6e", "#a86a3a", "#2f4f8a", "#6e8a2f", "#b53f7d"];
 const FUR = ["#d98c3a", "#8e8e96", "#2d2a30", "#7a5236", "#e9dcc4", "#b5652c", "#5f5a55", "#c9a37a"];
@@ -87,12 +123,17 @@ const BG = {
 
 // ---------- keyword classification ----------
 function classify(c) {
-  const sp = (c.species || "").toLowerCase().replace(/\([^)]*\)/g, " ").split(/,| later | then /)[0].replace(/\?/g, " "), role = (c.role || "").toLowerCase(), kind = c.kind || "other";
+  const sp = ((c.look && c.look.species) || c.species || "").toLowerCase().replace(/\([^)]*\)/g, " ").split(/,| later | then /)[0].replace(/\?/g, " "), role = (c.role || "").toLowerCase(), kind = c.kind || "other";
   const t = sp + " " + role;
-  const has = (...w) => w.some(x => t.includes(x));
-  const sph = (...w) => w.some(x => sp.includes(x));
+  const rx = w => new RegExp("(^|[^a-z])" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + (w === "ai" ? "($|[^a-z])" : ""));
+  const has = (...w) => w.some(x => rx(x).test(t));
+  const sph = (...w) => w.some(x => rx(x).test(sp));
   let body;
-  if (sph("ai", "system voice", "gps", "a primal") && !sph("naiad", "kua")) body = "ai";
+  if (sph("tigran", "tiger", "dog soldier", "shepherd", "gnoll", "hyena", "crocodilian", "lizardfolk")) body = "beastfolk";
+  else if (sph("nullian", "grey alien")) body = "alien";
+  else if (sph("saccathian", "squid")) body = "octo";
+  else if (sph("gondii", "hooded")) body = "humanoid";
+  else if (sph("ai", "system voice", "gps", "a primal") && !sph("naiad", "kua")) body = "ai";
   else if (sph("hydra")) body = "hydra";
   else if (sph("spider")) body = "spider";
   else if (sph("cat girl")) body = "humanoid";
@@ -104,6 +145,7 @@ function classify(c) {
   else if (sph("seal")) body = "seal";
   else if (sph("snake", "serpent")) body = "snake";
   else if (sph("naga")) body = "naga";
+  else if (sph("kuma")) body = "bear";
   else if (sph("goose", "skyfowl", "turkey", "bird", "fowl")) body = "bird";
   else if (sph("mantis", "centipede", "insect", "swarm", "grixist", "caterpillar")) body = "bug";
   else if (sph("krakaren", "octo", "shark", "tentacle", "squid")) body = "octo";
@@ -135,6 +177,8 @@ function classify(c) {
   else if (sph("vampire")) race = "vampire";
   else if (sph("undead", "zombie", "soul leech")) race = "undead";
   else if (sph("cyclops")) race = "cyclops";
+  else if (sph("sprite", "fairy", "pixie")) race = "fairy";
+  else if (sph("butterfly")) race = "butterfly";
   else if (sph("cyborg", "robot")) race = "cyborg";
   else if (sph("frost", "ice")) race = "frost";
   else if (sph("doppelganger", "changeling", "shadow")) race = "shade";
@@ -156,15 +200,22 @@ function classify(c) {
   else if (has("queen", "king", "emperor", "empress", "princess", "prince", "royal", "tsarina", "sultan")) hat = "circlet";
   else if (gear === "staff" && has("wizard", "mage", "witch", "warlock", "sorcer")) hat = "pointy";
   else if (gear === "sword" && has("knight", "guard", "soldier", "tank", "commander")) hat = "helm";
-  else if (gear === "dagger") hat = "hood";
+  else if (gear === "dagger" || sph("gondii", "hooded")) hat = "hood";
   return { body, race, gear, hat, kind: BG[kind] ? kind : "other" };
 }
 
 // ---------- body drawers ----------
 function eyes(p, x, y, gap, col = DARK, glow) {
-  p.set(x, y, col); p.set(x + 1, y, col); p.set(x, y + 1, col); p.set(x + 1, y + 1, col);
-  p.set(x + gap, y, col); p.set(x + gap + 1, y, col); p.set(x + gap, y + 1, col); p.set(x + gap + 1, y + 1, col);
-  if (glow) { p.set(x, y, glow); p.set(x + gap, y, glow); } else { p.set(x, y, "#ffffff"); p.set(x + gap, y, "#ffffff"); }
+  for (const ex of gap === 0 ? [x] : [x, x + gap]) {
+    const X = Math.round(ex * K), Y = Math.round(y * K);
+    if (glow) {
+      for (let j = 0; j < 4; j++) for (let i = 0; i < 4; i++) p.dot(X + i, Y + j, (i === 0 || i === 3) && (j === 0 || j === 3) ? col : glow);
+      p.dot(X + 1, Y + 1, "#ffffff"); continue;
+    }
+    for (let j = 0; j < 4; j++) for (let i = 0; i < 4; i++) p.dot(X + i, Y + j, j === 0 ? mix(col === DARK ? "#3a2a2a" : col, DARK, 0.4) : "#f4f0ea");
+    for (let j = 1; j < 4; j++) for (let i = 1; i < 3; i++) p.dot(X + i, Y + j, col);
+    p.dot(X + 2, Y + 2, DARK); p.dot(X + 1, Y + 1, "#ffffff");
+  }
 }
 
 function drawGear(p, g, r) {
@@ -179,8 +230,11 @@ function drawGear(p, g, r) {
   return cloth;
 }
 
+const NEUTRAL_SKIN = "#c4966f"; // used when the books don't describe a human's skin tone
 function humanoid(p, g, r, c) {
-  let skin = pick(r, SKIN), hair = pick(r, HAIR);
+  const L = g.look || {};
+  let skin = NEUTRAL_SKIN, hair = pick(r, HAIR);
+  if ("hair" in L) hair = L.hair;
   if (g.race === "goblin") skin = pick(r, ["#7fae4a", "#9abc5a", "#6a9a3a"]);
   if (g.race === "orc") skin = pick(r, ["#6f8a4a", "#8a7a4a", "#5f7a5a", "#9a6a4a"]);
   if (g.race === "undead") skin = pick(r, ["#a3b09a", "#8f9c8a"]);
@@ -189,7 +243,17 @@ function humanoid(p, g, r, c) {
   if (g.race === "shade") skin = pick(r, ["#6b6f8a", "#5a5a72", "#7a6a8a"]);
   if (g.race === "clown") skin = "#f4f1ec";
   if (g.race === "divine") skin = pick(r, ["#f3d9a4", "#c99868", "#8fd0e0", "#e6b8d6", "#b8e0a8"]);
-  const S_ = mat(skin), H = mat(hair), cl = mat(pick(r, CLOTH)), pants = mat(pick(r, ["#3a3f52", "#4a3a2a", "#2a3a4a", "#5a4a3a", "#3a4a3a"]));
+  if (g.race === "fairy") skin = pick(r, ["#f0c8d8", "#c8e0f0", "#d8f0c8"]);
+  if (g.race === "butterfly") skin = "#8a8496"; // stone-grey: a race look, not a skin tone
+  if (L.skin) skin = L.skin;
+  if (L.fur) skin = L.fur;
+  // wings (fairies and butterfly folk) sit behind the body
+  if (g.race === "fairy" || g.race === "butterfly") {
+    const w = mat(L.wings || pick(r, ["#ff9ad0", "#9ad8ff", "#ffcf6a", "#b48aff"]));
+    p.ell(18, 26, 10, 13, w); p.ell(46, 26, 10, 13, w); p.ell(20, 44, 7, 8, w); p.ell(44, 44, 7, 8, w);
+    for (const [x, y] of [[16, 22], [48, 22], [20, 44], [44, 44]]) p.ell(x, y, 3, 3.5, mat(mix(w.b, "#ffffff", 0.45)), true);
+  }
+  const S_ = mat(skin, L.fur ? "fur" : g.race === "lizard" ? "scale" : null), H = mat(hair || "#000000", "hair"), cl = mat(pick(r, CLOTH), "cloth"), pants = mat(pick(r, ["#3a3f52", "#4a3a2a", "#2a3a4a", "#5a4a3a", "#3a4a3a"]), "cloth");
   const robe = g.gear === "staff" || g.race === "divine" || r() < 0.15;
   const small = g.race === "gnome" || g.race === "dwarf";
   const oy = small ? 6 : 0;
@@ -212,13 +276,20 @@ function humanoid(p, g, r, c) {
   if (g.race === "cyclops") { p.ell(32, hy - 1, 3.5, 3, mat("#ffffff"), true); p.ell(32, hy - 1, 1.8, 1.8, mat(DARK), true); p.set(31, hy - 2, "#fff"); }
   else if (g.race === "shade") eyes(p, 27, hy - 1, 8, "#e8f0ff", "#9fd8ff");
   else if (g.race === "vampire") eyes(p, 27, hy - 1, 8, "#a01020", "#ff4050");
-  else eyes(p, 27, hy - 1, 8);
+  else if (L.eyeNote && /coal|glow/.test(L.eyeNote)) eyes(p, 27, hy - 1, 8, "#401000", L.eyes);
+  else eyes(p, 27, hy - 1, 8, L.eyes || pick(r, ["#4a3020", "#2a4a6a", "#3a5a2a", "#5a4020", "#202020"]));
   if (g.race === "clown") { p.ell(32, hy + 3, 2, 2, mat("#d02a2a")); p.line(28, hy + 6, 36, hy + 6, "#d02a2a"); }
   else p.line(30, hy + 5, 34, hy + 5, mix(skin, DARK, 0.5));
   if (g.race === "orc") { p.set(29, hy + 6, "#fff"); p.set(35, hy + 6, "#fff"); }
   if (g.race === "cyborg") { p.rect(34, hy - 4, 7, 6, mat(METAL)); p.set(37, hy - 1, "#ff3030"); p.set(38, hy - 1, "#ff3030"); }
   // hair
-  const style = g.hat === "hood" ? "hood" : pick(r, ["short", "long", "bun", "spiky", "bald", "side", "short"]);
+  const hn = (L.hairNote || "").toLowerCase();
+  const rs = rng(hash("hair#" + (c && c.name || ""))); // same hairstyle for a character in every book
+  let style = g.hat === "hood" ? "hood" : pick(rs, ["short", "long", "bun", "spiky", "side", "short"]);
+  if (style !== "hood") {
+    if (!hair || /bald/.test(hn)) style = "bald";
+    else if (/bun/.test(hn)) style = "bun"; else if (/long/.test(hn)) style = "long"; else if (/short|crop/.test(hn)) style = "short";
+  }
   if (style === "hood") { const hood = mat(mix(cl.b, DARK, 0.25)); for (let y = hy - 12; y < hy + 10; y++) for (let x = 20; x < 45; x++) { const nx = (x - 32) / 12.5, ny = (y - hy + 1) / 12; if (nx * nx + ny * ny <= 1 && !((x - 32) ** 2 / 64 + (y - hy - 1) ** 2 / 72 <= 1)) p.set(x, y, nx < -0.3 ? hood.h : nx > 0.4 ? hood.s : hood.b); } }
   else if (style !== "bald") {
     p.ell(32, hy - 6, 10.5, 6, H);
@@ -226,8 +297,9 @@ function humanoid(p, g, r, c) {
     if (style === "bun") p.ell(32, hy - 13, 4, 3.5, H);
     if (style === "spiky") for (let i = 0; i < 5; i++) p.tri(23 + i * 4.5, hy - 8, 27 + i * 4.5, hy - 8, 25 + i * 4.5, hy - 15, H.b);
     if (style === "side") p.tri(22, hy - 9, 42, hy - 9, 22, hy + 2, H.b);
+    if (L.streak) { p.line(28, hy - 11, 26, hy - 2, L.streak, 1.4); }
   }
-  if (g.race === "dwarf" || (g.race === "human" && r() < 0.18)) { const B = mat(hair); p.tri(23, hy + 3, 41, hy + 3, 32, hy + 15, B.b); p.ell(32, hy + 6, 8, 5, B); p.line(30, hy + 5, 34, hy + 5, B.d); }
+  if (g.race === "dwarf" || (g.race === "human" && hair && !L.skinNote && r() < 0.18)) { const B = mat(hair); p.tri(23, hy + 3, 41, hy + 3, 32, hy + 15, B.b); p.ell(32, hy + 6, 8, 5, B); p.line(30, hy + 5, 34, hy + 5, B.d); }
   // headgear
   if (g.hat === "halo") for (let a = 0; a < Math.PI * 2; a += 0.08) p.set(32 + Math.cos(a) * 9, hy - 15 + Math.sin(a) * 2.5, GOLD);
   if (g.hat === "pointy") { const w = mat(pick(r, CLOTH)); p.tri(20, hy - 6, 44, hy - 6, 34, hy - 26, w.b); p.rect(18, hy - 7, 28, 3, w); p.set(34, hy - 25, GOLD); }
@@ -238,8 +310,25 @@ function humanoid(p, g, r, c) {
   drawGear(p, g, r);
 }
 
+function beastfolk(p, g, r, c) {
+  const sp = ((g.look && g.look.species) || g.species || "").toLowerCase();
+  const croc = /crocodil|lizard/.test(sp), tiger = /tigran|tiger/.test(sp);
+  const fur = (g.look && (g.look.fur || g.look.skin)) || (croc ? "#5f7a52" : pick(r, ["#8a6a4a", "#a0784a", "#6a5a4a"]));
+  humanoid(p, { ...g, race: croc ? "lizard" : "human", look: { ...(g.look || {}), skin: fur, hair: null } }, r, c);
+  const f = mat(fur, croc ? "scale" : "fur"), hy = 19;
+  p.ell(32, hy, 10, 10, f);
+  if (croc) { p.rect(18, hy + 1, 16, 7, f); p.line(18, hy + 5, 32, hy + 5, mix(fur, DARK, .55)); for (let x = 19; x < 31; x += 2) p.set(x, hy + 6, "#f0ead8"); eyes(p, 30, hy - 5, 6, "#c8a020"); }
+  else {
+    p.tri(22, hy - 4, 25, hy - 16, 29, hy - 6, f.b, f.tex); p.tri(35, hy - 6, 39, hy - 16, 42, hy - 4, f.b, f.tex);
+    p.ell(23, hy + 4, 7, 5, f); p.ell(23, hy + 6, 5, 3, mat(mix(fur, "#fff6e8", 0.5))); p.set(17, hy + 3, DARK);
+    eyes(p, 26, hy - 2, 8, tiger ? "#c8a020" : "#5a3a1a");
+    if (tiger) for (let i = 0; i < 4; i++) p.line(27 + i * 3, hy - 9, 26 + i * 3, hy - 5, "#1a1210", 1);
+    if (/shepherd|dog soldier/.test(sp)) p.ell(32, hy - 3, 7, 5, mat(mix(fur, "#140c08", 0.6)));
+  }
+}
+
 function cat(p, g, r) {
-  const f = mat(pick(r, FUR)), belly = mat(mix(f.b, "#fff8ec", 0.55));
+  const f = mat((g.look && g.look.fur) || pick(r, FUR), "fur"), belly = mat(mix(f.b, "#fff8ec", 0.55));
   for (let a = 0; a < 1.6; a += 0.04) p.ell(46 + Math.cos(a + 3.6) * -8, 46 - Math.sin(a) * 14, 2.2, 2.2, f, true);
   p.ell(33, 46, 13, 10, f); p.ell(33, 49, 7, 6, belly);
   p.rect(24, 52, 5, 8, f); p.rect(37, 52, 5, 8, f);
@@ -252,7 +341,7 @@ function cat(p, g, r) {
 }
 
 function dog(p, g, r) {
-  const f = mat(pick(r, FUR)), sp = (g.species || "");
+  const f = mat((g.look && g.look.fur) || pick(r, FUR), "fur"), sp = (g.species || "");
   p.ell(34, 44, 15, 9, f); p.rect(22, 48, 5, 11, f); p.rect(41, 48, 5, 11, f);
   p.line(48, 40, 56, 32, f.b, 3);
   p.ell(22, 32, 10, 9, f); p.ell(14, 35, 6, 4.5, f); p.set(9, 34, DARK); p.set(9, 35, DARK);
@@ -262,7 +351,7 @@ function dog(p, g, r) {
 }
 
 function raptor(p, g, r) {
-  const sc = mat(pick(r, SCALE)), bel = mat(mix(sc.b, "#f0e8c8", 0.5));
+  const sc = mat(pick(r, SCALE), "scale"), bel = mat(mix(sc.b, "#f0e8c8", 0.5));
   for (let i = 0; i < 18; i++) p.ell(40 + i * 1.1, 44 - i * 0.7, 4 - i * 0.18, 3.2 - i * 0.15, sc, true);
   p.ell(32, 42, 11, 9, sc); p.ell(30, 45, 6, 5, bel);
   p.rect(26, 48, 4, 10, sc); p.rect(34, 48, 4, 10, sc); p.line(24, 58, 30, 58, sc.d, 2); p.line(32, 58, 38, 58, sc.d, 2);
@@ -304,20 +393,20 @@ function spider(p, g, r) {
 }
 
 function snake(p, g, r) {
-  const c = mat(pick(r, SCALE));
+  const c = mat(pick(r, SCALE), "scale");
   for (let a = 0; a < 10; a += 0.12) { const rr = 18 - a * 1.3; p.ell(32 + Math.cos(a) * rr, 46 + Math.sin(a) * rr * 0.45, 4, 3.5, c, true); }
   p.line(32, 44, 26, 24, c.b, 6); p.ell(26, 20, 7, 5.5, c); eyes(p, 22, 18, 6, "#e0c020"); p.line(19, 23, 15, 26, "#e03040");
 }
 
 function naga(p, g, r) {
-  const c = mat(pick(r, SCALE));
+  const c = mat(pick(r, SCALE), "scale");
   for (let a = 0; a < 7; a += 0.12) { const rr = 16 - a * 1.5; p.ell(32 + Math.cos(a) * rr, 52 + Math.sin(a) * rr * 0.4, 4, 3.4, c, true); }
   const sub = new Px(); humanoid(sub, { ...g, gear: g.gear === "none" ? "staff" : g.gear }, r);
-  for (let y = 0; y < 46; y++) for (let x = 0; x < S; x++) { const v = sub.get(x, y); if (v) p.set(x, y, v); }
+  for (let y = 0; y < 46 * K; y++) for (let x = 0; x < S; x++) { const v = sub.get(x, y); if (v) p.dot(x, y, v); }
 }
 
 function bird(p, g, r) {
-  const c = mat(pick(r, ["#e8e4d8", "#8a6a3a", "#3a5a8a", "#b84a2a", "#5a5a5a"]));
+  const c = mat((g.look && g.look.fur) || pick(r, ["#e8e4d8", "#8a6a3a", "#3a5a8a", "#b84a2a", "#5a5a5a"]), "fur");
   p.ell(34, 42, 14, 12, c); p.tri(40, 36, 60, 30, 50, 50, c.s); p.ell(24, 26, 8, 8, c);
   p.tri(14, 26, 19, 23, 19, 29, "#e0a020"); eyes(p, 23, 23, 0, DARK);
   p.line(30, 54, 30, 60, "#e0a020", 2); p.line(38, 54, 38, 60, "#e0a020", 2);
@@ -332,7 +421,7 @@ function bug(p, g, r) {
 }
 
 function octo(p, g, r) {
-  const c = mat(pick(r, ["#a04a6a", "#6a4aa0", "#c06a3a", "#3a7a8a", "#8a3a3a"]));
+  const c = mat((g.look && g.look.skin) || pick(r, ["#a04a6a", "#6a4aa0", "#c06a3a", "#3a7a8a", "#8a3a3a"]), "scale");
   for (let i = 0; i < 6; i++) { let x = 14 + i * 7, y = 38; for (let k = 0; k < 20; k++) { x += Math.sin(k * 0.5 + i) * 0.9; y += 1; p.ell(x, y, 2.6 - k * 0.08, 2.4, c, true); } }
   p.ell(32, 26, 16, 15, c); eyes(p, 24, 26, 13, "#ffe060", "#ffffff");
   for (let i = 0; i < 6; i++) p.set(20 + i * 5, 36, c.h);
@@ -351,9 +440,9 @@ function wisp(p, g, r) {
 }
 
 function golem(p, g, r) {
-  const c = mat(pick(r, ["#8a7a6a", "#6a6a72", "#9a6a4a", "#5a4a4a", "#7a8a8a"]));
+  const c = mat((g.look && g.look.skin) || pick(r, ["#8a7a6a", "#6a6a72", "#9a6a4a", "#5a4a4a", "#7a8a8a"]), "rock");
   p.rect(20, 26, 24, 22, c); p.rect(10, 28, 9, 18, c); p.rect(45, 28, 9, 18, c); p.rect(22, 48, 8, 12, c); p.rect(34, 48, 8, 12, c);
-  p.rect(24, 10, 16, 15, c); eyes(p, 27, 16, 7, "#202020", pick(r, ["#ff8a2a", "#5ad0ff", "#a0ff5a"]));
+  p.rect(24, 10, 16, 15, c); eyes(p, 27, 16, 7, "#202020", (g.look && g.look.eyes) || pick(r, ["#ff8a2a", "#5ad0ff", "#a0ff5a"]));
   p.line(24, 34, 32, 30, c.d); p.line(36, 40, 42, 36, c.d);
 }
 
@@ -378,7 +467,7 @@ function pig(p, g, r) {
 }
 
 function bear(p, g, r) {
-  const c = mat(pick(r, ["#6a4a30", "#3a2a20", "#a07a50", "#e8e0d0"]));
+  const c = mat((g.look && g.look.fur) || pick(r, ["#6a4a30", "#3a2a20", "#a07a50", "#e8e0d0"]), "fur");
   p.ell(32, 46, 16, 13, c); p.ell(32, 26, 11, 10, c); p.ell(23, 17, 4, 4, c); p.ell(41, 17, 4, 4, c);
   p.ell(32, 30, 5, 4, mat(mix(c.b, "#f0d8b0", .4))); p.set(32, 28, DARK); eyes(p, 27, 23, 9, DARK);
   p.ell(18, 48, 5, 7, c); p.ell(46, 48, 5, 7, c);
@@ -443,7 +532,7 @@ function monster(p, g, r) {
 }
 
 function alien(p, g, r) {
-  const sk = mat(pick(r, ALIEN)), cl = mat(pick(r, CLOTH));
+  const sk = mat((g.look && g.look.skin) || pick(r, ALIEN)), cl = mat(pick(r, CLOTH), "cloth");
   p.rect(24, 34, 16, 16, cl); p.rect(19, 35, 5, 12, cl); p.rect(40, 35, 5, 12, cl); p.rect(25, 50, 5, 9, cl); p.rect(34, 50, 5, 9, cl);
   if (g.kind === "showrunner" || g.gear === "clipboard") { p.tri(28, 34, 36, 34, 32, 44, "#f2efe6"); p.line(32, 36, 32, 44, "#a02a2a", 2); }
   p.ell(32, 20, 13, 13, sk);
@@ -468,32 +557,35 @@ function ai(p, g, r) {
 }
 
 function hydra(p, g, r) {
-  const c = mat(pick(r, SCALE));
+  const c = mat(pick(r, SCALE), "scale");
   p.ell(32, 48, 18, 10, c);
   for (const [dx, h] of [[-12, 28], [0, 34], [12, 28]]) { p.line(32 + dx * 0.5, 44, 32 + dx, 50 - h, c.b, 5); p.ell(32 + dx, 48 - h, 5.5, 4.5, c); eyes(p, 30 + dx, 46 - h, 3, "#202020", "#ffd040"); }
 }
 
-const DRAW = { humanoid, cat, dog, raptor, goat, crab, seal, spider, snake, naga, bird, bug, octo, slime, wisp, golem, head, mimic, pig, bear, rodent, turtle, kangaroo, plant, ghost, fishfolk, demon, monster, alien, ai, hydra };
+const DRAW = { humanoid, beastfolk, cat, dog, raptor, goat, crab, seal, spider, snake, naga, bird, bug, octo, slime, wisp, golem, head, mimic, pig, bear, rodent, turtle, kangaroo, plant, ghost, fishfolk, demon, monster, alien, ai, hydra };
 
 function background(p, g, r) {
   const [a, b] = BG[g.kind];
-  for (let y = 0; y < S; y++) for (let x = 0; x < S; x++) {
-    const d = Math.hypot(x - 32, y - 28) / 44;
-    const bayer = [[0, 8, 2, 10], [12, 4, 14, 6], [3, 11, 1, 9], [15, 7, 13, 5]][y & 3][x & 3] / 16;
-    p.set(x, y, d + bayer * 0.25 < 0.62 ? b : (d + bayer * 0.2 < 0.85 ? mix(a, b, 0.35) : a));
+  for (let Y = 0; Y < S; Y++) for (let X = 0; X < S; X++) {
+    const d = Math.hypot(X / K - 32, Y / K - 28) / 44, bayer = BAYER[Y & 3][X & 3] / 16;
+    p.dot(X, Y, d + bayer * 0.18 < 0.5 ? mix(b, "#ffffff", 0.06) : d + bayer * 0.18 < 0.66 ? b : (d + bayer * 0.18 < 0.86 ? mix(a, b, 0.35) : a));
   }
-  // floor shadow
-  p.ell(32, 59, 18, 3.5, { b: mix(a, "#000", .45), s: mix(a, "#000", .45), d: mix(a, "#000", .45), h: mix(a, "#000", .45) }, true);
+  // a few dust motes and the floor shadow
+  for (let i = 0; i < 26; i++) p.dot(Math.floor(r() * S), Math.floor(r() * S * 0.8), mix(b, "#ffffff", 0.35));
+  p.ell(32, 59, 18, 3.5, { b: mix(a, "#000", .45) }, true);
 }
 
 const cache = new Map();
-export function spriteFor(c, size = 64) {
-  const key = c.name + "|" + c.species + "|" + c.kind + "|" + c.role + "|" + size;
+// book: the book being viewed; c.look carries that book's colouring and race (see data/bookN.json)
+export function spriteFor(c) {
+  const key = [c.name, c.species, c.kind, c.role, JSON.stringify(c.look || {})].join("|");
   if (cache.has(key)) return cache.get(key);
-  const g = classify(c); g.species = c.species;
-  const r = rng(hash(c.name + "#" + (c.species || "")));
+  const g = classify(c); g.species = (c.look && c.look.species) || c.species; g.look = c.look || {};
+  const r = rng(hash(c.name + "#" + g.species));
   const fig = new Px();
   (DRAW[g.body] || humanoid)(fig, g, r, c);
+  fig.texture(r);
+  fig.rim(BG[g.kind][1]);
   fig.outline("#140c1c");
   const out = new Px();
   background(out, g, r);
