@@ -365,9 +365,21 @@ function boxCards(x) {
   const cards = x.items && x.items.length ? x.items.map((it, k) => {
     const who = it.match(/^(Carl|Donut|Katia|Mongo|Imani|Elle|Louis|Prepotente|Mordecai|Zev):\s*(.+)$/);
     const name = who ? who[2] : it, sp = itemSprite({ name, type: "", looks: name, rarity: x.tier });
-    return `<div class="lb-card" style="--i:${k};--n:${x.items.length}"><img src="${sp.url}" alt="" width="56" height="56"><span>${who ? `<small>${esc(who[1])}</small>` : ""}${esc(name.charAt(0).toUpperCase() + name.slice(1))}</span></div>`;
+    return `<button type="button" class="lb-card" data-item="${esc(name)}" style="--i:${k};--n:${x.items.length}"><img src="${sp.url}" alt="" width="56" height="56"><span>${who ? `<small>${esc(who[1])}</small>` : ""}${esc(name.charAt(0).toUpperCase() + name.slice(1))}<em class="lb-go">Open in Gear ›</em></span></button>`;
   }) : [`<div class="lb-card empty" style="--i:0;--n:1"><span class="qmark">?</span><span>The wiki doesn't say what was inside.</span></div>`];
   return `<div class="lb-cards" aria-live="polite">${cards.join("")}</div>`;
+}
+
+// match a loot-box item to a Gear entry by name, ignoring notes in brackets and leading "the/a/an"
+async function findGearFor(b) {
+  const idx = await loadIndex();
+  const books = [b, ...(await Promise.all(idx.books.filter(x => x.number !== b.number && unlocked(x.number)).map(x => loadBook(x.number))))];
+  const clean = t => norm(t).replace(/\([^)]*\)/g, " ").replace(/^(the|an?)\s+/, "").replace(/[^a-z0-9 ]+/g, " ").replace(/\s+/g, " ").trim();
+  const pool = books.flatMap(bk => bk.gear.map(g => ({ n: bk.number, g, key: clean(g.name) })));
+  return item => {
+    const q = clean(item); if (q.length < 3) return null;
+    return pool.find(p => p.key === q) || pool.find(p => p.key.includes(q) || (p.key.length > 5 && q.includes(p.key))) || null;
+  };
 }
 
 function lootBoxes(panel, b) {
@@ -400,6 +412,16 @@ function lootBoxes(panel, b) {
       setTimeout(() => { el.classList.remove("opening"); el.classList.add("opened"); btn.setAttribute("aria-expanded", "true"); btn.setAttribute("aria-label", "Close " + name); hint.textContent = "Tap the box to close it"; }, 900);
     });
   });
+  // each content card opens that item in the Gear tab (this book first, then other unlocked books), or a search
+  findGearFor(b).then(find => panel.querySelectorAll(".lb-card[data-item]").forEach(card => {
+    const hit = find(card.dataset.item);
+    card.querySelector(".lb-go").textContent = hit ? (hit.n === b.number ? "Open in Gear ›" : `Open in Book ${hit.n} Gear ›`) : "Search for it ›";
+    card.addEventListener("click", e => {
+      e.stopPropagation();
+      if (hit) { pendingFind = hit.g.name; location.hash = `#/book/${hit.n}/gear`; }
+      else location.hash = "#/search/" + encodeURIComponent(card.dataset.item.replace(/\([^)]*\)/g, "").trim());
+    });
+  }));
 }
 
 function gearTab(panel, b) {
