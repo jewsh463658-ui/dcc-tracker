@@ -2462,61 +2462,98 @@
    "name": "I Have the Conch Box",
    "tier": "Gold",
    "how": "Lord of the Flies: a trap of yours set off by another crawler (Floor 8)",
-   "contents": "?"
+   "contents": "?",
+   "items": [],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Tserendolgor Box",
    "tier": "Platinum",
    "how": "Carl: Chickenshit Exploit (card loophole used to kill Quan Ch)",
-   "contents": "?"
+   "contents": "?",
+   "items": [],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Pet Box",
    "tier": "Gold",
    "how": "Carl: Used Pet (took in Tserendolgor's pet)",
-   "contents": "?"
+   "contents": "?",
+   "items": [],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Heavy Metal Box",
    "tier": "Celestial",
    "how": "Carl: Touched by a Demon (touched by a Sheol demon lord)",
-   "contents": "? (came with a Holy Diver cassette)"
+   "contents": "? (came with a Holy Diver cassette)",
+   "items": [],
+   "look": "",
+   "note": "Came with a Holy Diver cassette"
   },
   {
    "name": "Spicy Box",
    "tier": "Legendary",
    "how": "Carl: Unbirthing (teleporting inside Samantha's neck)",
-   "contents": "?"
+   "contents": "?",
+   "items": [],
+   "look": "",
+   "note": ""
   },
   {
    "name": "(opening batch, Floor 9 start)",
    "tier": "?",
    "how": "Carl",
-   "contents": "Reaper Spider Minion Patch, Enchanted Toe Ring of the Well-Balanced (legendary), celestial Gloom Wraith Phase skill potion"
+   "contents": "Reaper Spider Minion Patch, Enchanted Toe Ring of the Well-Balanced (legendary), celestial Gloom Wraith Phase skill potion",
+   "items": [
+    "Reaper Spider Minion Patch",
+    "Enchanted Toe Ring of the Well-Balanced (legendary)",
+    "Celestial Gloom Wraith Phase skill potion"
+   ],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Have You Goddamned Figured Out How To Use This In Conjunction With the Fucking Voodoo Book Yet? Jesus Christ I Can Only Help You So Much box",
    "tier": "Platinum",
    "how": "Carl: killing an opponent with a borrowed skill or spell (ch. 57)",
-   "contents": "?"
+   "contents": "?",
+   "items": [],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Celestial boxes from the Club Vanquisher raid",
    "tier": "Celestial (x7)",
    "how": "The raid team",
-   "contents": "? (Carl's Enchanted Hairbrush of the Beefmaster is his third celestial item ?)"
+   "contents": "? (Carl's Enchanted Hairbrush of the Beefmaster is his third celestial item ?)",
+   "items": [],
+   "look": "",
+   "note": "Carl's Enchanted Hairbrush of the Beefmaster is his third celestial item ?"
   },
   {
    "name": "Fan Box",
    "tier": "Gold",
    "how": "Carl: viewership at an Earth homeless shelter (Floor 8)",
-   "contents": "About 2,000 rounds of ammo and a plain leather shoulder holster"
+   "contents": "About 2,000 rounds of ammo and a plain leather shoulder holster",
+   "items": [
+    "About 2,000 rounds of ammo",
+    "A plain leather shoulder holster"
+   ],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Fan Box",
    "tier": "Legendary",
    "how": "Carl: Holistic! (voted only by Naga viewers)",
-   "contents": "Opened in Book 8"
+   "contents": "Opened in Book 8",
+   "items": [],
+   "look": "",
+   "note": "Opened in Book 8"
   }
  ]
 }

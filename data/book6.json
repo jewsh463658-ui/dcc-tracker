@@ -2299,91 +2299,142 @@
    "name": "Predator Box",
    "tier": "Celestial",
    "how": "Carl: Apex Predator (most hunter kills, Floor 6)",
-   "contents": "The Scavenger's Daughter back patch; box was a glowing spinning demon skull that burst into fireflies"
+   "contents": "The Scavenger's Daughter back patch; box was a glowing spinning demon skull that burst into fireflies",
+   "items": [
+    "The Scavenger's Daughter back patch"
+   ],
+   "look": "Box was a glowing spinning demon skull that burst into fireflies",
+   "note": ""
   },
   {
    "name": "Hunter Champion Box",
    "tier": "Legendary",
    "how": "Carl: Scourge (most hunter hands at the masquerade)",
-   "contents": "?"
+   "contents": "?",
+   "items": [],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Apostate Box",
    "tier": "Platinum",
    "how": "Carl: Marked for Life (survived a god who marked him entering his realm)",
-   "contents": "? (Nipple Ring of the Defiler likely ?)"
+   "contents": "? (Nipple Ring of the Defiler likely ?)",
+   "items": [],
+   "look": "",
+   "note": "Nipple Ring of the Defiler likely ?"
   },
   {
    "name": "Orgy Guy Box",
    "tier": "Platinum",
    "how": "Ménage à Quatro: surviving the four-way boss battle",
-   "contents": "?"
+   "contents": "?",
+   "items": [],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Stranger Danger Box",
    "tier": "Bronze",
    "how": "Interloper: letting a boss (Asojano) into a safe room",
-   "contents": "?"
+   "contents": "?",
+   "items": [],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Spam Box",
    "tier": "Silver",
    "how": "Carl: Smeat (acting as a minion in a card battle)",
-   "contents": "?"
+   "contents": "?",
+   "items": [],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Prepotente Box",
    "tier": "Gold",
    "how": "Cascadia's Turquoise Taco: ending a card fight before any card is played",
-   "contents": "?"
+   "contents": "?",
+   "items": [],
+   "look": "Shaped like a goat's head",
+   "note": ""
   },
   {
    "name": "Talk of the Town Box",
    "tier": "Gold",
    "how": "LBC: taunting an enemy with clothing",
-   "contents": "?"
+   "contents": "?",
+   "items": [],
+   "look": "",
+   "note": ""
   },
   {
    "name": "That was Disgusting Box",
    "tier": "Platinum",
    "how": "Pincushioned: both eyes stabbed",
-   "contents": "?"
+   "contents": "?",
+   "items": [],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Wand Box",
    "tier": "Gold",
    "how": "Using a wand in a fight",
-   "contents": "?"
+   "contents": "?",
+   "items": [],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Hell In A Handbasket Box",
    "tier": "Platinum",
    "how": "Holy Hell: being near royalty of Sheol",
-   "contents": "?"
+   "contents": "?",
+   "items": [],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Gobble Box",
    "tier": "Gold",
    "how": "?",
-   "contents": "?; the box is shaped like a turkey"
+   "contents": "?; the box is shaped like a turkey",
+   "items": [],
+   "look": "The box is shaped like a turkey",
+   "note": ""
   },
   {
    "name": "Fan Box",
    "tier": "Platinum",
    "how": "Donut: singing at the Butcher's Masquerade",
-   "contents": "The Bard's Golden Throat"
+   "contents": "The Bard's Golden Throat",
+   "items": [
+    "The Bard's Golden Throat"
+   ],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Fan Box",
    "tier": "Gold",
    "how": "Carl: viewership during the meeting with Imogen",
-   "contents": "Massage coupon for a Desperado Club back-room spa"
+   "contents": "Massage coupon for a Desperado Club back-room spa",
+   "items": [
+    "Massage coupon for a Desperado Club back-room spa"
+   ],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Benefactor Box",
    "tier": "Celestial",
    "how": "Donut, from Long Haul Biological Waste Management Solutions",
-   "contents": "? (her first Celestial)"
+   "contents": "? (her first Celestial)",
+   "items": [],
+   "look": "",
+   "note": "Her first Celestial"
   }
  ]
 }

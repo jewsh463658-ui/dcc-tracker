@@ -361,16 +361,28 @@ function progHTML(b, c) {
     </div>`;
 }
 
+function boxCards(x) {
+  const cards = x.items && x.items.length ? x.items.map((it, k) => {
+    const who = it.match(/^(Carl|Donut|Katia|Mongo|Imani|Elle|Louis|Prepotente|Mordecai|Zev):\s*(.+)$/);
+    const name = who ? who[2] : it, sp = itemSprite({ name, type: "", looks: name, rarity: x.tier });
+    return `<div class="lb-card" style="--i:${k};--n:${x.items.length}"><img src="${sp.url}" alt="" width="56" height="56"><span>${who ? `<small>${esc(who[1])}</small>` : ""}${esc(name.charAt(0).toUpperCase() + name.slice(1))}</span></div>`;
+  }) : [`<div class="lb-card empty" style="--i:0;--n:1"><span class="qmark">?</span><span>The wiki doesn't say what was inside.</span></div>`];
+  return `<div class="lb-cards" aria-live="polite">${cards.join("")}</div>`;
+}
+
 function lootBoxes(panel, b) {
   panel.innerHTML = `
-    <p class="muted note">Each box is an original drawing styled by its tier. Tap a box to open it. Box names are as the wiki lists them; how each was earned and what was inside are in our own words, with "?" where the wiki doesn't say.</p>
+    <p class="muted note">Tap a box to open it and see what it gave; tap again to close it. Boxes are original drawings styled by tier, and boxes the books describe get their own shape. Box names are as the wiki lists them; everything else is in our own words, with "?" where the wiki doesn't say.</p>
     <div class="card"><h2>How boxes work</h2><div id="howbox"></div><div class="tier-row" id="tiers"></div></div>
     <div class="box-grid">${b.boxes.map((x, i) => `
       <article class="lbox" data-i="${i}" style="--t:${rarityColour(x.tier)}">
-        <button type="button" class="box-btn" aria-label="Open ${esc(x.name)}">${boxSVG(x)}</button>
+        <button type="button" class="box-btn" aria-expanded="false" aria-label="Open ${esc(x.name)}">${boxSVG(x)}</button>
         <div class="lb-body"><div class="kicker">${esc(x.tier || "?")}</div><h3>${esc(x.name)}</h3>
           ${more("Earned: " + x.how, "lb-how")}
-          <p class="lb-contents"><b>Inside:</b> ${esc(x.contents || "?")}</p></div>
+          ${x.look ? `<p class="muted small lb-look">${esc(x.look)}.</p>` : ""}
+          ${x.note ? `<p class="muted small">${esc(x.note.replace(/^\?\s*/, ""))}</p>` : ""}
+          <p class="lb-hint muted small">Tap the box to open it</p></div>
+        ${boxCards(x)}
       </article>`).join("")}</div>`;
   fetch("data/boxes.json").then(r => r.json()).then(d => {
     $("#howbox", panel).innerHTML = more(d.how, "how");
@@ -378,12 +390,14 @@ function lootBoxes(panel, b) {
     fitMore(panel);
   });
   panel.querySelectorAll(".lbox").forEach(el => {
-    const btn = el.querySelector(".box-btn");
+    const btn = el.querySelector(".box-btn"), hint = el.querySelector(".lb-hint"), name = el.querySelector("h3").textContent;
     btn.addEventListener("click", () => {
       if (el.classList.contains("opening")) return;
-      el.classList.remove("opened"); void el.offsetWidth;
+      if (el.classList.contains("opened")) {
+        el.classList.remove("opened"); btn.setAttribute("aria-expanded", "false"); btn.setAttribute("aria-label", "Open " + name); hint.textContent = "Tap the box to open it"; return;
+      }
       el.classList.add("opening");
-      setTimeout(() => { el.classList.remove("opening"); el.classList.add("opened"); }, 900);
+      setTimeout(() => { el.classList.remove("opening"); el.classList.add("opened"); btn.setAttribute("aria-expanded", "true"); btn.setAttribute("aria-label", "Close " + name); hint.textContent = "Tap the box to close it"; }, 900);
     });
   });
 }

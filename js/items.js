@@ -60,7 +60,12 @@ export function rarityColour(r) { const t = (r || "").toLowerCase(); for (const 
 
 function kindOf(g) {
   const t = (g.type + " " + g.name).toLowerCase();
-  const has = (...w) => w.some(x => t.includes(x));
+  // whole words only (with plurals), so "car" doesn't match "Carl's"
+  const has = (...w) => w.some(x => new RegExp("(^|[^a-z])" + x + "(s|es)?($|[^a-z])").test(t));
+  const ty = (g.type || "").toLowerCase();
+  if (/headwear|hat/.test(ty)) return /crown|tiara/i.test(g.name) ? "crown" : "hat";
+  if (/vehicle/.test(ty)) return "vehicle";
+  if (has("patch")) return "patch";
   if (has("vehicle", "chopper", "bike", "biplane", "car", "tank", "train")) return "vehicle";
   if (has("tattoo")) return "tattoo";
   if (has("potion", "elixir", "brew")) return "potion";
@@ -109,6 +114,7 @@ const DRAW = {
   food(g, c) { g.ell(48, 54, 30, 18, c === "#e8b53a" ? "#c8904a" : c); for (let i = 0; i < 6; i++) g.ell(30 + i * 7, 50 + (i % 2) * 6, 2, 2, mix(c, "#140a20", .4), true); },
   kit(g, c) { g.rect(16, 34, 64, 44, c); g.rect(16, 30, 64, 10, mix(c, "#ffffff", .25)); g.rect(40, 20, 16, 12, mix(c, "#140a20", .3)); g.rect(44, 46, 8, 8, "#e8b53a"); },
   token(g, c) { g.ell(48, 50, 28, 28, c); g.ell(48, 50, 20, 20, mix(c, "#ffffff", .25)); g.poly([[48, 36], [56, 52], [40, 52]], mix(c, "#140a20", .3)); },
+  patch(g, c) { g.ell(48, 50, 34, 30, c); g.ell(48, 50, 28, 24, mix(c, "#ffffff", .2)); for (let a = 0; a < Math.PI * 2; a += .16) g.dot(48 + Math.cos(a) * 31, 50 + Math.sin(a) * 27, "#f4ecd8"); g.poly([[48, 32], [62, 50], [48, 68], [34, 50]], mix(c, "#140a20", .35)); g.ell(48, 50, 5, 5, "#e8b53a"); },
   orb(g, c) { g.ell(48, 48, 30, 30, c); g.ell(38, 38, 8, 8, "#ffffff", true); },
 };
 
@@ -141,31 +147,106 @@ export const TIER_STYLE = {
 };
 export function tierKey(t) { const s = (t || "").toLowerCase(); for (const k of ["celestial", "legendary", "platinum", "gold", "silver", "bronze"]) if (s.includes(k)) return k; return "other"; }
 
-// an original treasure-chest drawing; the emblem and studs are picked from the box name
-export function boxSVG(box, size = 120) {
-  const k = tierKey(box.tier), st = TIER_STYLE[k], r = rng(hash(box.name + box.tier)), id = "bx" + (hash(box.name + box.tier + box.how) % 1e8);
+// Box shapes. Most boxes are original treasure chests styled by tier. Where the books describe a box's look
+// (clockwork Legendary boxes, a goblin box of silver scraps, a footlocker-sized pet box, and boxes shaped like a
+// skull, a turkey, a goat's head or a snake's head) the box gets its own original drawing of that object.
+// Each shape has a "body" and a "lid" part, so every box opens the same way.
+export function boxShape(box) {
+  const n = (box.name || "").toLowerCase(), look = (box.look || "").toLowerCase(), k = tierKey(box.tier);
+  if (/skull/.test(look) || n.startsWith("predator box")) return "skull";
+  if (/turkey/.test(look) || n.startsWith("gobble")) return "turkey";
+  if (/goat/.test(look) || n.startsWith("prepotente box")) return "goat";
+  if (/cobra|snake/.test(look)) return "snake";
+  if (n.startsWith("goblin box")) return "scrap";
+  if (n.startsWith("pet box") && k === "bronze") return "footlocker";
+  if (k === "legendary") return "clockwork";
+  return "chest";
+}
+
+function chestParts(st, id, r, shape) {
   const emblems = [
-    `<polygon points="60,52 66,64 60,76 54,64" fill="${st.trim}"/>`,
-    `<circle cx="60" cy="64" r="8" fill="none" stroke="${st.trim}" stroke-width="3"/><circle cx="60" cy="64" r="3" fill="${st.trim}"/>`,
-    `<path d="M60 54 L63 61 L71 62 L65 67 L67 75 L60 71 L53 75 L55 67 L49 62 L57 61 Z" fill="${st.trim}"/>`,
-    `<rect x="53" y="57" width="14" height="14" rx="3" fill="none" stroke="${st.trim}" stroke-width="3"/>`,
+    `<polygon points="60,58 66,70 60,82 54,70" fill="${st.trim}"/>`,
+    `<circle cx="60" cy="70" r="8" fill="none" stroke="${st.trim}" stroke-width="3"/><circle cx="60" cy="70" r="3" fill="${st.trim}"/>`,
+    `<path d="M60 60 L63 67 L71 68 L65 73 L67 81 L60 77 L53 81 L55 73 L49 68 L57 67 Z" fill="${st.trim}"/>`,
+    `<rect x="53" y="63" width="14" height="14" rx="3" fill="none" stroke="${st.trim}" stroke-width="3"/>`,
   ];
-  const emblem = emblems[Math.floor(r() * emblems.length)];
-  const gears = k === "legendary" ? `<g class="cogs"><circle cx="30" cy="66" r="7" fill="none" stroke="${st.trim}" stroke-width="3" stroke-dasharray="3 2"/><circle cx="90" cy="66" r="7" fill="none" stroke="${st.trim}" stroke-width="3" stroke-dasharray="3 2"/></g>` : "";
-  const aura = k === "celestial" ? `<g class="orbit"><circle cx="60" cy="58" r="50" fill="none" stroke="${st.trim}" stroke-opacity=".35" stroke-dasharray="2 9" stroke-width="2"/></g>` : "";
-  return `<svg class="box-svg tier-${k}" viewBox="0 0 120 110" width="${size}" height="${size * 110 / 120}" aria-hidden="true" shape-rendering="crispEdges">
+  const big = shape === "clockwork", x0 = big ? 10 : 18, w = big ? 100 : 84;
+  let deco = emblems[Math.floor(r() * emblems.length)];
+  if (shape === "clockwork") deco = `<path d="M22 64 q10 -10 20 0 t20 0 t20 0 t20 0" fill="none" stroke="${st.trim}" stroke-width="2" opacity=".8"/><path d="M22 84 q10 -10 20 0 t20 0 t20 0 t20 0" fill="none" stroke="#e8e8f0" stroke-width="2" opacity=".6"/>
+    <g class="cogs"><circle cx="26" cy="74" r="8" fill="none" stroke="${st.trim}" stroke-width="3" stroke-dasharray="3 2"/><circle cx="94" cy="74" r="8" fill="none" stroke="${st.trim}" stroke-width="3" stroke-dasharray="3 2"/><circle cx="60" cy="74" r="6" fill="none" stroke="#e8e8f0" stroke-width="3" stroke-dasharray="2 2"/></g>`;
+  if (shape === "scrap") deco = `<path d="M18 62 L50 58 L52 96 L18 96 Z" fill="#9aa0ac" opacity=".55"/><path d="M70 60 L102 64 L102 96 L72 96 Z" fill="#b8bcc8" opacity=".5"/>
+    ${[[24, 64], [44, 62], [76, 66], [96, 68], [24, 90], [96, 90]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="2" fill="#e8ecf4"/>`).join("")}
+    <g stroke="#2a2a34" stroke-width="2" fill="none" opacity=".8"><path d="M50 66 Q60 60 70 66 L68 80 Q60 86 52 80 Z"/><path d="M50 68 L42 62 L48 72"/><path d="M70 68 L78 62 L72 72"/><circle cx="56" cy="72" r="2"/><circle cx="64" cy="72" r="2"/></g>`;
+  if (shape === "footlocker") deco = `<g fill="#1a120a" opacity=".55"><ellipse cx="60" cy="78" rx="8" ry="7"/><circle cx="50" cy="66" r="3.5"/><circle cx="57" cy="62" r="3.5"/><circle cx="64" cy="62" r="3.5"/><circle cx="71" cy="66" r="3.5"/></g>
+    <rect x="${x0}" y="86" width="${w}" height="4" fill="#120a1a" opacity=".4"/>`;
+  const lidTop = shape === "footlocker" ? `<path d="M${x0} 56 L${x0} 40 L${x0 + w} 40 L${x0 + w} 56 Z"` : `<path d="M${x0} 56 L${x0} ${big ? 36 : 40} Q60 ${big ? 8 : 16} ${x0 + w} ${big ? 36 : 40} L${x0 + w} 56 Z"`;
+  return {
+    body: `<rect x="${x0}" y="56" width="${w}" height="42" rx="4" fill="url(#${id}a)" stroke="#120a1a" stroke-width="3"/>
+      <rect x="${x0}" y="56" width="${w}" height="6" fill="${st.trim}" opacity=".35"/>
+      <rect x="${x0 + 6}" y="56" width="8" height="42" fill="${st.trim}" opacity=".45"/><rect x="${x0 + w - 14}" y="56" width="8" height="42" fill="${st.trim}" opacity=".45"/>${deco}`,
+    lid: `${lidTop} fill="url(#${id}a)" stroke="#120a1a" stroke-width="3"/>
+      <path d="M${x0 + 6} ${big ? 38 : 42} Q60 ${big ? 14 : 22} ${x0 + w - 6} ${big ? 38 : 42}" fill="none" stroke="${st.trim}" stroke-width="3" opacity=".6"/>
+      <rect x="54" y="48" width="12" height="12" rx="2" fill="${st.trim}" stroke="#120a1a" stroke-width="2"/>`,
+    hinge: `${x0}px 56px`,
+  };
+}
+
+function shapedParts(shape, st, id) {
+  const O = `stroke="#120a1a" stroke-width="3"`;
+  if (shape === "skull") return {
+    body: `<path d="M30 60 Q30 92 46 94 L46 100 L74 100 L74 94 Q90 92 90 60 Z" fill="#e8e2d0" ${O}/>
+      <path d="M44 94 v6 M52 94 v6 M60 94 v6 M68 94 v6 M76 94 v6" stroke="#120a1a" stroke-width="2"/>
+      <path d="M52 76 L60 66 L68 76 Z" fill="#1a1020"/>`,
+    lid: `<path d="M24 62 Q22 22 60 18 Q98 22 96 62 Z" fill="#efe9d8" ${O}/>
+      <path d="M30 34 Q12 22 8 4 Q24 14 40 24 Z" fill="#d8ccb0" ${O}/><path d="M90 34 Q108 22 112 4 Q96 14 80 24 Z" fill="#d8ccb0" ${O}/>
+      <ellipse cx="44" cy="52" rx="10" ry="9" fill="#1a1020"/><ellipse cx="76" cy="52" rx="10" ry="9" fill="#1a1020"/>
+      <circle class="eyeglow" cx="44" cy="52" r="4" fill="${st.trim}"/><circle class="eyeglow" cx="76" cy="52" r="4" fill="${st.trim}"/>`,
+    hinge: "24px 62px", spin: true,
+  };
+  if (shape === "turkey") return {
+    body: `<g>${[0, 1, 2, 3, 4, 5, 6].map(i => { const a = Math.PI * (0.95 + i * 0.185); return `<ellipse cx="${60 + Math.cos(a) * 30}" cy="${66 + Math.sin(a) * 30}" rx="9" ry="20" transform="rotate(${a * 180 / Math.PI + 90} ${60 + Math.cos(a) * 30} ${66 + Math.sin(a) * 30})" fill="${["#b8642a", "#e0a040", "#8a4a1a"][i % 3]}" ${O}/>`; }).join("")}</g>
+      <ellipse cx="60" cy="80" rx="28" ry="20" fill="url(#${id}a)" ${O}/><path d="M50 98 v6 M70 98 v6" stroke="#e8a030" stroke-width="4"/>`,
+    lid: `<ellipse cx="60" cy="66" rx="24" ry="10" fill="url(#${id}a)" ${O}/><circle cx="60" cy="50" r="12" fill="#9a7a5a" ${O}/>
+      <path d="M58 52 L72 56 L58 58 Z" fill="#e8a030" stroke="#120a1a" stroke-width="2"/><path d="M58 58 q4 10 0 14" stroke="#c82a2a" stroke-width="4" fill="none"/><circle cx="56" cy="47" r="2.5" fill="#120a1a"/>`,
+    hinge: "36px 66px",
+  };
+  if (shape === "goat") return {
+    body: `<path d="M38 66 L82 66 L76 96 Q60 104 44 96 Z" fill="#d8cfbc" ${O}/>
+      <ellipse cx="60" cy="92" rx="12" ry="7" fill="#b8ab94" ${O}/><circle cx="55" cy="91" r="1.8" fill="#120a1a"/><circle cx="65" cy="91" r="1.8" fill="#120a1a"/>
+      <path d="M54 100 Q60 112 66 100" fill="#e8e2d6" ${O}/>`,
+    lid: `<path d="M34 68 Q30 34 60 30 Q90 34 86 68 Z" fill="#e6ddc8" ${O}/>
+      <path d="M44 38 Q26 22 34 6 Q40 20 52 32 Z" fill="${st.trim}" ${O}/><path d="M76 38 Q94 22 86 6 Q80 20 68 32 Z" fill="${st.trim}" ${O}/>
+      <path d="M34 50 L14 44 L30 58 Z" fill="#d8cfbc" ${O}/><path d="M86 50 L106 44 L90 58 Z" fill="#d8cfbc" ${O}/>
+      <rect x="44" y="52" width="10" height="6" rx="3" fill="#e8c040" stroke="#120a1a" stroke-width="2"/><rect x="66" y="52" width="10" height="6" rx="3" fill="#e8c040" stroke="#120a1a" stroke-width="2"/>
+      <rect x="47" y="53" width="4" height="4" fill="#120a1a"/><rect x="69" y="53" width="4" height="4" fill="#120a1a"/>`,
+    hinge: "34px 68px",
+  };
+  if (shape === "snake") return {
+    body: `<path d="M14 72 Q14 100 60 100 Q106 100 106 72 Z" fill="#4f7a3a" ${O}/><path d="M24 74 Q60 92 96 74" fill="#e8d8a0" opacity=".9"/>
+      <path d="M40 76 l4 10 l4 -9 M72 77 l4 9 l4 -10" fill="#f4f0e4" stroke="#120a1a" stroke-width="1.5"/>`,
+    lid: `<path d="M6 74 Q10 24 60 20 Q110 24 114 74 Q60 80 6 74 Z" fill="#5f8a44" ${O}/>
+      <path d="M20 40 Q60 26 100 40" fill="none" stroke="#3a5a2a" stroke-width="3"/><path d="M28 56 Q60 46 92 56" fill="none" stroke="#3a5a2a" stroke-width="3"/>
+      <ellipse cx="34" cy="48" rx="8" ry="6" fill="#f0d040" ${O}/><ellipse cx="86" cy="48" rx="8" ry="6" fill="#f0d040" ${O}/><rect x="33" y="43" width="2.5" height="10" fill="#120a1a"/><rect x="85" y="43" width="2.5" height="10" fill="#120a1a"/>
+      <path d="M40 74 l4 10 l4 -10 M72 74 l4 10 l4 -10" fill="#f4f0e4" stroke="#120a1a" stroke-width="1.5"/>`,
+    hinge: "6px 74px",
+  };
+  return null;
+}
+
+export function boxSVG(box, size = 120) {
+  const k = tierKey(box.tier), st = TIER_STYLE[k], r = rng(hash(box.name + box.tier)), id = "bx" + (hash(box.name + box.tier + (box.how || "")) % 1e8);
+  const shape = boxShape(box);
+  const parts = shapedParts(shape, st, id) || chestParts(st, id, r, shape);
+  const aura = k === "celestial" ? `<g class="orbit"><circle cx="60" cy="60" r="54" fill="none" stroke="${st.trim}" stroke-opacity=".35" stroke-dasharray="2 9" stroke-width="2"/></g>` : "";
+  const fireflies = shape === "skull" ? Array.from({ length: 12 }, (_, i) => `<circle class="ffly" cx="${20 + (i * 37) % 80}" cy="${30 + (i * 23) % 60}" r="1.8" fill="#fff8a0" style="--d:${(i % 5) * .3}s"/>`).join("") : "";
+  return `<svg class="box-svg tier-${k} shape-${shape}${parts.spin ? " spinny" : ""}" viewBox="0 0 120 112" width="${size}" height="${Math.round(size * 112 / 120)}" aria-hidden="true">
     <defs><linearGradient id="${id}a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${st.a}"/><stop offset="1" stop-color="${st.b}"/></linearGradient>
     <radialGradient id="${id}g"><stop offset="0" stop-color="${st.trim}" stop-opacity=".9"/><stop offset="1" stop-color="${st.trim}" stop-opacity="0"/></radialGradient></defs>
     ${aura}
-    <ellipse class="glow" cx="60" cy="58" rx="56" ry="48" fill="url(#${id}g)"/>
-    <ellipse cx="60" cy="100" rx="40" ry="6" fill="#000" opacity=".45"/>
-    <g class="body"><rect x="18" y="50" width="84" height="46" rx="4" fill="url(#${id}a)" stroke="#120a1a" stroke-width="3"/>
-      <rect x="18" y="50" width="84" height="7" fill="${st.trim}" opacity=".35"/>
-      <rect x="24" y="50" width="8" height="46" fill="${st.trim}" opacity=".5"/><rect x="88" y="50" width="8" height="46" fill="${st.trim}" opacity=".5"/>
-      ${emblem}${gears}</g>
-    <g class="lid"><path d="M18 50 L18 34 Q60 10 102 34 L102 50 Z" fill="url(#${id}a)" stroke="#120a1a" stroke-width="3"/>
-      <path d="M24 34 Q60 16 96 34" fill="none" stroke="${st.trim}" stroke-width="3" opacity=".6"/>
-      <rect x="54" y="42" width="12" height="12" rx="2" fill="${st.trim}" stroke="#120a1a" stroke-width="2"/></g>
-    <g class="burst">${Array.from({ length: 14 }, (_, i) => { const a = i / 14 * Math.PI * 2; return `<circle cx="60" cy="46" r="${2 + (i % 3)}" fill="${i % 2 ? st.trim : st.a}" style="--dx:${(Math.cos(a) * 46).toFixed(1)}px;--dy:${(Math.sin(a) * 40 - 14).toFixed(1)}px"/>`; }).join("")}</g>
+    <ellipse class="glow" cx="60" cy="62" rx="58" ry="50" fill="url(#${id}g)"/>
+    <ellipse cx="60" cy="104" rx="42" ry="6" fill="#000" opacity=".45"/>
+    <g class="whole"><g class="body">${parts.body}</g>
+    <g class="lid" style="transform-origin:${parts.hinge}">${parts.lid}</g></g>
+    <g class="burst">${fireflies}${Array.from({ length: 14 }, (_, i) => { const a = i / 14 * Math.PI * 2; return `<circle cx="60" cy="52" r="${2 + (i % 3)}" fill="${i % 2 ? st.trim : st.a}" style="--dx:${(Math.cos(a) * 46).toFixed(1)}px;--dy:${(Math.sin(a) * 40 - 14).toFixed(1)}px"/>`; }).join("")}</g>
   </svg>`;
 }

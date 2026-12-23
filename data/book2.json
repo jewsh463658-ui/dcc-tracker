@@ -1380,55 +1380,92 @@
    "name": "Earth Box",
    "tier": "Silver",
    "how": "Carl: choosing an Earth class (Compensated Anarchist)",
-   "contents": "Earth Hobby Potion (Cesta Punta skill)"
+   "contents": "Earth Hobby Potion (Cesta Punta skill)",
+   "items": [
+    "Earth Hobby Potion (Cesta Punta skill)"
+   ],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Lucky Bastard Box",
    "tier": "Platinum",
    "how": "Lazarus: hit by a spell above level 15",
-   "contents": "?"
+   "contents": "?",
+   "items": [],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Fan Box",
    "tier": "Gold",
    "how": "Carl and Donut: One Quadrillion! (first ten to a quadrillion views)",
-   "contents": "Carl: xistera; Donut: framed picture of Beatrice and Brad"
+   "contents": "Carl: xistera; Donut: framed picture of Beatrice and Brad",
+   "items": [
+    "Carl: xistera",
+    "Donut: framed picture of Beatrice and Brad"
+   ],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Quest Box",
    "tier": "Gold",
    "how": "Johnny Quest: finishing a quest",
-   "contents": "?"
+   "contents": "?",
+   "items": [],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Quest Box",
    "tier": "Gold upgraded to Platinum",
    "how": "Hadji: finishing a quest in an unusual way",
-   "contents": "Scroll of Upgrade (used on Carl's BigBoi Boxers)"
+   "contents": "Scroll of Upgrade (used on Carl's BigBoi Boxers)",
+   "items": [
+    "Scroll of Upgrade (used on Carl's BigBoi Boxers)"
+   ],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Quest Box",
    "tier": "Silver",
    "how": "CockBlock: stopping another crawler's quest",
-   "contents": "?"
+   "contents": "?",
+   "items": [],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Assassin's Box",
    "tier": "Bronze",
    "how": "Assassin!: killing a ranking NPC (Miss Quill)",
-   "contents": "?"
+   "contents": "?",
+   "items": [],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Tyrant Box",
    "tier": "Platinum",
    "how": "Ultimate Extreme Power: becoming a town magistrate",
-   "contents": "10,000 gold and the Enchanted Necklace of Haute Bourgeoisie (opened on Floor 4, Book 3)"
+   "contents": "10,000 gold and the Enchanted Necklace of Haute Bourgeoisie (opened on Floor 4, Book 3)",
+   "items": [
+    "10,000 gold",
+    "The Enchanted Necklace of Haute Bourgeoisie (opened on Floor 4, Book 3)"
+   ],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Quest Box",
    "tier": "Platinum upgraded twice to Celestial",
    "how": "Bandit: finishing the Remex quest in a unique way (83 boxes)",
-   "contents": "Vetoed by Borant; only Quan Ch, who had already opened his, kept the prize"
+   "contents": "Vetoed by Borant; only Quan Ch, who had already opened his, kept the prize",
+   "items": [],
+   "look": "",
+   "note": "Vetoed by Borant; only Quan Ch, who had already opened his, kept the prize"
   }
  ]
 }

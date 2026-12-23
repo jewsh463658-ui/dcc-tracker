@@ -2599,37 +2599,68 @@
    "name": "Venison Box",
    "tier": "Platinum",
    "how": "Carl, on arrival at Floor 10",
-   "contents": "?"
+   "contents": "?",
+   "items": [],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Daddy's Little Secret Box",
    "tier": "Bronze",
    "how": "Carl: Come to Daddy (turning down an exit deal)",
-   "contents": "?"
+   "contents": "?",
+   "items": [],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Fan Box",
    "tier": "Legendary",
    "how": "Carl: Holistic! (Naga-only vote)",
-   "contents": "Arrived as an enormous cobra head like the dead princess Vinata and dumped Rishi's ruined household (furniture, junk, knock-off merch, a damaged participation trophy)"
+   "contents": "Arrived as an enormous cobra head like the dead princess Vinata and dumped Rishi's ruined household (furniture, junk, knock-off merch, a damaged participation trophy)",
+   "items": [
+    "Furniture",
+    "Junk",
+    "Knock-off merch",
+    "A damaged participation trophy"
+   ],
+   "look": "Arrived as an enormous cobra head like the dead princess Vinata",
+   "note": "Rishi's ruined household"
   },
   {
    "name": "Boss Box",
    "tier": "Platinum",
    "how": "Prison Pocket (province boss)",
-   "contents": "Platinum Hotlist Expansion potion (hotlist to 25, Contingency skill)"
+   "contents": "Platinum Hotlist Expansion potion (hotlist to 25, Contingency skill)",
+   "items": [
+    "Platinum Hotlist Expansion potion (hotlist to 25, Contingency skill)"
+   ],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Celestial (godslayer) Box",
    "tier": "Celestial (x2)",
    "how": "Donut: War Crime (killed the god Meatus)",
-   "contents": "Crupper of the Benevolent Champion; a permanent celestial claw boon on her casting paw"
+   "contents": "Crupper of the Benevolent Champion; a permanent celestial claw boon on her casting paw",
+   "items": [
+    "Crupper of the Benevolent Champion",
+    "A permanent celestial claw boon on her casting paw"
+   ],
+   "look": "",
+   "note": ""
   },
   {
    "name": "(previous-floor boxes)",
    "tier": "?",
    "how": "Carl",
-   "contents": "Hotlist Expansion potion (10 to 20 slots), baby carrier for quadrupeds"
+   "contents": "Hotlist Expansion potion (10 to 20 slots), baby carrier for quadrupeds",
+   "items": [
+    "Hotlist Expansion potion (10 to 20 slots)",
+    "Baby carrier for quadrupeds"
+   ],
+   "look": "",
+   "note": ""
   }
  ]
 }

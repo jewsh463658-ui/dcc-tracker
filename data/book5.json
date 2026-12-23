@@ -1995,97 +1995,156 @@
    "name": "Junkie's Box",
    "tier": "Gold",
    "how": "Carl: You Crossed a Line... (using an artifact of Divine Suffering)",
-   "contents": "?"
+   "contents": "?",
+   "items": [],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Hunter-Killer Box",
    "tier": "Gold",
    "how": "Carl: Hand that Claws the Master (first hunter killed for good)",
-   "contents": "?"
+   "contents": "?",
+   "items": [],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Asshole's Box",
    "tier": "Platinum",
    "how": "Carl: Mass Casualty Event (250+ non-mob deaths, Zockau)",
-   "contents": "?"
+   "contents": "?",
+   "items": [],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Trapmaster Box",
    "tier": "Gold",
    "how": "Carl: Insurgent (kill with an explosive trap)",
-   "contents": "?"
+   "contents": "?",
+   "items": [],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Fan Box",
    "tier": "Platinum",
    "how": "Carl: Double-Billed (booked on two shows at once)",
-   "contents": "Guest badge and fan booth at CrawlCon, with three scheduled appearances"
+   "contents": "Guest badge and fan booth at CrawlCon, with three scheduled appearances",
+   "items": [
+    "Guest badge and fan booth at CrawlCon, with three scheduled appearances"
+   ],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Lucky Bastard Box",
    "tier": "Silver",
    "how": "Bisected: teleporting into a solid object",
-   "contents": "?"
+   "contents": "?",
+   "items": [],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Apostate Box",
    "tier": "Gold",
    "how": "Carl: Temple Defiler (defiling a shrine of Diwata)",
-   "contents": "?"
+   "contents": "?",
+   "items": [],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Ranged Weapon Box",
    "tier": "Gold",
    "how": "Carl: stabbing someone by hand with an arrow",
-   "contents": "?"
+   "contents": "?",
+   "items": [],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Spicy Box",
    "tier": "Gold",
    "how": "Carl: This Little Piggy Made a Boom Boom! (bomb set off with a foot)",
-   "contents": "?"
+   "contents": "?",
+   "items": [],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Siege Master Box",
    "tier": "Silver",
    "how": "B'sieging: hitting a boss with siege equipment",
-   "contents": "?"
+   "contents": "?",
+   "items": [],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Tyrant's Box",
    "tier": "?",
    "how": "Carl, as a town ruler ?",
-   "contents": "An amethyst for his necklace (+3 DEX)"
+   "contents": "An amethyst for his necklace (+3 DEX)",
+   "items": [
+    "An amethyst for his necklace (+3 DEX)"
+   ],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Benefactor Box",
    "tier": "Gold",
    "how": "Carl, from the Plenty (new sponsor)",
-   "contents": "Midnight Epicure Upgrade Patch"
+   "contents": "Midnight Epicure Upgrade Patch",
+   "items": [
+    "Midnight Epicure Upgrade Patch"
+   ],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Benefactor Box",
    "tier": "?",
    "how": "Carl, from OIPAN",
-   "contents": "Pawna's Cries potion and a coded note (\"Save the toraline\") meaning give it to Donut"
+   "contents": "Pawna's Cries potion and a coded note (\"Save the toraline\") meaning give it to Donut",
+   "items": [
+    "Pawna's Cries potion",
+    "A coded note (\"Save the toraline\") meaning give it to Donut"
+   ],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Benefactor Box",
    "tier": "Gold",
    "how": "Carl and Donut, from the Plenty and the Apothecary",
-   "contents": "Items with identical effects (sponsors coordinating)"
+   "contents": "Items with identical effects (sponsors coordinating)",
+   "items": [
+    "Items with identical effects (sponsors coordinating)"
+   ],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Here's Some Good Shit Because You're Gonna Need It Box",
    "tier": "Platinum",
    "how": "Fuck This Floor: stairs within an hour of reaching Floor 7 (opened Floor 8)",
-   "contents": "?"
+   "contents": "?",
+   "items": [],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Pacifist's Box",
    "tier": "Gold",
    "how": "Pacifist: crossing Floor 7 without harming a mob (opened Floor 8)",
-   "contents": "?"
+   "contents": "?",
+   "items": [],
+   "look": "",
+   "note": ""
   }
  ]
 }

@@ -1705,61 +1705,107 @@
    "name": "Pet Box",
    "tier": "Legendary",
    "how": "Carl: Trailblazing Crazy Cat Lady (first crawler to enter with a cat)",
-   "contents": "Enhanced Pet Biscuit (Donut ate it)"
+   "contents": "Enhanced Pet Biscuit (Donut ate it)",
+   "items": [
+    "Enhanced Pet Biscuit (Donut ate it)"
+   ],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Pet Box",
    "tier": "Bronze",
    "how": "Carl, opened in the tutorial guild ?",
-   "contents": "? (the wiki uses it as the size example)"
+   "contents": "? (the wiki uses it as the size example)",
+   "items": [],
+   "look": "",
+   "note": "The wiki uses it as the size example"
   },
   {
    "name": "Quadruped Box",
    "tier": "Legendary",
    "how": "Donut: first cat to enter the dungeon",
-   "contents": "Enchanted Crown of the Sepsis Whore"
+   "contents": "Enchanted Crown of the Sepsis Whore",
+   "items": [
+    "Enchanted Crown of the Sepsis Whore"
+   ],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Goblin Box",
    "tier": "Silver",
    "how": "? (Floor 1, goblins)",
-   "contents": "?"
+   "contents": "?",
+   "items": [],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Adventurer Box",
    "tier": "Bronze?",
    "how": "First-floor achievements ?",
-   "contents": "Starter gear such as fingerless gloves, Toad Cudgel, fireplace poker ?"
+   "contents": "Starter gear such as fingerless gloves, Toad Cudgel, fireplace poker ?",
+   "items": [
+    "Starter gear such as fingerless gloves",
+    "Toad Cudgel",
+    "Fireplace poker"
+   ],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Beguiler Box",
    "tier": "Silver",
    "how": "Donut: charming goblin NPCs",
-   "contents": "Minion Army spell tome"
+   "contents": "Minion Army spell tome",
+   "items": [
+    "Minion Army spell tome"
+   ],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Asshole's Box",
    "tier": "Bronze",
    "how": "Carl and Donut: killing an infant (goblin workshop blast)",
-   "contents": "?"
+   "contents": "?",
+   "items": [],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Asshole's Box",
    "tier": "Gold",
    "how": "Carl and Donut: killing more than 20 non-combatants in one attack",
-   "contents": "?"
+   "contents": "?",
+   "items": [],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Boss Box",
    "tier": "Bronze?",
    "how": "Hoarder (neighbourhood boss)",
-   "contents": "Enchanted Spiked Kneepads of the Shade Gnoll Riot Forces, Tome of Wisp Armor ?"
+   "contents": "Enchanted Spiked Kneepads of the Shade Gnoll Riot Forces, Tome of Wisp Armor ?",
+   "items": [
+    "Enchanted Spiked Kneepads of the Shade Gnoll Riot Forces",
+    "Tome of Wisp Armor"
+   ],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Boss Box",
    "tier": "?",
    "how": "Juicer",
-   "contents": "Enchanted War Gauntlet of the Exalted Grull, Enchanted Shuriken of Bloodlust (x100) ?"
+   "contents": "Enchanted War Gauntlet of the Exalted Grull, Enchanted Shuriken of Bloodlust (x100) ?",
+   "items": [
+    "Enchanted War Gauntlet of the Exalted Grull",
+    "Enchanted Shuriken of Bloodlust (x100)"
+   ],
+   "look": "",
+   "note": ""
   }
  ]
 }

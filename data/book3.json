@@ -1606,67 +1606,118 @@
    "name": "It's Not My Fault You Fish-Headed Assholes Don't Properly Program Your Quests Box",
    "tier": "Platinum",
    "how": "The AI's consolation after Borant's veto (Cuck Aquaman)",
-   "contents": "Coupons for a free level-3 personal space, environment upgrades, crafting tables"
+   "contents": "Coupons for a free level-3 personal space, environment upgrades, crafting tables",
+   "items": [
+    "Coupons for a free level-3 personal space",
+    "Environment upgrades",
+    "Crafting tables"
+   ],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Fan Box",
    "tier": "Platinum",
    "how": "Carl: They Like Me! They Really Like Me!",
-   "contents": "Prize Carousel pick: the Dungeon Anarchist's Cookbook"
+   "contents": "Prize Carousel pick: the Dungeon Anarchist's Cookbook",
+   "items": [
+    "Prize Carousel pick: the Dungeon Anarchist's Cookbook"
+   ],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Fan Box",
    "tier": "Platinum",
    "how": "Donut: They Like Me! They Really Like Me!",
-   "contents": "Enchanted Mongoliensis Saddle for Mongo"
+   "contents": "Enchanted Mongoliensis Saddle for Mongo",
+   "items": [
+    "Enchanted Mongoliensis Saddle for Mongo"
+   ],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Fan Box",
    "tier": "Platinum",
    "how": "Katia: most new followers in 30 hours",
-   "contents": "Riot forces crowd-control shield and telescoping baton"
+   "contents": "Riot forces crowd-control shield and telescoping baton",
+   "items": [
+    "Riot forces crowd-control shield and telescoping baton"
+   ],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Boss Box",
    "tier": "Bronze",
    "how": "Carl",
-   "contents": "Bang Bro spell tome"
+   "contents": "Bang Bro spell tome",
+   "items": [
+    "Bang Bro spell tome"
+   ],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Crafter's Box",
    "tier": "Bronze",
    "how": "Carl: Martha Stewart (first time using a crafting table)",
-   "contents": "?"
+   "contents": "?",
+   "items": [],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Engineering Box",
    "tier": "Gold",
    "how": "Carl: Locomotive Breath (derailing a train)",
-   "contents": "?"
+   "contents": "?",
+   "items": [],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Big Daddy Box",
    "tier": "Platinum",
    "how": "Three Cheers for Slaughter: killing three bosses with one attack",
-   "contents": "?"
+   "contents": "?",
+   "items": [],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Benefactor Box",
    "tier": "Bronze",
    "how": "Carl, from the Valtay Corporation",
-   "contents": "Neural Enhancer (spot subspace portals)"
+   "contents": "Neural Enhancer (spot subspace portals)",
+   "items": [
+    "Neural Enhancer (spot subspace portals)"
+   ],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Benefactor Box",
    "tier": "?",
    "how": "Donut, from Princess D'nadia",
-   "contents": "Custom Prism Industries Capacitating and Focusing Goggles"
+   "contents": "Custom Prism Industries Capacitating and Focusing Goggles",
+   "items": [
+    "Custom Prism Industries Capacitating and Focusing Goggles"
+   ],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Bounty Box",
    "tier": "Legendary",
    "how": "Katia: first crawler to collect a bounty",
-   "contents": "500,000 gold"
+   "contents": "500,000 gold",
+   "items": [
+    "500,000 gold"
+   ],
+   "look": "",
+   "note": ""
   }
  ]
 }

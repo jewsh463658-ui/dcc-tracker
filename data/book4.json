@@ -1846,109 +1846,180 @@
    "name": "Spicy Box",
    "tier": "Platinum",
    "how": "Carl: Smushed for Daddy (stepped on by Grull, earned Floor 4)",
-   "contents": "Enchanted Toe Ring of the Leprous Bandit"
+   "contents": "Enchanted Toe Ring of the Leprous Bandit",
+   "items": [
+    "Enchanted Toe Ring of the Leprous Bandit"
+   ],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Asshole's Box",
    "tier": "Platinum",
    "how": "Carl: Extinction Event (killed every Wall Monitor on Floor 4)",
-   "contents": "Extinction Sigil Tattoo (Wall Monitor Race); also 25 Surefires and Pawna's Tears in this batch ?"
+   "contents": "Extinction Sigil Tattoo (Wall Monitor Race); also 25 Surefires and Pawna's Tears in this batch ?",
+   "items": [
+    "Extinction Sigil Tattoo (Wall Monitor Race)",
+    "25 Surefires and Pawna's Tears in this batch"
+   ],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Deity's Box",
    "tier": "Legendary",
    "how": "Indomitable: physically attacked by a god (Floor 4)",
-   "contents": "?"
+   "contents": "?",
+   "items": [],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Sniper's Box",
    "tier": "Gold",
    "how": "Hail Mary: an attack that kills 100+ from 100 km away (bomb train)",
-   "contents": "?"
+   "contents": "?",
+   "items": [],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Benefactor Box",
    "tier": "Silver",
    "how": "Carl, from the Open Intellect Pacifist Action Network",
-   "contents": "Toraline Root Vegetable"
+   "contents": "Toraline Root Vegetable",
+   "items": [
+    "Toraline Root Vegetable"
+   ],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Benefactor Box",
    "tier": "?",
    "how": "Donut, from Veriluxx RealPet Companions",
-   "contents": "Robot Donut (talking, exploding robot toy); more followed"
+   "contents": "Robot Donut (talking, exploding robot toy); more followed",
+   "items": [
+    "Robot Donut (talking, exploding robot toy)"
+   ],
+   "look": "",
+   "note": "More followed"
   },
   {
    "name": "Fan Box",
    "tier": "Silver",
    "how": "Carl: most switchovers during a battle",
-   "contents": "Enchanted Roll of Never-ending Duct Tape"
+   "contents": "Enchanted Roll of Never-ending Duct Tape",
+   "items": [
+    "Enchanted Roll of Never-ending Duct Tape"
+   ],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Fan Box",
    "tier": "Platinum",
    "how": "Carl: Janet Jackson's Nipple (shown during a live special)",
-   "contents": "A stand-up Frogger arcade cabinet"
+   "contents": "A stand-up Frogger arcade cabinet",
+   "items": [
+    "A stand-up Frogger arcade cabinet"
+   ],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Venison Box",
    "tier": "Gold",
    "how": "Quarry Sees Another Spring: taking the stairs while in the top 10",
-   "contents": "?"
+   "contents": "?",
+   "items": [],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Skydiver's Box",
    "tier": "Silver",
    "how": "Cannonball!: surviving a long fall",
-   "contents": "?"
+   "contents": "?",
+   "items": [],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Makeup Sex is the Best Sex Box",
    "tier": "Gold",
    "how": "You're the Reason Why Daddy Drinks!: angering then appeasing the AI",
-   "contents": "?"
+   "contents": "?",
+   "items": [],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Pacifist's Box",
    "tier": "Silver",
    "how": "Milquetoast: winning a big boss fight without killing the boss",
-   "contents": "?"
+   "contents": "?",
+   "items": [],
+   "look": "",
+   "note": ""
   },
   {
    "name": "I'm Wet Box",
    "tier": "Bronze",
    "how": "I was in the Pool!: 60+ seconds fully underwater",
-   "contents": "?"
+   "contents": "?",
+   "items": [],
+   "look": "",
+   "note": ""
   },
   {
    "name": "I'm Wet Box",
    "tier": "Gold",
    "how": "Rock Bottom: diving deeper than 1,000 m",
-   "contents": "?"
+   "contents": "?",
+   "items": [],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Spicy Box",
    "tier": "Platinum",
    "how": "Soft Vore: swallowed by a huge monster and escaping unchewed",
-   "contents": "?"
+   "contents": "?",
+   "items": [],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Savage Box",
    "tier": "Silver",
    "how": "Disarming Personality: tearing off another crawler's arm (Quan Ch)",
-   "contents": "?"
+   "contents": "?",
+   "items": [],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Summary Judgement Box",
    "tier": "Silver (x7)",
    "how": "Carl: Fight the Power! (co-defendant with the AI in lawsuits, and winning)",
-   "contents": "Stock certificates and photos of the plaintiffs' mothers ?"
+   "contents": "Stock certificates and photos of the plaintiffs' mothers ?",
+   "items": [
+    "Stock certificates and photos of the plaintiffs' mothers"
+   ],
+   "look": "",
+   "note": ""
   },
   {
    "name": "Benefactor Box (Emergency)",
    "tier": "Platinum",
    "how": "Carl, from OIPAN at the floor's climax",
-   "contents": "Enchanted Xistera Extension Slot"
+   "contents": "Enchanted Xistera Extension Slot",
+   "items": [
+    "Enchanted Xistera Extension Slot"
+   ],
+   "look": "",
+   "note": ""
   }
  ]
 }
