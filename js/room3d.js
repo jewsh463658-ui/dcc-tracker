@@ -5,6 +5,9 @@ import * as THREE from "three";
 import { OrbitControls } from "../vendor/OrbitControls.js";
 import { makeProp, std, glow, glass, rng, hash } from "./props.js";
 import { sceneFor } from "./scenes.js";
+import { createWalker, makeStick } from "./walk.js";
+import { detailize } from "./surface.js";
+export { makeStick };
 
 // ---------- textures ----------
 export function canvasTex(kind, c1, c2, seed, reps = 1) {
@@ -63,7 +66,7 @@ export function skyDome(kind, scene, anim, R) {
   gr.addColorStop(0, "#" + new THREE.Color(cols[0]).getHexString()); gr.addColorStop(1, "#" + new THREE.Color(cols[1]).getHexString());
   g.fillStyle = gr; g.fillRect(0, 0, 4, 128);
   const tex = new THREE.CanvasTexture(cv); tex.colorSpace = THREE.SRGBColorSpace;
-  scene.add(new THREE.Mesh(new THREE.SphereGeometry(R, 32, 16), new THREE.MeshBasicMaterial({ map: tex, side: THREE.BackSide, fog: false, depthWrite: false })));
+  const skyM = new THREE.Mesh(new THREE.SphereGeometry(R, 32, 16), new THREE.MeshBasicMaterial({ map: tex, side: THREE.BackSide, fog: false, depthWrite: false })); skyM.userData.noCollide = true; scene.add(skyM);
   const r = rng(R | 0);
   if (["stars", "nebula", "night", "void", "storm"].includes(kind)) {
     const n = 800, pos = new Float32Array(n * 3);
@@ -163,10 +166,11 @@ export function buildRoom(room, floor, idx) {
   // drifting motes
   const dn = 160, dp = new Float32Array(dn * 3); for (let i = 0; i < dn; i++) dp.set([(r() - .5) * W, r() * H, (r() - .5) * D], i * 3);
   const dg = new THREE.BufferGeometry(); dg.setAttribute("position", new THREE.BufferAttribute(dp, 3));
-  const dust = new THREE.Points(dg, new THREE.PointsMaterial({ color: skyKind === "water" ? 0xbfe8ff : 0xffe8c8, size: 0.08, transparent: true, opacity: 0.5 })); scene.add(dust);
+  const dust = new THREE.Points(dg, new THREE.PointsMaterial({ color: skyKind === "water" ? 0xbfe8ff : 0xffe8c8, size: 0.05, transparent: true, opacity: 0.35, depthWrite: false })); scene.add(dust);
   anim.push(t => { dust.rotation.y = t * 0.01; dust.position.y = Math.sin(t * 0.3) * 0.3; });
 
-  return { scene, anim, size: M, height: H, open, theme: spec.shell };
+  detailize(scene, { scale: 1.1 });
+  return { scene, anim, size: M, height: H, open, theme: spec.shell, W, D };
 }
 
 // ---------- shells ----------
@@ -295,7 +299,8 @@ export function openRoom(container, room, floor, idx) {
   renderer.outputColorSpace = THREE.SRGBColorSpace; renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.05;
   renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
   container.appendChild(renderer.domElement);
-  const { scene, anim, size, height, open, theme } = buildRoom(room, floor, idx);
+  const { scene, anim, size, height, open, theme, W, D } = buildRoom(room, floor, idx);
+  let walker = null;
   const k = size / 30;
   const camera = new THREE.PerspectiveCamera(55, 1, 0.1, size * 10);
   const controls = new OrbitControls(camera, renderer.domElement);
@@ -305,7 +310,7 @@ export function openRoom(container, room, floor, idx) {
   const homePos = () => { const far = camera.aspect < 0.8 ? 1.5 : 1; return new THREE.Vector3(19 * far * k, 17 * far * k, 25 * far * k); };
   let fly = null;
   const flyTo = (p, t, ms = 1200) => fly = { p0: camera.position.clone(), t0: controls.target.clone(), p1: p, t1: t, s: performance.now(), ms };
-  function resize() { const w = container.clientWidth, h = container.clientHeight; renderer.setSize(w, h, false); renderer.domElement.style.width = w + "px"; renderer.domElement.style.height = h + "px"; camera.aspect = w / h; camera.fov = camera.aspect < 0.8 ? 70 : 55; camera.updateProjectionMatrix(); }
+  function resize() { const w = container.clientWidth, h = container.clientHeight; renderer.setSize(w, h, false); renderer.domElement.style.width = w + "px"; renderer.domElement.style.height = h + "px"; camera.aspect = w / h; camera.fov = walker ? (camera.aspect < 0.8 ? 80 : 70) : camera.aspect < 0.8 ? 70 : 55; camera.updateProjectionMatrix(); }
   const ro = new ResizeObserver(resize); ro.observe(container); resize();
   camera.position.copy(homePos()).multiplyScalar(1.8);
   flyTo(homePos(), target.clone(), 1600);
@@ -314,7 +319,8 @@ export function openRoom(container, room, floor, idx) {
   function frame() {
     raf = requestAnimationFrame(frame); const t = clock.getElapsedTime();
     if (fly) { const q = Math.min(1, (performance.now() - fly.s) / fly.ms), e = q < 0.5 ? 4 * q * q * q : 1 - Math.pow(-2 * q + 2, 3) / 2; camera.position.lerpVectors(fly.p0, fly.p1, e); controls.target.lerpVectors(fly.t0, fly.t1, e); if (q >= 1) fly = null; }
-    controls.update(); for (const f of anim) f(t); renderer.render(scene, camera);
+    if (walker) walker.update(clock.getDelta ? Math.min(0.05, t - (frame.last ?? t)) : 0.016); else controls.update(); frame.last = t;
+    for (const f of anim) f(t); renderer.render(scene, camera);
   }
   frame();
   const views = [() => homePos(), () => new THREE.Vector3(0, 34 * k, 0.1), () => new THREE.Vector3(-17 * k, 6, 13 * k), () => new THREE.Vector3(0, 4.5, 14 * k)];
@@ -323,7 +329,11 @@ export function openRoom(container, room, floor, idx) {
     theme: open ? "open" : theme,
     zoom(f) { const d = camera.position.clone().sub(controls.target).multiplyScalar(f), len = d.length(); if (len < controls.minDistance || len > controls.maxDistance) return; camera.position.copy(controls.target).add(d); },
     home() { vi = 0; flyTo(homePos(), target.clone()); },
+    startWalk() { if (walker) return; fly = null; controls.enabled = false; camera.fov = camera.aspect < 0.8 ? 80 : 70; camera.updateProjectionMatrix(); walker = createWalker({ camera, dom: renderer.domElement, root: scene, start: new THREE.Vector3(0, 0.2, open ? M2(W, D) * 0.6 : D / 2 - 1.5), yaw: 0, eye: 1.6, speed: 3.6, minY: -20 }); },
+    exitWalk() { if (!walker) return; walker.dispose(); walker = null; controls.enabled = true; resize(); camera.position.copy(homePos()); controls.target.copy(target); },
+    setStick(x, y) { walker && walker.setStick(x, y); },
+    get walking() { return !!walker; },
     nextView() { vi = (vi + 1) % views.length; flyTo(views[vi](), new THREE.Vector3(0, vi === 3 ? 3.5 : 1.5, -2)); },
-    dispose() { cancelAnimationFrame(raf); ro.disconnect(); controls.dispose(); scene.traverse(o => { o.geometry && o.geometry.dispose(); if (o.material) [].concat(o.material).forEach(m => { m.map && m.map.dispose(); m.dispose(); }); }); renderer.dispose(); renderer.domElement.remove(); },
+    dispose() { if (walker) walker.dispose(); cancelAnimationFrame(raf); ro.disconnect(); controls.dispose(); scene.traverse(o => { o.geometry && o.geometry.dispose(); if (o.material) [].concat(o.material).forEach(m => { m.map && m.map.dispose(); m.dispose(); }); }); renderer.dispose(); renderer.domElement.remove(); },
   };
 }

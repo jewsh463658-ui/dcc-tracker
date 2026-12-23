@@ -489,7 +489,7 @@ function floors(panel, b) {
 }
 
 // ---------- 3D floor view ----------
-let viewer = null;
+let viewer = null, walkKeys = null;
 async function renderFloor(n, fnum, roomIdx) {
   const b = await loadBook(n);
   if (!unlocked(n)) { location.replace("#/"); return; }
@@ -504,7 +504,12 @@ async function renderFloor(n, fnum, roomIdx) {
         <div class="map-title"><div class="kicker">Book ${n} · Floor ${fnum}</div><b>${esc(f.name)}</b></div>
         <button class="btn ghost" id="list">Rooms</button>
       </div>
-      <div class="map-zoom"><button class="btn round" id="zin" aria-label="Zoom in">+</button><button class="btn round" id="zout" aria-label="Zoom out">−</button><button class="btn round" id="home" aria-label="Whole floor">⌂</button></div>
+      <div class="map-zoom"><button class="btn round" id="zin" aria-label="Zoom in">+</button><button class="btn round" id="zout" aria-label="Zoom out">−</button><button class="btn round" id="home" aria-label="Whole floor">⌂</button><button class="btn round walk-btn" id="walk" aria-label="Street view" title="Street view">🚶</button></div>
+      <div class="walk-hud" id="walkhud" hidden>
+        <div class="walk-top"><button class="btn ghost" id="walkexit">‹ Map view</button><div class="walk-where" id="walkwhere"></div></div>
+        <div class="walk-hint" id="walkhint"></div>
+        <button class="btn primary walk-go" id="walkgo" hidden></button>
+      </div>
       <div class="map-sheet" id="sheet">
         <div class="sheet-body" id="sheetb"></div>
         <div class="sheet-nav"><button class="btn ghost" id="prev">‹ Prev</button><button class="btn primary" id="enter">Open room map</button><button class="btn ghost" id="next">Next ›</button></div>
@@ -524,12 +529,27 @@ async function renderFloor(n, fnum, roomIdx) {
     sheetb.innerHTML = `<div class="kicker"><span class="rk" data-k="${esc(r.kind)}">${esc(r.kind)}</span> Room ${i + 1} of ${f.rooms.length}${mode === "room" ? " · inside" : ""}</div><h3>${esc(r.name)}</h3>${more(r.desc, "sheet-more")}`; fitMore(sheetb);
     history.replaceState(null, "", `#/book/${n}/floor/${fnum}/${i}`);
   };
-  try { viewer = mod.openFloor($("#mapc"), f, { onSelect: show }); }
+  const hud = $("#walkhud"), go = $("#walkgo"), where = $("#walkwhere"), view = $("section.map-view");
+  const touch = matchMedia("(pointer: coarse)").matches;
+  $("#walkhint").textContent = touch ? "Use the stick to walk and drag to look around." : "W A S D or arrow keys to walk, Shift to run, drag to look, Enter to go in.";
+  let walkState = null, stickEl = null;
+  const onWalk = st => {
+    walkState = st; view.classList.toggle("walking", st.walking); hud.hidden = !st.walking;
+    if (st.walking && touch && !stickEl) stickEl = mod.makeStick(hud, (x, y) => viewer.setStick(x, y));
+    if (st.inRoom) { where.textContent = f.rooms[st.room].name; go.hidden = false; go.textContent = "Leave the room"; }
+    else { where.textContent = st.near >= 0 && touch ? `Near: ${f.rooms[st.near].name}` : `Floor ${fnum}: ${f.name}`; go.hidden = st.near < 0; if (st.near >= 0) go.textContent = touch ? "Walk in ›" : `Walk into ${f.rooms[st.near].name}`; }
+  };
+  try { viewer = mod.openFloor($("#mapc"), f, { onSelect: show, onWalk }); }
   catch (e) { $("#mapc").innerHTML = `<div class="map-loading">This device couldn't start 3D graphics (WebGL).</div>`; return; }
   show(-1);
   $("#prev").onclick = () => viewer.prev(); $("#next").onclick = () => viewer.next();
   enter.onclick = () => { if (viewer.current >= 0) location.hash = `#/book/${n}/room/${fnum}/${viewer.current}`; };
   $("#zin").onclick = () => viewer.zoom(0.75); $("#zout").onclick = () => viewer.zoom(1.33); $("#home").onclick = () => viewer.overview();
+  $("#walk").onclick = () => viewer.startWalk(viewer.current);
+  $("#walkexit").onclick = () => viewer.exitWalk();
+  go.onclick = () => { if (!walkState) return; if (walkState.inRoom) viewer.walkOut(); else viewer.walkIn(walkState.near); };
+  walkKeys = e => { if (e.key === "Enter" && walkState && walkState.walking && !go.hidden) { e.preventDefault(); go.click(); } if (e.key === "Escape" && walkState && walkState.walking) viewer.exitWalk(); };
+  window.addEventListener("keydown", walkKeys);
   const drawer = $("#drawer");
   $("#list").onclick = () => drawer.classList.toggle("open");
   drawer.querySelectorAll("button").forEach(btn => btn.addEventListener("click", () => { location.hash = `#/book/${n}/room/${fnum}/${btn.dataset.i}`; }));
@@ -557,7 +577,8 @@ async function renderRoom(n, fnum, idx) {
         <div class="map-title"><div class="kicker">Floor ${fnum} · Room ${idx + 1} of ${f.rooms.length}</div><b>${esc(r.name)}</b></div>
         <a class="btn ghost" href="#/book/${n}/floor/${fnum}/${idx}" title="See this room on the floor map">Floor map</a>
       </div>
-      <div class="map-zoom"><button class="btn round" id="zin" aria-label="Zoom in">+</button><button class="btn round" id="zout" aria-label="Zoom out">−</button><button class="btn round" id="view" aria-label="Change view">👁</button><button class="btn round" id="home" aria-label="Reset view">⌂</button></div>
+      <div class="map-zoom"><button class="btn round" id="zin" aria-label="Zoom in">+</button><button class="btn round" id="zout" aria-label="Zoom out">−</button><button class="btn round" id="view" aria-label="Change view">👁</button><button class="btn round" id="home" aria-label="Reset view">⌂</button><button class="btn round walk-btn" id="walk" aria-label="Walk around" title="Walk around">🚶</button></div>
+      <div class="walk-hud" id="walkhud" hidden><div class="walk-top"><button class="btn ghost" id="walkexit">‹ Room view</button><div class="walk-where">${esc(r.name)}</div></div><div class="walk-hint" id="walkhint"></div></div>
       <div class="map-sheet">
         <div class="sheet-body"><div class="kicker"><span class="rk" data-k="${esc(r.kind)}">${esc(r.kind)}</span> ${esc(f.name)}</div>${more(r.desc, "sheet-more")}</div>
         <div class="sheet-nav"><a class="btn ghost" href="#/book/${n}/room/${prev.f.number}/${prev.i}" aria-label="Previous room">‹ Prev</a><a class="btn primary" href="#/book/${n}/floor/${fnum}/${idx}">On floor map</a><a class="btn ghost" href="#/book/${n}/room/${next.f.number}/${next.i}" aria-label="Next room">Next ›</a></div>
@@ -571,6 +592,13 @@ async function renderRoom(n, fnum, idx) {
   try { viewer = mod.openRoom($("#roomc"), r, f, idx); }
   catch (e) { console.error(e); $("#roomc").innerHTML = `<div class="map-loading">This device couldn't start 3D graphics (WebGL).</div>`; return; }
   $("#zin").onclick = () => viewer.zoom(0.75); $("#zout").onclick = () => viewer.zoom(1.33); $("#home").onclick = () => viewer.home(); $("#view").onclick = () => viewer.nextView();
+  const touch = matchMedia("(pointer: coarse)").matches, hud = $("#walkhud"), view = $("section.map-view"); let stickEl = null;
+  $("#walkhint").textContent = touch ? "Use the stick to walk and drag to look around." : "W A S D or arrow keys to walk, Shift to run, drag to look, Esc to stop.";
+  const setWalk = on => { view.classList.toggle("walking", on); hud.hidden = !on; if (on && touch && !stickEl) stickEl = mod.makeStick(hud, (x, y) => viewer.setStick(x, y)); };
+  $("#walk").onclick = () => { viewer.startWalk(); setWalk(true); };
+  $("#walkexit").onclick = () => { viewer.exitWalk(); setWalk(false); };
+  walkKeys = e => { if (e.key === "Escape" && viewer && viewer.walking) $("#walkexit").click(); };
+  window.addEventListener("keydown", walkKeys);
 }
 
 // ---------- router ----------
@@ -649,6 +677,7 @@ async function renderSearch(q0) {
 
 async function route() {
   if (viewer) { viewer.dispose(); viewer = null; }
+  if (walkKeys) { window.removeEventListener("keydown", walkKeys); walkKeys = null; }
   document.body.classList.remove("no-scroll");
   modalRoot.innerHTML = "";
   const parts = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean);

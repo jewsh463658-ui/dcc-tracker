@@ -18,6 +18,8 @@ It's a static site (plain HTML, CSS and JavaScript, no build step), so it runs a
   - **Gear:** notable items from that book with original pixel pictures drawn from each item's type and described colours, what they do and who owns them
   - long descriptions fold to a few lines with a Show more / Show less toggle
 - **3D floor maps:** a full-screen, interactive model of every floor (rotate, pinch to zoom, pan), laid out from the wiki's written descriptions: the grid of squares with four neighborhoods each on Floors 1 and 2, the ruined city with walled villages on Floor 3, the knot of subway lines and the Abyss on Floor 4, the egg-carton of domes on Floor 5, the jungle with Zockau in the north and the white cube in the southeast on Floor 6, the corkscrew of pods on Floor 7, a round Earth replica on Floor 8, the wagon wheel on Floor 9, seven themed tracks on Floor 10 and the parade route on Floor 11. Trains, floats, ghosts and racers move. Tap a glowing beacon to fly to a featured room and step through rooms with Prev/Next.
+- **Street view:** the 🚶 button on any floor map drops you onto the floor at the selected room to walk around (W A S D or arrow keys, Shift to run, drag to look; a stick on touch screens). Walk up to a beacon and press Walk in (or Enter) to step into that room, then walk out of its open side or press Leave the room. Every room map has its own 🚶 button too.
+- **Map detail:** world-mapped textures (brick, stone, wood, grass, sand and more), shadows, and thousands of small pieces at street level: grass and weeds, rubble, puddles, crates, lamp posts, benches, parked cars, cones and fences.
 - **3D room maps:** every featured room has its own hand-written scene: open-air places get sky and ground with no walls, others are caves, tunnels, rail cars, station platforms, glass pods, fighting pits or walled rooms, and each boss room has its own layout. Tapping a room in any list opens it.
 
 | Book | Title | Floors | Characters | Achievements | Rooms | Boxes | Gear |
@@ -48,6 +50,8 @@ Then open http://localhost:8000. (Opening `index.html` straight from disk won't 
 - `js/floorgen.js`: the builders for each floor's model
 - `js/room3d.js`: the 3D room viewer
 - `js/scenes.js`: one scene description per featured room
+- `js/walk.js`: the first-person walking controls
+- `js/surface.js`: the generated surface textures
 - `js/props.js`: the library of original set pieces used by rooms and floors
 - `data/books.json`: the book list
 - `data/bookN.json`: one file per book (summary, key moments, characters, achievements, floors and rooms). Add a book by adding a file and an entry in `books.json`.
