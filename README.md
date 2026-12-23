@@ -5,6 +5,7 @@ It's a static site (plain HTML, CSS and JavaScript, no build step), so it runs a
 
 ## What's in it
 
+- **Search everything:** the magnifier in the top bar searches characters, spells, skills, gear, achievements, loot boxes, floors and rooms across every unlocked book (locked books are never searched). Tap a result to jump to it.
 - **Dashboard:** every book on one scrolling page. Book cards tilt and settle as you scroll down the "shaft".
 - **Spoiler locks:** every book starts locked. You can't see or open anything in a book until you tick "I agree to see spoilers" for that book. Unlocks are saved only in your browser, and you can lock books again.
 - **Per book:**

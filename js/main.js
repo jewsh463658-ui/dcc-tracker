@@ -196,8 +196,15 @@ async function renderBook(n, tab = "overview") {
   else if (tab === "floors") floors(panel, b);
   else if (tab === "boxes") lootBoxes(panel, b);
   else if (tab === "gear") gearTab(panel, b);
-  fitMore(panel);
   window.scrollTo({ top: 0 });
+  if (pendingFind) {
+    const q = pendingFind; pendingFind = null;
+    const inp = panel.querySelector('input[type="search"]');
+    if (inp) { inp.value = q; inp.dispatchEvent(new Event("input")); }
+    else { const hit = [...panel.querySelectorAll(".lbox h3")].find(h => h.textContent === q); if (hit) { const card = hit.closest(".lbox"); card.classList.add("hit"); setTimeout(() => card.scrollIntoView({ block: "center" }), 80); } }
+  }
+  fitMore(panel);
+  const onTab = app.querySelector(".tabs .on"); if (onTab) onTab.scrollIntoView({ inline: "center", block: "nearest" });
 }
 
 function overview(panel, b) {
@@ -275,7 +282,7 @@ function characters(panel, b) {
   panel.querySelectorAll("input,select").forEach(el => el.addEventListener("input", draw)); draw();
 }
 
-async function charModal(b, c) {
+async function charModal(b, c, pane = null) {
   const total = b.chapterCount || 0, set = new Set(c.chapters);
   const cells = [];
   if ([...set].some(t => /prologue/i.test(t))) cells.push(["P", true]);
@@ -314,6 +321,7 @@ async function charModal(b, c) {
     m.el.querySelectorAll(".prog-tabs button").forEach(x => x.classList.toggle("on", x === btn));
     m.el.querySelectorAll(".prog-pane").forEach(p => p.hidden = p.dataset.p !== btn.dataset.p);
   }));
+  if (pane) { const btn = m.el.querySelector(`.prog-tabs button[data-p="${pane}"]`); if (btn) { btn.click(); btn.scrollIntoView({ block: "center" }); } }
   const also = $("#also", m.el); if (!also) return;
   if (found.length || lockedHits.length) also.innerHTML = `<h3>Other books</h3><p>${found.map(x => `<a href="#/book/${x}/characters" class="chip link">Book ${x}</a>`).join(" ")}${lockedHits.length ? ` <span class="muted">${found.length ? "and " : ""}${lockedHits.length} locked book${lockedHits.length > 1 ? "s" : ""}</span>` : ""}</p>`;
   also.querySelectorAll("a").forEach(a => a.addEventListener("click", () => m.close()));
@@ -530,6 +538,79 @@ async function renderRoom(n, fnum, idx) {
 }
 
 // ---------- router ----------
+// ---------- search across every unlocked book ----------
+let pendingFind = null;
+const norm = s => (s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[’']/g, "");
+function searchIndex(b) {
+  const out = [], n = b.number;
+  for (const c of b.characters) {
+    const P = c.prog || {};
+    out.push({ type: "Character", n, title: c.name, sub: [KIND_LABEL[c.kind] || "Other", c.species && c.species !== "?" ? c.species : "", c.role && c.role !== "?" ? c.role : ""].filter(Boolean).join(" · "),
+      text: [c.name, c.species, c.role, c.note, c.look && c.look.species].join(" "), c });
+    for (const [k, label] of [["spells", "Spell"], ["skills", "Skill"], ["gear", "Gear"]])
+      for (const x of P[k] || []) if (!(k === "gear" && b.gear.some(g => norm(g.name) === norm(x.split(" (")[0])))) out.push({ type: label, n, title: x.split(" (")[0], sub: `${label === "Gear" ? "Owned" : "Known"} by ${c.name}: ${x}`, text: x + " " + c.name, c, pane: k });
+  }
+  b.gear.forEach(g => out.push({ type: "Gear", n, title: g.name, sub: [g.type, g.who].filter(Boolean).join(" · "), text: [g.name, g.type, g.who, g.looks, g.does].join(" "), find: g.name, tab: "gear" }));
+  b.achievements.forEach(a => out.push({ type: "Achievement", n, title: a.name, sub: a.for, text: [a.name, a.for, a.reward, a.earnedBy].join(" "), find: a.name, tab: "achievements" }));
+  b.boxes.forEach(x => out.push({ type: "Loot box", n, title: x.name, sub: [x.tier, x.contents].filter(Boolean).join(" · "), text: [x.name, x.tier, x.how, x.contents].join(" "), find: x.name, tab: "boxes" }));
+  b.floorMaps.forEach(f => {
+    out.push({ type: "Floor", n, title: `Floor ${f.number}: ${f.name}`, sub: f.layout, text: [f.name, f.layout].join(" "), href: `#/book/${n}/floor/${f.number}` });
+    f.rooms.forEach((r, i) => out.push({ type: "Room", n, title: r.name, sub: `${r.kind} · Floor ${f.number}`, text: [r.name, r.kind, r.desc].join(" "), href: `#/book/${n}/room/${f.number}/${i}` }));
+  });
+  return out;
+}
+function score(e, words) {
+  const t = norm(e.title), body = norm(e.text);
+  if (!words.every(w => body.includes(w) || t.includes(w))) return 0;
+  let s = 1; const q = words.join(" ");
+  if (t === q) s += 100; else if (t.startsWith(q)) s += 60; else if (t.includes(q)) s += 40;
+  s += words.filter(w => t.includes(w)).length * 10;
+  if (e.type === "Character") s += 5;
+  return s;
+}
+const SICON = { Gear: "⚔", Achievement: "★", "Loot box": "▣", Floor: "▤", Room: "⌂", Spell: "✦", Skill: "◆" };
+async function renderSearch(q0) {
+  scrollHandler = null; depthEl.textContent = "Search"; document.title = "Search · Crawler's Codex";
+  const idx = await loadIndex();
+  const open = idx.books.filter(b => unlocked(b.number)).map(b => b.number), locked = idx.books.length - open.length;
+  app.innerHTML = `
+    <section class="panel search-page">
+      <a href="#/" class="back">‹ All books</a>
+      <h1>Search everything</h1>
+      <input type="search" id="sq" placeholder="Try Imani, back patch, Heal, Celestial…" aria-label="Search everything" autocomplete="off" value="${esc(q0)}">
+      <div class="seg" id="stype"></div>
+      <p class="muted small" id="sinfo"></p>
+      <div id="sres"></div>
+    </section>`;
+  const books = await Promise.all(open.map(loadBook));
+  const all = books.flatMap(searchIndex);
+  const inp = $("#sq"); let type = "All";
+  const draw = () => {
+    const q = inp.value.trim(); history.replaceState(null, "", "#/search/" + encodeURIComponent(q)); lastHash = location.hash;
+    const words = norm(q).split(/\s+/).filter(Boolean);
+    if (!words.length) { $("#sres").innerHTML = ""; $("#stype").innerHTML = ""; $("#sinfo").textContent = open.length ? `Searches characters, spells, skills, gear, achievements, loot boxes, floors and rooms in your ${open.length} unlocked book${open.length > 1 ? "s" : ""}.` : "Unlock a book first. Search only looks inside books you've unlocked."; return; }
+    const hits = all.map(e => [e, score(e, words)]).filter(x => x[1]).sort((a, b) => b[1] - a[1] || a[0].n - b[0].n).map(x => x[0]);
+    const types = ["All", ...new Set(hits.map(h => h.type))];
+    if (!types.includes(type)) type = "All";
+    $("#stype").innerHTML = types.length > 2 ? types.map(t => `<button type="button" class="${t === type ? "on" : ""}" data-t="${esc(t)}">${esc(t)}${t === "All" ? "" : ` <small>${hits.filter(h => h.type === t).length}</small>`}</button>`).join("") : "";
+    $("#stype").querySelectorAll("button").forEach(btn => btn.onclick = () => { type = btn.dataset.t; draw(); });
+    const shown = hits.filter(h => type === "All" || h.type === type).slice(0, 150);
+    $("#sinfo").textContent = `${hits.length} result${hits.length === 1 ? "" : "s"}${hits.length > 150 ? " (showing the first 150)" : ""}${locked ? ` · ${locked} locked book${locked > 1 ? "s" : ""} not searched` : ""}`;
+    $("#sres").innerHTML = shown.length ? shown.map(h => `
+      <button type="button" class="sres" data-i="${all.indexOf(h)}" style="--h:${HUES[h.n]}">
+        ${h.c && h.type === "Character" ? `<img src="${spriteFor(h.c)}" alt="" width="48" height="48">` : `<span class="sicon">${SICON[h.type] || "•"}</span>`}
+        <span class="sbody"><span class="kicker">${esc(h.type)} · Book ${h.n}</span><b>${esc(h.title)}</b>${h.sub ? `<span class="ssub">${esc(h.sub)}</span>` : ""}</span>
+      </button>`).join("") : `<p class="muted">Nothing matches "${esc(q)}" in your unlocked books.</p>`;
+    $("#sres").querySelectorAll(".sres").forEach(el => el.onclick = () => {
+      const h = all[+el.dataset.i];
+      if (h.href) { location.hash = h.href; return; }
+      if (h.c) { charModal(books.find(x => x.number === h.n), h.c, h.pane || null); return; }
+      pendingFind = h.find; location.hash = `#/book/${h.n}/${h.tab}`;
+    });
+  };
+  inp.addEventListener("input", draw); draw(); if (!q0) inp.focus();
+}
+
 async function route() {
   if (viewer) { viewer.dispose(); viewer = null; }
   document.body.classList.remove("no-scroll");
@@ -542,6 +623,7 @@ async function route() {
       if (parts[2] === "room") return await renderRoom(n, +parts[3], +parts[4]);
       return await renderBook(n, parts[2] || "overview");
     }
+    if (parts[0] === "search") return await renderSearch(decodeURIComponent(parts.slice(1).join("/")));
     await renderDashboard();
   } catch (e) {
     console.error(e);

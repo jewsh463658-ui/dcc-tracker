@@ -129,7 +129,7 @@ export function itemSprite(gear) {
     img.data.set([...hex2rgb(c), 255], i * 4);
   }
   ctx.putImageData(img, 0, 0);
-  const url = cv.toDataURL(); cache.set(key, url); return { url, kind };
+  const res = { url: cv.toDataURL(), kind }; cache.set(key, res); return res;
 }
 
 // ---------- loot boxes ----------
