@@ -20,6 +20,34 @@ async function loadIndex() { if (!INDEX) INDEX = await (await fetch("data/books.
 async function loadBook(n) { if (!BOOKS[n]) BOOKS[n] = await (await fetch(`data/book${n}.json`)).json(); return BOOKS[n]; }
 
 const HUES = { 1: 28, 2: 4, 3: 210, 4: 190, 5: 120, 6: 280, 7: 350, 8: 45 };
+
+// Original cover-style tiles (no publisher artwork): title, number, colours and a generic emblem.
+const EMBLEMS = {
+  1: '<g fill="none" stroke="currentColor" stroke-width="4"><rect x="30" y="30" width="60" height="60"/><path d="M30 50h40M50 50v20M70 70h20M30 70h20M70 30v20"/></g>',
+  2: '<path fill="currentColor" d="M60 22c10 18 26 26 26 46a26 26 0 0 1-52 0c0-12 8-18 12-28 2 8 6 12 10 12-2-12 0-20 4-30z"/>',
+  3: '<g fill="none" stroke="currentColor" stroke-width="4"><path d="M44 96 54 24M76 96 66 24"/><path d="M42 84h36M45 68h30M48 52h24M51 38h18"/></g>',
+  4: '<g fill="none" stroke="currentColor" stroke-width="4"><path d="M22 86a24 24 0 0 1 48 0z"/><path d="M58 86a20 20 0 0 1 40 0z"/><path d="M42 62a18 18 0 0 1 36 0"/><path d="M16 88h88"/></g>',
+  5: '<path fill="currentColor" d="M20 52c14-10 28-8 40 0 12-8 26-10 40 0-2 18-14 26-26 24-6-1-10-6-14-6s-8 5-14 6C34 78 22 70 20 52zm16 6c4 4 12 4 14 0-4-4-10-4-14 0zm34 0c2 4 10 4 14 0-4-4-10-4-14 0z"/>',
+  6: '<g fill="none" stroke="currentColor" stroke-width="4"><path d="M18 60c14-20 70-20 84 0-14 20-70 20-84 0z"/><circle cx="60" cy="60" r="10" fill="currentColor"/><path d="M30 40l-10-12M90 40l10-12M30 80l-10 12M90 80l10 12"/></g>',
+  7: '<g fill="currentColor"><path d="M36 92V56h8v-8h8v8h16v-8h8v8h8v36H70V76H50v16z"/><path d="M60 24l4 16h-8z" /></g><path d="M28 30l64 64M92 30 28 94" stroke="currentColor" stroke-width="3" opacity=".5"/>',
+  8: '<g fill="currentColor"><path d="M36 26v70h5V60c16-8 30 8 46 0V28c-16 8-30-8-46 0z" opacity=".95"/></g><g fill="#000" opacity=".35"><rect x="41" y="30" width="9" height="8"/><rect x="59" y="30" width="9" height="8"/><rect x="50" y="38" width="9" height="8"/><rect x="68" y="38" width="9" height="8"/><rect x="41" y="46" width="9" height="8"/><rect x="59" y="46" width="9" height="8"/></g>',
+};
+function wrapTitle(t, max = 13) { const words = t.split(" "), lines = []; let cur = ""; for (const w of words) { if ((cur + " " + w).trim().length > max && cur) { lines.push(cur); cur = w; } else cur = (cur + " " + w).trim(); } lines.push(cur); return lines; }
+function coverSVG(n, title) {
+  const h = HUES[n], lines = wrapTitle(title);
+  const ty = 172 - (lines.length - 1) * 9;
+  return `<svg class="cover-svg" viewBox="0 0 120 180" aria-hidden="true">
+    <defs><radialGradient id="cg${n}" cx="50%" cy="38%" r="75%"><stop offset="0" stop-color="hsl(${h} 90% 58%)"/><stop offset=".45" stop-color="hsl(${h} 70% 30%)"/><stop offset="1" stop-color="hsl(${h} 60% 9%)"/></radialGradient>
+    <pattern id="cp${n}" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 8L8 0" stroke="#000" stroke-opacity=".18"/></pattern></defs>
+    <rect width="120" height="180" fill="url(#cg${n})"/><rect width="120" height="180" fill="url(#cp${n})"/>
+    <rect x="5" y="5" width="110" height="170" fill="none" stroke="hsl(${h} 90% 80%)" stroke-opacity=".5" stroke-width="1.5"/>
+    <text x="60" y="20" text-anchor="middle" font-family="ui-monospace,monospace" font-size="7" letter-spacing="1.5" fill="#fff" fill-opacity=".8">BOOK ${n}</text>
+    <g transform="translate(0 12)" style="color:hsl(${h} 95% 85%)" opacity=".95">${EMBLEMS[n] || ""}</g>
+    <text x="60" y="${ty - 18}" text-anchor="middle" font-family="ui-monospace,monospace" font-weight="900" font-size="30" fill="#fff" fill-opacity=".16">${n}</text>
+    ${lines.map((l, i) => `<text x="60" y="${ty - 4 + i * 11 - (lines.length - 1) * 2}" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="800" font-size="9.5" fill="#fff8e0">${esc(l.toUpperCase())}</text>`).join("")}
+    <text x="60" y="174" text-anchor="middle" font-family="system-ui,sans-serif" font-size="5.5" letter-spacing="1.2" fill="#fff" fill-opacity=".7">MATT DINNIMAN</text>
+  </svg>`;
+}
 const KIND_LABEL = { crawler: "Crawler", npc: "NPC", alien: "Alien", showrunner: "Showrunner", god: "God", boss: "Boss", pet: "Pet", "game guide": "Game guide", other: "Other" };
 const TIERS = ["Celestial", "Legendary", "Platinum", "Gold", "Silver", "Bronze"];
 const tierOf = reward => TIERS.find(t => (reward || "").includes(t)) || "Other";
@@ -87,7 +115,7 @@ async function renderDashboard() {
     <article class="book ${open ? "open" : "locked"}" data-n="${b.number}" style="--h:${HUES[b.number]}">
       <div class="book-inner" tabindex="0" role="button" aria-label="Book ${b.number}: ${esc(b.title)}${open ? "" : " (locked)"}">
         <div class="cover">
-          <div class="cover-art"><span class="num">${b.number}</span><div class="rings">${"<i></i>".repeat(5)}</div></div>
+          <div class="cover-art">${coverSVG(b.number, b.title)}</div>
         </div>
         <div class="meta">
           <div class="kicker">Book ${b.number} · Floor${b.floors.length > 1 ? "s" : ""} ${b.floors.join(" & ")}</div>
@@ -150,7 +178,7 @@ async function renderBook(n, tab = "overview") {
     <section class="book-head" style="--h:${HUES[n]}">
       <a href="#/" class="back">‹ All books</a>
       <div class="bh-row">
-        <div class="cover small"><div class="cover-art"><span class="num">${n}</span><div class="rings">${"<i></i>".repeat(5)}</div></div></div>
+        <div class="cover small"><div class="cover-art">${coverSVG(n, b.title)}</div></div>
         <div>
           <div class="kicker">Book ${n} · Floor${b.floors.length > 1 ? "s" : ""} ${b.floors.join(" & ")}</div>
           <h1>${esc(b.title)}</h1>
@@ -291,7 +319,8 @@ function floors(panel, b) {
       <a class="btn primary" href="#/book/${b.number}/floor/${f.number}">Open 3D map</a></div>
       <p>${esc(f.layout)}</p>
       <h3>Featured rooms</h3>
-      <ul class="rooms">${f.rooms.map((r, i) => `<li><a href="#/book/${b.number}/floor/${f.number}/${i}"><span class="rk" data-k="${esc(r.kind)}">${esc(r.kind)}</span> <b>${esc(r.name)}</b></a><p>${esc(r.desc)}</p></li>`).join("")}</ul>
+      <p class="muted">Tap a room to open its own 3D map.</p>
+      <ul class="rooms">${f.rooms.map((r, i) => `<li><a href="#/book/${b.number}/room/${f.number}/${i}"><span class="rk" data-k="${esc(r.kind)}">${esc(r.kind)}</span> <b>${esc(r.name)}</b></a><p>${esc(r.desc)}</p></li>`).join("")}</ul>
     </article>`).join("");
 }
 
@@ -314,9 +343,9 @@ async function renderFloor(n, fnum, roomIdx) {
       <div class="map-zoom"><button class="btn round" id="zin" aria-label="Zoom in">+</button><button class="btn round" id="zout" aria-label="Zoom out">−</button><button class="btn round" id="home" aria-label="Whole floor">⌂</button></div>
       <div class="map-sheet" id="sheet">
         <div class="sheet-body" id="sheetb"></div>
-        <div class="sheet-nav"><button class="btn ghost" id="prev">‹ Prev</button><button class="btn primary" id="enter">Enter room</button><button class="btn ghost" id="next">Next ›</button></div>
+        <div class="sheet-nav"><button class="btn ghost" id="prev">‹ Prev</button><button class="btn primary" id="enter">Open room map</button><button class="btn ghost" id="next">Next ›</button></div>
       </div>
-      <div class="room-drawer" id="drawer"><h3>Featured rooms</h3><ol>${f.rooms.map((r, i) => `<li><button data-i="${i}"><span class="rk" data-k="${esc(r.kind)}">${esc(r.kind)}</span> ${esc(r.name)}</button></li>`).join("")}</ol></div>
+      <div class="room-drawer" id="drawer"><h3>Featured rooms</h3><p class="muted small">Tap a room to open its own 3D map.</p><ol>${f.rooms.map((r, i) => `<li><button data-i="${i}"><span class="rk" data-k="${esc(r.kind)}">${esc(r.kind)}</span> ${esc(r.name)}</button></li>`).join("")}</ol></div>
     </section>`;
   document.body.classList.add("no-scroll");
   let mod;
@@ -325,9 +354,9 @@ async function renderFloor(n, fnum, roomIdx) {
   $("#mapc").innerHTML = "";
   const sheetb = $("#sheetb"), enter = $("#enter");
   const show = (i, mode) => {
-    if (i < 0) { sheetb.innerHTML = `<p class="muted">Drag to rotate, pinch to zoom, tap a beacon to visit a room.</p><p class="clamp" title="Tap to read more">${esc(f.layout)}</p>`; sheetb.querySelector(".clamp").onclick = e => e.target.classList.toggle("open"); enter.textContent = "Enter room"; enter.disabled = true; return; }
+    if (i < 0) { sheetb.innerHTML = `<p class="muted">Drag to rotate, pinch to zoom, tap a beacon to visit a room.</p><p class="clamp" title="Tap to read more">${esc(f.layout)}</p>`; sheetb.querySelector(".clamp").onclick = e => e.target.classList.toggle("open"); enter.textContent = "Open room map"; enter.disabled = true; return; }
     const r = f.rooms[i]; enter.disabled = false;
-    enter.textContent = mode === "room" ? "Back to floor" : "Enter room";
+    enter.textContent = "Open room map";
     sheetb.innerHTML = `<div class="kicker"><span class="rk" data-k="${esc(r.kind)}">${esc(r.kind)}</span> Room ${i + 1} of ${f.rooms.length}${mode === "room" ? " · inside" : ""}</div><h3>${esc(r.name)}</h3><p>${esc(r.desc)}</p>`;
     history.replaceState(null, "", `#/book/${n}/floor/${fnum}/${i}`);
   };
@@ -335,12 +364,49 @@ async function renderFloor(n, fnum, roomIdx) {
   catch (e) { $("#mapc").innerHTML = `<div class="map-loading">This device couldn't start 3D graphics (WebGL).</div>`; return; }
   show(-1);
   $("#prev").onclick = () => viewer.prev(); $("#next").onclick = () => viewer.next();
-  enter.onclick = () => viewer.mode === "room" ? viewer.exitRoom() : viewer.enterRoom();
+  enter.onclick = () => { if (viewer.current >= 0) location.hash = `#/book/${n}/room/${fnum}/${viewer.current}`; };
   $("#zin").onclick = () => viewer.zoom(0.75); $("#zout").onclick = () => viewer.zoom(1.33); $("#home").onclick = () => viewer.overview();
   const drawer = $("#drawer");
   $("#list").onclick = () => drawer.classList.toggle("open");
-  drawer.querySelectorAll("button").forEach(btn => btn.addEventListener("click", () => { drawer.classList.remove("open"); viewer.select(+btn.dataset.i); }));
+  drawer.querySelectorAll("button").forEach(btn => btn.addEventListener("click", () => { location.hash = `#/book/${n}/room/${fnum}/${btn.dataset.i}`; }));
   if (roomIdx != null && !isNaN(roomIdx)) setTimeout(() => viewer.select(roomIdx), 400);
+}
+
+
+// ---------- stand-alone 3D room map ----------
+async function renderRoom(n, fnum, idx) {
+  const b = await loadBook(n);
+  if (!unlocked(n)) { location.replace("#/"); return; }
+  // every featured room in this book, in floor order, for Prev / Next
+  const all = b.floorMaps.flatMap(f => f.rooms.map((r, i) => ({ f, r, i })));
+  const pos = all.findIndex(x => x.f.number === fnum && x.i === idx);
+  if (pos < 0) { location.replace(`#/book/${n}/floors`); return; }
+  const { f, r } = all[pos];
+  scrollHandler = null; depthEl.textContent = `Floor ${fnum}`;
+  document.title = `${r.name} · Floor ${fnum} · Crawler's Codex`;
+  const prev = all[(pos - 1 + all.length) % all.length], next = all[(pos + 1) % all.length];
+  app.innerHTML = `
+    <section class="map-view room-view">
+      <div class="map-canvas" id="roomc"><div class="map-loading">Building ${esc(r.name)}…</div></div>
+      <div class="map-hud top">
+        <a class="btn ghost" href="#/book/${n}/floors">‹ Floors</a>
+        <div class="map-title"><div class="kicker">Floor ${fnum} · Room ${idx + 1} of ${f.rooms.length}</div><b>${esc(r.name)}</b></div>
+        <a class="btn ghost" href="#/book/${n}/floor/${fnum}/${idx}" title="See this room on the floor map">Floor map</a>
+      </div>
+      <div class="map-zoom"><button class="btn round" id="zin" aria-label="Zoom in">+</button><button class="btn round" id="zout" aria-label="Zoom out">−</button><button class="btn round" id="view" aria-label="Change view">👁</button><button class="btn round" id="home" aria-label="Reset view">⌂</button></div>
+      <div class="map-sheet">
+        <div class="sheet-body"><div class="kicker"><span class="rk" data-k="${esc(r.kind)}">${esc(r.kind)}</span> ${esc(f.name)}</div><p class="clamp" id="rdesc">${esc(r.desc)}</p></div>
+        <div class="sheet-nav"><a class="btn ghost" href="#/book/${n}/room/${prev.f.number}/${prev.i}" aria-label="Previous room">‹ Prev</a><a class="btn primary" href="#/book/${n}/floor/${fnum}/${idx}">On floor map</a><a class="btn ghost" href="#/book/${n}/room/${next.f.number}/${next.i}" aria-label="Next room">Next ›</a></div>
+      </div>
+    </section>`;
+  document.body.classList.add("no-scroll");
+  $("#rdesc").onclick = e => e.target.classList.toggle("open");
+  let mod;
+  try { mod = await import("./room3d.js"); } catch (e) { $("#roomc").innerHTML = `<div class="map-loading">The 3D room couldn't load on this device.</div>`; return; }
+  $("#roomc").innerHTML = "";
+  try { viewer = mod.openRoom($("#roomc"), r, f, idx); }
+  catch (e) { console.error(e); $("#roomc").innerHTML = `<div class="map-loading">This device couldn't start 3D graphics (WebGL).</div>`; return; }
+  $("#zin").onclick = () => viewer.zoom(0.75); $("#zout").onclick = () => viewer.zoom(1.33); $("#home").onclick = () => viewer.home(); $("#view").onclick = () => viewer.nextView();
 }
 
 // ---------- router ----------
@@ -353,6 +419,7 @@ async function route() {
     if (parts[0] === "book" && parts[1]) {
       const n = +parts[1];
       if (parts[2] === "floor") return await renderFloor(n, +parts[3], parts[4] != null ? +parts[4] : null);
+      if (parts[2] === "room") return await renderRoom(n, +parts[3], +parts[4]);
       return await renderBook(n, parts[2] || "overview");
     }
     await renderDashboard();
@@ -365,7 +432,7 @@ let lastHash = null;
 window.addEventListener("hashchange", () => {
   // room changes inside the map shouldn't rebuild the scene
   const a = (lastHash || "").split("/").slice(0, 5).join("/"), bb = location.hash.split("/").slice(0, 5).join("/");
-  const same = a === bb && location.hash.includes("/floor/") && viewer;
+  const same = a === bb && location.hash.includes("/floor/") && viewer && viewer.select;
   lastHash = location.hash; if (!same) route();
 });
 lastHash = location.hash; route();

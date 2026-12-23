@@ -12,7 +12,8 @@ It's a static site (plain HTML, CSS and JavaScript, no build step), so it runs a
   - every featured character with an original 64×64 pixel badge, their role, status at the end of the book, and the chapters they appear in (with a chapter strip)
   - all achievements the wiki lists for that book's floors, with what each is for and its reward
   - a reading-progress slider that can hide characters you haven't reached yet
-- **3D floor maps:** a full-screen, interactive model of every floor (rotate, pinch to zoom, pan). Tap a glowing beacon to fly to a featured room, step through rooms with Prev/Next, and tap "Enter room" to walk into a diorama of it.
+- **3D floor maps:** a full-screen, interactive model of every floor (rotate, pinch to zoom, pan). Tap a glowing beacon to fly to a featured room and step through rooms with Prev/Next.
+- **3D room maps:** every featured room also has its own, more detailed full-screen map (brick walls, flickering torches, shadows, furniture and props chosen from the room's kind and description). Tapping a room in any list opens it.
 
 | Book | Title | Floors | Characters | Achievements | Rooms |
 |---|---|---|---|---|---|
@@ -38,7 +39,8 @@ Then open http://localhost:8000. (Opening `index.html` straight from disk won't 
 - `index.html`, `css/app.css`
 - `js/main.js`: routing, dashboard, spoiler locks, book pages
 - `js/sprites.js`: generates the pixel badges in the browser
-- `js/floor3d.js`: the 3D floor maps and room interiors (uses three.js)
+- `js/floor3d.js`: the 3D floor maps (uses three.js)
+- `js/room3d.js`: the detailed 3D room maps
 - `data/books.json`: the book list
 - `data/bookN.json`: one file per book (summary, key moments, characters, achievements, floors and rooms). Add a book by adding a file and an entry in `books.json`.
 - `vendor/`: three.js r170 and its OrbitControls (MIT license, see `vendor/THREE-LICENSE`)
@@ -46,7 +48,7 @@ Then open http://localhost:8000. (Opening `index.html` straight from disk won't 
 ## About the content
 
 - Summaries, character notes, achievement explanations and room descriptions are written in our own words. Achievement titles are given as the wiki lists them.
-- No cover art, wiki images or book text are copied or linked. The book "covers" are generated patterns.
+- No cover art, wiki images or book text are copied or linked. The book "covers" are original cover-style tiles (title, number, colours and a simple emblem), not the publishers' covers.
 - Character badges are original pixel art built from each character's species, kind and role with a name-seeded generator. They are not drawings of the characters and aren't meant to look like any specific one.
 - The 3D maps are stylized models based on the wiki's descriptions of each floor's layout, not copies of any map.
 - Anything uncertain is marked with "?" in the data.

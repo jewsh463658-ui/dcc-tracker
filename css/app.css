@@ -66,7 +66,7 @@ button { font: inherit; color: inherit; }
 .cover-art { position: absolute; inset: 0; background:
   radial-gradient(circle at 50% 38%, hsl(var(--h) 95% 62%) 0, hsl(var(--h) 80% 35%) 30%, hsl(var(--h) 60% 12%) 70%),
   repeating-linear-gradient(45deg, #0000 0 10px, #0000001a 10px 20px); display: grid; place-items: center; }
-.cover-art .num { position: relative; z-index: 2; font-family: var(--mono); font-weight: 900; font-size: 74px; color: #fff8e0; text-shadow: 0 4px 0 #0008, 0 0 30px #fff6; }
+.cover-art .num-old { position: relative; z-index: 2; font-family: var(--mono); font-weight: 900; font-size: 74px; color: #fff8e0; text-shadow: 0 4px 0 #0008, 0 0 30px #fff6; }
 .cover-art .rings { position: absolute; inset: 0; display: grid; place-items: center; }
 .cover-art .rings i { position: absolute; border: 2px solid #ffffff2a; border-radius: 50%; width: calc(var(--i, 1) * 40px); aspect-ratio: 1; animation: pulse 4s ease-out infinite; }
 .cover-art .rings i:nth-child(1) { --i: 1; } .cover-art .rings i:nth-child(2) { --i: 2; animation-delay: .8s; } .cover-art .rings i:nth-child(3) { --i: 3; animation-delay: 1.6s; } .cover-art .rings i:nth-child(4) { --i: 4; animation-delay: 2.4s; } .cover-art .rings i:nth-child(5) { --i: 5; animation-delay: 3.2s; }
@@ -83,7 +83,7 @@ button { font: inherit; color: inherit; }
 .locked-msg { margin-top: 6px; color: var(--muted); line-height: 1.5; }
 .locked-msg .lock { font-size: 18px; }
 .foot { max-width: 720px; margin: 0 auto; padding: 20px 20px 60px; text-align: center; }
-@media (max-width: 560px) { .book .book-inner { grid-template-columns: 96px 1fr; gap: 12px; padding: 14px; } .cover-art .num { font-size: 46px; } }
+@media (max-width: 560px) { .book .book-inner { grid-template-columns: 96px 1fr; gap: 12px; padding: 14px; } .cover-art .num-old { font-size: 46px; } }
 
 /* ---------- modals ---------- */
 .modal-back { position: fixed; inset: 0; z-index: 50; background: #05030acc; display: grid; place-items: center; padding: 16px; opacity: 0; transition: opacity .2s; backdrop-filter: blur(4px); }
@@ -199,3 +199,11 @@ button { font: inherit; color: inherit; }
 .room-drawer h3 { margin: 0 0 8px; }
 .room-drawer ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
 .room-drawer button { width: 100%; text-align: left; padding: 9px 10px; border-radius: 8px; border: 1px solid var(--line); background: var(--panel2); cursor: pointer; font-size: 14px; }
+
+.cover-svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.book.locked .cover-art { filter: blur(5px) grayscale(.7) brightness(.5); }
+.muted.small { font-size: 13px; margin: 0 0 8px; }
+.room-view .sheet-body p { margin: 6px 0 0; }
+
+.map-hud.top .btn { white-space: nowrap; padding: 8px 12px; font-size: 14px; min-height: 38px; }
+.map-title { flex: 1; } .map-title .kicker { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: 11px; }
