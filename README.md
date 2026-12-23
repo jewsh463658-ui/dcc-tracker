@@ -14,7 +14,7 @@ It's a static site (plain HTML, CSS and JavaScript, no build step), so it runs a
   - for the main party: level, stats (where the wiki gives them), spells, skills and gear at the end of each book; other characters show gear seen with them
   - all achievements the wiki lists for that book's floors, with what each is for and its reward
   - a reading-progress slider that can hide characters you haven't reached yet
-  - **Loot Boxes:** the boxes opened in that book, each an original animated drawing styled by tier. Boxes the books describe get their own shape (clockwork Legendary chests, a goblin box of silver scraps, a footlocker pet box, and boxes shaped like a skull, a turkey, a goat's head or a snake's head). Tap a box to open it and its contents pop out as cards; tap again to close it. Includes a guide to the tiers
+  - **Loot Boxes:** the boxes opened in that book, each an original animated drawing styled by tier. Boxes the books describe get their own shape (clockwork Legendary chests, a goblin box of silver scraps, a footlocker pet box, and boxes shaped like a skull, a turkey, a goat's head or a snake's head). Tap a box to open it and its contents pop out as cards; tap a card to open that item in the Gear tab (or a search when no Gear entry matches); tap the box again to close it. Includes a guide to the tiers
   - **Gear:** notable items from that book with original pixel pictures drawn from each item's type and described colours, what they do and who owns them
   - long descriptions fold to a few lines with a Show more / Show less toggle
 - **3D floor maps:** a full-screen, interactive model of every floor (rotate, pinch to zoom, pan). Tap a glowing beacon to fly to a featured room and step through rooms with Prev/Next.
