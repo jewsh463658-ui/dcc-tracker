@@ -17,8 +17,8 @@ It's a static site (plain HTML, CSS and JavaScript, no build step), so it runs a
   - **Loot Boxes:** the boxes opened in that book, each an original animated drawing styled by tier. Boxes the books describe get their own shape (clockwork Legendary chests, a goblin box of silver scraps, a footlocker pet box, and boxes shaped like a skull, a turkey, a goat's head or a snake's head). Tap a box to open it and its contents pop out as cards; tap a card to open that item in the Gear tab (or a search when no Gear entry matches); tap the box again to close it. Includes a guide to the tiers
   - **Gear:** notable items from that book with original pixel pictures drawn from each item's type and described colours, what they do and who owns them
   - long descriptions fold to a few lines with a Show more / Show less toggle
-- **3D floor maps:** a full-screen, interactive model of every floor (rotate, pinch to zoom, pan). Tap a glowing beacon to fly to a featured room and step through rooms with Prev/Next.
-- **3D room maps:** every featured room also has its own, more detailed full-screen map (brick walls, flickering torches, shadows, furniture and props chosen from the room's kind and description). Tapping a room in any list opens it.
+- **3D floor maps:** a full-screen, interactive model of every floor (rotate, pinch to zoom, pan), laid out from the wiki's written descriptions: the grid of squares with four neighborhoods each on Floors 1 and 2, the ruined city with walled villages on Floor 3, the knot of subway lines and the Abyss on Floor 4, the egg-carton of domes on Floor 5, the jungle with Zockau in the north and the white cube in the southeast on Floor 6, the corkscrew of pods on Floor 7, a round Earth replica on Floor 8, the wagon wheel on Floor 9, seven themed tracks on Floor 10 and the parade route on Floor 11. Trains, floats, ghosts and racers move. Tap a glowing beacon to fly to a featured room and step through rooms with Prev/Next.
+- **3D room maps:** every featured room has its own hand-written scene: open-air places get sky and ground with no walls, others are caves, tunnels, rail cars, station platforms, glass pods, fighting pits or walled rooms, and each boss room has its own layout. Tapping a room in any list opens it.
 
 | Book | Title | Floors | Characters | Achievements | Rooms | Boxes | Gear |
 |---|---|---|---|---|---|---|---|
@@ -45,7 +45,10 @@ Then open http://localhost:8000. (Opening `index.html` straight from disk won't 
 - `js/main.js`: routing, dashboard, spoiler locks, book pages
 - `js/sprites.js`: generates the pixel badges in the browser
 - `js/floor3d.js`: the 3D floor maps (uses three.js)
-- `js/room3d.js`: the detailed 3D room maps
+- `js/floorgen.js`: the builders for each floor's model
+- `js/room3d.js`: the 3D room viewer
+- `js/scenes.js`: one scene description per featured room
+- `js/props.js`: the library of original set pieces used by rooms and floors
 - `data/books.json`: the book list
 - `data/bookN.json`: one file per book (summary, key moments, characters, achievements, floors and rooms). Add a book by adding a file and an entry in `books.json`.
 - `vendor/`: three.js r170 and its OrbitControls (MIT license, see `vendor/THREE-LICENSE`)
