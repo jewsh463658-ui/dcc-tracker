@@ -6,6 +6,8 @@ import { OrbitControls } from "../vendor/OrbitControls.js";
 import { GEN, FLOOR_GEN } from "./floorgen.js";
 import { buildRoom } from "./room3d.js";
 import { createWalker, makeStick } from "./walk.js";
+import { makeFigure, figureEye, FIGURES } from "./figures.js";
+export { FIGURES };
 export { makeStick };
 import { detailize } from "./surface.js";
 
@@ -125,6 +127,7 @@ export function openFloor(container, floor, { onSelect, onWalk } = {}) {
   function flyTo(pos, target, ms = 1000) { fly = { p0: camera.position.clone(), t0: controls.target.clone(), p1: pos, t1: target, start: performance.now(), ms }; }
   function select(i, quick) {
     if (mode === "walk") exitWalk();
+    if (mode === "pick") cancelPick();
     if (mode !== "map") exitRoom();
     current = (i + floor.rooms.length) % floor.rooms.length;
     const m = markers[current], t = m.position.clone().add(new THREE.Vector3(0, 1.5, 0));
@@ -157,10 +160,14 @@ export function openFloor(container, floor, { onSelect, onWalk } = {}) {
 
   // ---- street view: walk the floor, and walk into its rooms ----
   const EYE = gen.walk?.eye ?? 1.25, SPD = gen.walk?.speed ?? 5;
+  let figure = "crawler", pickPin = null, pickPoint = null, onPickCb = null;
+  const walkOpts = (eye, extra) => ({ camera, dom: renderer.domElement, eye, avatar: makeFigure(figure, eye), onState: st => onWalk && onWalk({ ...lastInfo, ...st }), ...extra });
+  let lastInfo = {};
   let lantern = null, walker = null, walkScene = null, walkAnim = null, roomCtx = null, nearIdx = -1, back = null;
-  function walkInfo() { onWalk && onWalk({ walking: mode === "walk", inRoom: !!roomCtx, room: roomCtx ? roomCtx.i : -1, near: nearIdx }); }
-  function startWalk(i = current) {
+  function walkInfo() { lastInfo = { walking: mode === "walk", picking: mode === "pick", inRoom: !!roomCtx, room: roomCtx ? roomCtx.i : -1, near: nearIdx, flying: walker ? walker.flying : false, third: walker ? walker.third : false }; onWalk && onWalk(lastInfo); }
+  function startWalk(i = current, at = null) {
     if (mode === "room") exitRoom();
+    clearPick();
     const s = i >= 0 ? markers[i].position : (gen.walk?.start || gen.spots[0] || new THREE.Vector3());
     // stand a few steps from the beacon, on open ground, facing it
     const rc = new THREE.Raycaster(), solids = [gen.group]; let start = null, yaw = 0;
@@ -170,11 +177,12 @@ export function openFloor(container, floor, { onSelect, onWalk } = {}) {
       const x = s.x + dir.x * d, z = s.z + dir.z * d; rc.set(new THREE.Vector3(x, s.y + EYE * 2, z), new THREE.Vector3(0, -1, 0)); rc.far = EYE * 4;
       const h = solidHit(rc.intersectObjects(solids, true)); if (h && Math.abs(h.point.y - s.y) < EYE * 0.6) { start = new THREE.Vector3(x, h.point.y + 0.05, z); yaw = a; } } if (start) break; }
     if (!start) { start = s.clone().add(new THREE.Vector3(0, 0.3, 0)); yaw = 0; }
+    if (at) { start = at.clone().add(new THREE.Vector3(0, 0.05, 0)); yaw = Math.atan2(at.x, at.z); }
     mode = "walk"; labels.style.display = "none"; controls.enabled = false; fly = null;
     markers.forEach(m => m.children.forEach(c => { if (c.name !== "beam" && c.name !== "gem") c.visible = false; }));
     camera.fov = camera.aspect < 0.8 ? 80 : 70; camera.updateProjectionMatrix();
     walkScene = scene; walkAnim = genAnim;
-    walker = createWalker({ camera, dom: renderer.domElement, root: scene, start, yaw, eye: EYE, speed: SPD, minY: -90, onTick: tickFloor });
+    const fe = figureEye(figure, EYE); walker = createWalker(walkOpts(fe, { root: scene, start, yaw, speed: SPD * (fe / EYE < 0.6 ? 0.75 : 1), minY: -90, onTick: tickFloor }));
     if (!lantern) { lantern = new THREE.PointLight(0xffd8a8, 0, EYE * 16, 1.4); scene.add(lantern); }
     lantern.intensity = gen.walk?.lantern ?? 2.2;
     if (/[?&]debug/.test(location.search)) window.__walker = walker;
@@ -195,14 +203,14 @@ export function openFloor(container, floor, { onSelect, onWalk } = {}) {
     roomCtx = { i, ...built }; walkScene = built.scene; walkAnim = built.anim;
     walkScene.traverse(o => { if (o.isMesh && o.geometry?.type === "SphereGeometry" && o.material?.side === THREE.BackSide) o.userData.noCollide = true; });
     const start = new THREE.Vector3(0, 0.2, (built.D || 26) / 2 - 2);
-    walker = createWalker({ camera, dom: renderer.domElement, root: walkScene, start, yaw: 0, eye: 1.6, speed: 3.6, minY: -20, onTick: tickRoom });
+    walker = createWalker(walkOpts(figureEye(figure, 1.6), { root: walkScene, start, yaw: 0, speed: 3.6, minY: -20, onTick: tickRoom }));
     current = i; nearIdx = -1; onSelect && onSelect(i, "walkroom"); walkInfo();
   }
   function tickRoom(p) { const W = roomCtx.W || 30, D = roomCtx.D || 26, far = roomCtx.open ? Math.max(W, D) * 0.9 : 0; if (roomCtx.open ? Math.hypot(p.x, p.z) > far : (p.z > D / 2 + 1.5 || Math.abs(p.x) > W / 2 + 3)) walkOut(); }
   function walkOut() {
     if (!roomCtx) return;
     walker.dispose(); disposeScene(walkScene); roomCtx = null; walkScene = scene; walkAnim = genAnim;
-    walker = createWalker({ camera, dom: renderer.domElement, root: scene, start: back.pos.clone().add(new THREE.Vector3(0, 1, 0)), yaw: back.yaw + Math.PI, eye: EYE, speed: SPD, minY: -90, onTick: tickFloor });
+    walker = createWalker(walkOpts(figureEye(figure, EYE), { root: scene, start: back.pos.clone().add(new THREE.Vector3(0, 1, 0)), yaw: back.yaw + Math.PI, speed: SPD, minY: -90, onTick: tickFloor }));
     walkInfo();
   }
   function exitWalk() {
@@ -214,10 +222,39 @@ export function openFloor(container, floor, { onSelect, onWalk } = {}) {
     walkInfo(); onSelect && onSelect(current, "map");
   }
 
+
+  // ---- choosing where to start: click a spot, then start walking there ----
+  function startPick() {
+    if (mode === "walk") exitWalk();
+    if (mode === "room") exitRoom();
+    mode = "pick"; walkInfo();
+  }
+  function clearPick() { if (pickPin) { scene.remove(pickPin); disposeScene(pickPin); pickPin = null; } pickPoint = null; if (mode === "pick") mode = "map"; }
+  function cancelPick() { clearPick(); walkInfo(); }
+  function placePin(p) {
+    if (pickPin) { scene.remove(pickPin); disposeScene(pickPin); }
+    pickPoint = p.clone(); pickPin = new THREE.Group(); pickPin.userData.noCollide = true;
+    const fe = figureEye(figure, EYE), fig = makeFigure(figure, fe); fig.scale.multiplyScalar(2.2); pickPin.add(fig);
+    const ring = new THREE.Mesh(new THREE.TorusGeometry(EYE * 2, EYE * 0.12, 8, 32), glow(0xffd04a, 1.8)); ring.rotation.x = Math.PI / 2; ring.position.y = 0.1; ring.name = "pinring"; pickPin.add(ring);
+    const beam = new THREE.Mesh(new THREE.CylinderGeometry(0.2, 0.2, 30, 8, 1, true), new THREE.MeshBasicMaterial({ color: 0xffd04a, transparent: true, opacity: 0.25, depthWrite: false })); beam.position.y = 15; pickPin.add(beam);
+    pickPin.position.copy(p); pickPin.rotation.y = Math.atan2(p.x, p.z); scene.add(pickPin);
+    const far = camera.aspect < 0.8 ? 1.5 : 1, t = p.clone().add(new THREE.Vector3(0, 1, 0));
+    const dir = camera.position.clone().sub(controls.target).setY(0).normalize().multiplyScalar(16 * far);
+    flyTo(t.clone().add(dir).add(new THREE.Vector3(0, 10 * far, 0)), t, 900);
+    onWalk && onWalk({ ...lastInfo, picked: true });
+  }
+  function setFigure(id) { figure = id; if (pickPoint) placePin(pickPoint); }
+  function startPicked() { if (pickPoint) startWalk(current, pickPoint); }
+
   // tap to select
   const ray = new THREE.Raycaster(), ndc = new THREE.Vector2(); let down = null;
   renderer.domElement.addEventListener("pointerdown", e => { down = { x: e.clientX, y: e.clientY, t: performance.now() }; fly = null; });
   renderer.domElement.addEventListener("pointerup", e => {
+    if (down && mode === "pick") { const moved = Math.hypot(e.clientX - down.x, e.clientY - down.y); if (moved > 8 || performance.now() - down.t > 600) return;
+      const rect = renderer.domElement.getBoundingClientRect(); ndc.set(((e.clientX - rect.left) / rect.width) * 2 - 1, -((e.clientY - rect.top) / rect.height) * 2 + 1); ray.setFromCamera(ndc, camera);
+      if (pickPin) { const ph = ray.intersectObject(pickPin, true)[0]; if (ph) { startPicked(); return; } }
+      const h = ray.intersectObject(gen.group, true).find(h => { const m = [].concat(h.object.material)[0]; return m && !(m.transparent && m.opacity < 0.5) && !h.object.userData.noCollide && (!h.face || Math.abs(h.face.normal.clone().transformDirection(h.object.matrixWorld).y) > 0.4); });
+      if (h) placePin(h.point); return; }
     if (!down || mode !== "map") return; const moved = Math.hypot(e.clientX - down.x, e.clientY - down.y); if (moved > 8 || performance.now() - down.t > 500) return;
     const rect = renderer.domElement.getBoundingClientRect(); ndc.set(((e.clientX - rect.left) / rect.width) * 2 - 1, -((e.clientY - rect.top) / rect.height) * 2 + 1);
     ray.setFromCamera(ndc, camera); const hits = ray.intersectObjects(markers, true);
@@ -234,7 +271,7 @@ export function openFloor(container, floor, { onSelect, onWalk } = {}) {
     if (mode === "walk") walker.update(dt); else controls.update();
     const sc = mode === "room" ? inside : mode === "walk" ? walkScene : scene, tt = now / 1000;
     for (const fn of (mode === "room" ? insideAnim : mode === "walk" ? walkAnim : genAnim)) fn(tt, dt);
-    sc.traverse(o => { if (o.name === "gem") { o.rotation.y += dt * 1.5; o.position.y = 8 + Math.sin(now / 500 + o.parent.userData.room) * 0.4; } if (o.name === "spin") o.rotation.y += dt * 0.4; if (o.name === "floats") o.children.forEach(c => { c.position.z += dt * 3; if (c.position.z > 62) c.position.z = -72; }); });
+    sc.traverse(o => { if (o.name === "gem") { o.rotation.y += dt * 1.5; o.position.y = 8 + Math.sin(now / 500 + o.parent.userData.room) * 0.4; } if (o.name === "spin") o.rotation.y += dt * 0.4; if (o.name === "pinring") o.scale.setScalar(1 + Math.sin(now / 250) * 0.08); if (o.name === "floats") o.children.forEach(c => { c.position.z += dt * 3; if (c.position.z > 62) c.position.z = -72; }); });
     renderer.render(sc, camera);
     if (mode === "map") {
       const w = renderer.domElement.clientWidth, h = renderer.domElement.clientHeight;
@@ -245,7 +282,9 @@ export function openFloor(container, floor, { onSelect, onWalk } = {}) {
 
   function disposeScene(s) { if (!s) return; s.traverse(o => { o.geometry && o.geometry.dispose(); if (o.material) (Array.isArray(o.material) ? o.material : [o.material]).forEach(m => m.dispose()); }); }
   return {
-    select, overview, enterRoom, exitRoom, startWalk, exitWalk, walkIn, walkOut,
+    select, overview, enterRoom, exitRoom, startWalk, exitWalk, walkIn, walkOut, startPick, cancelPick, setFigure, startPicked,
+    jump: () => walker && walker.jump(), toggleFly: () => walker && walker.toggleFly(), toggleView: () => walker && walker.toggleView(), setFlyAxis: v => walker && walker.setFlyAxis(v),
+    get figure() { return figure; },
     setStick: (x, y) => walker && walker.setStick(x, y),
     next: () => select(current + 1), prev: () => select(current - 1),
     get current() { return current; }, get mode() { return mode; },

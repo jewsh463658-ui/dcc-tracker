@@ -509,6 +509,12 @@ async function renderFloor(n, fnum, roomIdx) {
         <div class="walk-top"><button class="btn ghost" id="walkexit">‹ Map view</button><div class="walk-where" id="walkwhere"></div></div>
         <div class="walk-hint" id="walkhint"></div>
         <button class="btn primary walk-go" id="walkgo" hidden></button>
+        <div class="walk-pad" id="walkpad"><button class="btn round" id="wjump" aria-label="Jump">⤒</button><button class="btn round" id="wfly" aria-label="Fly">🪽</button><button class="btn round" id="wup" aria-label="Fly up" hidden>▲</button><button class="btn round" id="wdown" aria-label="Fly down" hidden>▼</button><button class="btn round" id="wview" aria-label="Switch view">👁</button></div>
+      </div>
+      <div class="pick-panel" id="pick" hidden>
+        <p id="pickmsg">Click a spot on the map to start walking there.</p>
+        <div class="fig-row" id="figs"></div>
+        <div class="pick-nav"><button class="btn ghost" id="pickcancel">Cancel</button><button class="btn ghost" id="pickroom" hidden></button><button class="btn primary" id="pickgo" disabled>Start walking</button></div>
       </div>
       <div class="map-sheet" id="sheet">
         <div class="sheet-body" id="sheetb"></div>
@@ -531,10 +537,13 @@ async function renderFloor(n, fnum, roomIdx) {
   };
   const hud = $("#walkhud"), go = $("#walkgo"), where = $("#walkwhere"), view = $("section.map-view");
   const touch = matchMedia("(pointer: coarse)").matches;
-  $("#walkhint").textContent = touch ? "Use the stick to walk and drag to look around." : "W A S D or arrow keys to walk, Shift to run, drag to look, Enter to go in.";
+  $("#walkhint").textContent = touch ? "Stick to walk, drag to look. Jump, fly and view buttons are on the right." : "W A S D to walk, Shift to run, drag to look, Space to jump, F to fly (Space up, C down), V to switch view, Enter to go in.";
   let walkState = null, stickEl = null;
+  const pick = $("#pick"), pickgo = $("#pickgo"), pickroom = $("#pickroom"), pickmsg = $("#pickmsg");
   const onWalk = st => {
-    walkState = st; view.classList.toggle("walking", st.walking); hud.hidden = !st.walking;
+    walkState = st; view.classList.toggle("walking", st.walking); view.classList.toggle("picking", !!st.picking); hud.hidden = !st.walking; pick.hidden = !st.picking;
+    if (st.picking) { pickgo.disabled = !st.picked; pickmsg.textContent = st.picked ? (touch ? "Tap the figure or Start walking. Tap elsewhere to move it." : "Click the figure or Start walking. Click elsewhere to move it.") : (touch ? "Tap a spot on the map to start walking there." : "Click a spot on the map to start walking there."); const c = viewer && viewer.current; pickroom.hidden = !(c >= 0); if (c >= 0) pickroom.textContent = touch ? "Start at room" : `Start at ${f.rooms[c].name}`; }
+    if (st.walking) { $("#wup").hidden = $("#wdown").hidden = !st.flying; $("#wfly").classList.toggle("on", !!st.flying); $("#wview").classList.toggle("on", !!st.third); $("#wjump").hidden = !!st.flying; }
     if (st.walking && touch && !stickEl) stickEl = mod.makeStick(hud, (x, y) => viewer.setStick(x, y));
     if (st.inRoom) { where.textContent = f.rooms[st.room].name; go.hidden = false; go.textContent = "Leave the room"; }
     else { where.textContent = st.near >= 0 && touch ? `Near: ${f.rooms[st.near].name}` : `Floor ${fnum}: ${f.name}`; go.hidden = st.near < 0; if (st.near >= 0) go.textContent = touch ? "Walk in ›" : `Walk into ${f.rooms[st.near].name}`; }
@@ -545,10 +554,18 @@ async function renderFloor(n, fnum, roomIdx) {
   $("#prev").onclick = () => viewer.prev(); $("#next").onclick = () => viewer.next();
   enter.onclick = () => { if (viewer.current >= 0) location.hash = `#/book/${n}/room/${fnum}/${viewer.current}`; };
   $("#zin").onclick = () => viewer.zoom(0.75); $("#zout").onclick = () => viewer.zoom(1.33); $("#home").onclick = () => viewer.overview();
-  $("#walk").onclick = () => viewer.startWalk(viewer.current);
+  $("#walk").onclick = () => viewer.startPick();
+  $("#figs").innerHTML = mod.FIGURES.map(x => `<button class="fig${x.id === "crawler" ? " on" : ""}" data-id="${x.id}" title="${esc(x.note)}"><span style="background:${x.swatch}"></span>${esc(x.name)}</button>`).join("");
+  $("#figs").querySelectorAll(".fig").forEach(b => b.onclick = () => { $("#figs").querySelectorAll(".fig").forEach(x => x.classList.toggle("on", x === b)); viewer.setFigure(b.dataset.id); });
+  $("#pickcancel").onclick = () => viewer.cancelPick();
+  pickgo.onclick = () => viewer.startPicked();
+  pickroom.onclick = () => viewer.startWalk(viewer.current);
+  const hold = (el, v) => { el.addEventListener("pointerdown", e => { e.preventDefault(); viewer.setFlyAxis(v); }); for (const ev of ["pointerup", "pointercancel", "pointerleave"]) el.addEventListener(ev, () => viewer.setFlyAxis(0)); };
+  hold($("#wup"), 1); hold($("#wdown"), -1);
+  $("#wjump").onclick = () => viewer.jump(); $("#wfly").onclick = () => viewer.toggleFly(); $("#wview").onclick = () => viewer.toggleView();
   $("#walkexit").onclick = () => viewer.exitWalk();
   go.onclick = () => { if (!walkState) return; if (walkState.inRoom) viewer.walkOut(); else viewer.walkIn(walkState.near); };
-  walkKeys = e => { if (e.key === "Enter" && walkState && walkState.walking && !go.hidden) { e.preventDefault(); go.click(); } if (e.key === "Escape" && walkState && walkState.walking) viewer.exitWalk(); };
+  walkKeys = e => { if (e.key === "Enter" && walkState && walkState.walking && !go.hidden) { e.preventDefault(); go.click(); } if (e.key === "Escape" && walkState && walkState.walking) viewer.exitWalk(); else if (e.key === "Escape" && walkState && walkState.picking) viewer.cancelPick(); };
   window.addEventListener("keydown", walkKeys);
   const drawer = $("#drawer");
   $("#list").onclick = () => drawer.classList.toggle("open");
@@ -578,7 +595,7 @@ async function renderRoom(n, fnum, idx) {
         <a class="btn ghost" href="#/book/${n}/floor/${fnum}/${idx}" title="See this room on the floor map">Floor map</a>
       </div>
       <div class="map-zoom"><button class="btn round" id="zin" aria-label="Zoom in">+</button><button class="btn round" id="zout" aria-label="Zoom out">−</button><button class="btn round" id="view" aria-label="Change view">👁</button><button class="btn round" id="home" aria-label="Reset view">⌂</button><button class="btn round walk-btn" id="walk" aria-label="Walk around" title="Walk around">🚶</button></div>
-      <div class="walk-hud" id="walkhud" hidden><div class="walk-top"><button class="btn ghost" id="walkexit">‹ Room view</button><div class="walk-where">${esc(r.name)}</div></div><div class="walk-hint" id="walkhint"></div></div>
+      <div class="walk-hud" id="walkhud" hidden><div class="walk-top"><button class="btn ghost" id="walkexit">‹ Room view</button><div class="walk-where">${esc(r.name)}</div></div><div class="walk-hint" id="walkhint"></div><div class="walk-pad"><button class="btn round" id="wjump" aria-label="Jump">⤒</button><button class="btn round" id="wfly" aria-label="Fly">🪽</button><button class="btn round" id="wup" aria-label="Fly up" hidden>▲</button><button class="btn round" id="wdown" aria-label="Fly down" hidden>▼</button><button class="btn round" id="wview" aria-label="Switch view">👁</button></div></div>
       <div class="map-sheet">
         <div class="sheet-body"><div class="kicker"><span class="rk" data-k="${esc(r.kind)}">${esc(r.kind)}</span> ${esc(f.name)}</div>${more(r.desc, "sheet-more")}</div>
         <div class="sheet-nav"><a class="btn ghost" href="#/book/${n}/room/${prev.f.number}/${prev.i}" aria-label="Previous room">‹ Prev</a><a class="btn primary" href="#/book/${n}/floor/${fnum}/${idx}">On floor map</a><a class="btn ghost" href="#/book/${n}/room/${next.f.number}/${next.i}" aria-label="Next room">Next ›</a></div>
@@ -593,7 +610,11 @@ async function renderRoom(n, fnum, idx) {
   catch (e) { console.error(e); $("#roomc").innerHTML = `<div class="map-loading">This device couldn't start 3D graphics (WebGL).</div>`; return; }
   $("#zin").onclick = () => viewer.zoom(0.75); $("#zout").onclick = () => viewer.zoom(1.33); $("#home").onclick = () => viewer.home(); $("#view").onclick = () => viewer.nextView();
   const touch = matchMedia("(pointer: coarse)").matches, hud = $("#walkhud"), view = $("section.map-view"); let stickEl = null;
-  $("#walkhint").textContent = touch ? "Use the stick to walk and drag to look around." : "W A S D or arrow keys to walk, Shift to run, drag to look, Esc to stop.";
+  $("#walkhint").textContent = touch ? "Stick to walk, drag to look. Jump, fly and view buttons are on the right." : "W A S D to walk, Shift to run, drag to look, Space to jump, F to fly (Space up, C down), V to switch view, Esc to stop.";
+  const hold = (el, v) => { el.addEventListener("pointerdown", e => { e.preventDefault(); viewer.setFlyAxis(v); }); for (const ev of ["pointerup", "pointercancel", "pointerleave"]) el.addEventListener(ev, () => viewer.setFlyAxis(0)); };
+  hold($("#wup"), 1); hold($("#wdown"), -1);
+  $("#wjump").onclick = () => viewer.jump(); $("#wfly").onclick = () => viewer.toggleFly(); $("#wview").onclick = () => viewer.toggleView();
+  viewer.onState(st => { $("#wup").hidden = $("#wdown").hidden = !st.flying; $("#wfly").classList.toggle("on", !!st.flying); $("#wview").classList.toggle("on", !!st.third); $("#wjump").hidden = !!st.flying; });
   const setWalk = on => { view.classList.toggle("walking", on); hud.hidden = !on; if (on && touch && !stickEl) stickEl = mod.makeStick(hud, (x, y) => viewer.setStick(x, y)); };
   $("#walk").onclick = () => { viewer.startWalk(); setWalk(true); };
   $("#walkexit").onclick = () => { viewer.exitWalk(); setWalk(false); };

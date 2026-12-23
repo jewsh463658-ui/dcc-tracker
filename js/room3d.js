@@ -6,6 +6,7 @@ import { OrbitControls } from "../vendor/OrbitControls.js";
 import { makeProp, std, glow, glass, rng, hash } from "./props.js";
 import { sceneFor } from "./scenes.js";
 import { createWalker, makeStick } from "./walk.js";
+import { makeFigure, figureEye } from "./figures.js";
 import { detailize } from "./surface.js";
 export { makeStick };
 
@@ -300,7 +301,7 @@ export function openRoom(container, room, floor, idx) {
   renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
   container.appendChild(renderer.domElement);
   const { scene, anim, size, height, open, theme, W, D } = buildRoom(room, floor, idx);
-  let walker = null;
+  let walker = null, onWalkState = null;
   const k = size / 30;
   const camera = new THREE.PerspectiveCamera(55, 1, 0.1, size * 10);
   const controls = new OrbitControls(camera, renderer.domElement);
@@ -329,7 +330,8 @@ export function openRoom(container, room, floor, idx) {
     theme: open ? "open" : theme,
     zoom(f) { const d = camera.position.clone().sub(controls.target).multiplyScalar(f), len = d.length(); if (len < controls.minDistance || len > controls.maxDistance) return; camera.position.copy(controls.target).add(d); },
     home() { vi = 0; flyTo(homePos(), target.clone()); },
-    startWalk() { if (walker) return; fly = null; controls.enabled = false; camera.fov = camera.aspect < 0.8 ? 80 : 70; camera.updateProjectionMatrix(); walker = createWalker({ camera, dom: renderer.domElement, root: scene, start: new THREE.Vector3(0, 0.2, open ? M2(W, D) * 0.6 : D / 2 - 1.5), yaw: 0, eye: 1.6, speed: 3.6, minY: -20 }); },
+    startWalk() { if (walker) return; fly = null; controls.enabled = false; camera.fov = camera.aspect < 0.8 ? 80 : 70; camera.updateProjectionMatrix(); const eye = figureEye("crawler", 1.6); walker = createWalker({ camera, dom: renderer.domElement, root: scene, start: new THREE.Vector3(0, 0.2, open ? M2(W, D) * 0.6 : D / 2 - 1.5), yaw: 0, eye, speed: 3.6, minY: -20, avatar: makeFigure("crawler", eye), onState: st => onWalkState && onWalkState(st) }); onWalkState && onWalkState({ flying: false, third: true }); },
+    jump() { walker && walker.jump(); }, toggleFly() { walker && walker.toggleFly(); }, toggleView() { walker && walker.toggleView(); }, setFlyAxis(v) { walker && walker.setFlyAxis(v); }, onState(fn) { onWalkState = fn; },
     exitWalk() { if (!walker) return; walker.dispose(); walker = null; controls.enabled = true; resize(); camera.position.copy(homePos()); controls.target.copy(target); },
     setStick(x, y) { walker && walker.setStick(x, y); },
     get walking() { return !!walker; },
