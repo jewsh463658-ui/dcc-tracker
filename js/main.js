@@ -90,7 +90,7 @@ function openModal(html, { onClose, cls = "" } = {}) {
 }
 
 function unlockDialog(b, then) {
-  const prior = b.number > 1 ? ` It also gives away how books 1${b.number > 2 ? "–" + (b.number - 1) : ""} end.` : "";
+  const prior = b.number > 1 ? (b.number === 2 ? " It also gives away how Book 1 ends." : ` It also gives away how Books 1–${b.number - 1} end.`) : "";
   const m = openModal(`
     <div class="lock-dialog">
       <div class="lock-icon">🔒</div>
